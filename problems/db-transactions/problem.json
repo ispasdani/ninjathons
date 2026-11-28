@@ -1,0 +1,35 @@
+{
+  "slug": "db-transactions",
+  "title": "Transactions",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "transactions"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runTransactions",
+    "params": [
+      {
+        "name": "balances",
+        "type": "int[]"
+      },
+      {
+        "name": "statements",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

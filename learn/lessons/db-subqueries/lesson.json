@@ -1,0 +1,8 @@
+{
+  "title": "Subqueries and CTEs",
+  "summary": "Queries inside queries: in WHERE, FROM and SELECT, correlated subqueries, EXISTS, and readable common table expressions.",
+  "tutorial": false,
+  "exercises": [
+    "db-above-average"
+  ]
+}

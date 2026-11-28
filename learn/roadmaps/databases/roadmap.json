@@ -1,0 +1,51 @@
+{
+  "title": "Databases",
+  "summary": "Relational databases and SQL: querying, joins and aggregates, designing schemas with keys and normal forms, indexes, transactions, and two projects.",
+  "order": 8,
+  "modules": [
+    {
+      "slug": "databases-and-sql",
+      "title": "Databases and SQL",
+      "summary": "What relational databases are, and reading data with SELECT.",
+      "free": true,
+      "lessons": [
+        "db-intro",
+        "db-select"
+      ]
+    },
+    {
+      "slug": "asking-better-questions",
+      "title": "Asking better questions",
+      "summary": "Aggregates and GROUP BY, joins, and subqueries.",
+      "free": false,
+      "lessons": [
+        "db-aggregates",
+        "db-joins",
+        "db-subqueries"
+      ]
+    },
+    {
+      "slug": "designing-schemas",
+      "title": "Designing schemas",
+      "summary": "Keys and relationships, normalisation, and indexes.",
+      "free": false,
+      "lessons": [
+        "db-keys-and-relationships",
+        "db-normalization",
+        "db-indexes"
+      ]
+    },
+    {
+      "slug": "changing-data",
+      "title": "Changing data",
+      "summary": "INSERT, UPDATE and DELETE, transactions, and two projects: a tiny SQL engine and a library's reports.",
+      "free": false,
+      "lessons": [
+        "db-insert-update-delete",
+        "db-transactions",
+        "db-project-query-practice",
+        "db-project-library-reports"
+      ]
+    }
+  ]
+}

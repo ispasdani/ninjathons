@@ -1,0 +1,52 @@
+{
+  "slug": "db-select-where",
+  "title": "SELECT, WHERE, ORDER BY, LIMIT",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "sql",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "selectRows",
+    "params": [
+      {
+        "name": "columns",
+        "type": "string[]"
+      },
+      {
+        "name": "rows",
+        "type": "int[][]"
+      },
+      {
+        "name": "select",
+        "type": "string[]"
+      },
+      {
+        "name": "where",
+        "type": "string"
+      },
+      {
+        "name": "orderBy",
+        "type": "string"
+      },
+      {
+        "name": "limit",
+        "type": "int"
+      }
+    ],
+    "returns": "int[][]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Joins",
+  "summary": "Combining rows from related tables: inner, left, right and full joins, join conditions, and common mistakes.",
+  "tutorial": false,
+  "exercises": [
+    "db-joins"
+  ]
+}

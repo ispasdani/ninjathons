@@ -1,0 +1,8 @@
+{
+  "title": "Querying with SELECT",
+  "summary": "Reading data with SELECT: choosing columns, filtering with WHERE, sorting with ORDER BY, LIMIT and OFFSET, and the order SQL runs clauses in.",
+  "tutorial": false,
+  "exercises": [
+    "db-select-where"
+  ]
+}

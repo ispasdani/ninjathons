@@ -1,0 +1,8 @@
+{
+  "title": "Normalisation",
+  "summary": "Designing tables so each fact is stored once: update anomalies, the first three normal forms, and when to denormalise on purpose.",
+  "tutorial": false,
+  "exercises": [
+    "db-update-anomalies"
+  ]
+}

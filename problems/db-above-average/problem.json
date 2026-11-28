@@ -1,0 +1,32 @@
+{
+  "slug": "db-above-average",
+  "title": "Subqueries: Above the Department Average",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "sql",
+    "subqueries"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "aboveDepartmentAverage",
+    "params": [
+      {
+        "name": "employees",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

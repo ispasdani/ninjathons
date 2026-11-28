@@ -1,0 +1,40 @@
+{
+  "slug": "db-joins",
+  "title": "Inner, Left, Right and Full Joins",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "sql",
+    "joins"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "joinTables",
+    "params": [
+      {
+        "name": "users",
+        "type": "int[][]"
+      },
+      {
+        "name": "orders",
+        "type": "int[][]"
+      },
+      {
+        "name": "kind",
+        "type": "string"
+      }
+    ],
+    "returns": "int[][]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}
