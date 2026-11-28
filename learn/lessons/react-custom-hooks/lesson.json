@@ -1,0 +1,8 @@
+{
+  "title": "Custom hooks",
+  "summary": "Extracting reusable stateful logic into your own hooks, naming and rules, and examples: local storage, media queries and cached fetching.",
+  "tutorial": false,
+  "exercises": [
+    "react-query-cache"
+  ]
+}

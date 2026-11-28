@@ -1,0 +1,8 @@
+{
+  "title": "State",
+  "summary": "Making components remember things with useState, why setting state triggers a render, state as a snapshot, and updater functions.",
+  "tutorial": false,
+  "exercises": [
+    "react-state-batching"
+  ]
+}

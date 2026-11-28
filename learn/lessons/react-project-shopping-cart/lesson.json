@@ -1,0 +1,8 @@
+{
+  "title": "Project: Shopping cart",
+  "summary": "A shop with routing, products from an API and a cart managed by a reducer, plus tests for the cart logic.",
+  "tutorial": false,
+  "exercises": [
+    "react-cart-reducer"
+  ]
+}

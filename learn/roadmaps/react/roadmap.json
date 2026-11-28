@@ -1,0 +1,93 @@
+{
+  "title": "React",
+  "summary": "Build interfaces with React: components, JSX, state and effects, forms, testing, routing and data fetching, context and reducers, with four projects.",
+  "order": 7,
+  "modules": [
+    {
+      "slug": "getting-started",
+      "title": "Getting started",
+      "summary": "Why React exists, setting up a project, components and JSX.",
+      "free": true,
+      "lessons": [
+        "react-why-react",
+        "react-setup",
+        "react-components",
+        "react-jsx"
+      ]
+    },
+    {
+      "slug": "rendering-and-props",
+      "title": "Rendering and props",
+      "summary": "Lists and keys, props, and showing the right thing for each state.",
+      "free": false,
+      "lessons": [
+        "react-rendering-lists",
+        "react-keys",
+        "react-props",
+        "react-conditional-rendering"
+      ]
+    },
+    {
+      "slug": "state-and-effects",
+      "title": "State and effects",
+      "summary": "useState and how updates queue, immutable updates, lifting state, effects, and a CV builder.",
+      "free": false,
+      "lessons": [
+        "react-state",
+        "react-state-in-depth",
+        "react-lifting-state",
+        "react-effects",
+        "react-project-cv-builder"
+      ]
+    },
+    {
+      "slug": "building-apps",
+      "title": "Building apps",
+      "summary": "Styling, type checking, controlled forms, and a memory game.",
+      "free": false,
+      "lessons": [
+        "react-styling",
+        "react-type-checking",
+        "react-controlled-forms",
+        "react-project-memory-game"
+      ]
+    },
+    {
+      "slug": "testing",
+      "title": "Testing",
+      "summary": "React Testing Library, mocks and asynchronous UI.",
+      "free": false,
+      "lessons": [
+        "react-testing-intro",
+        "react-mocking-callbacks",
+        "react-testing-async"
+      ]
+    },
+    {
+      "slug": "routing-and-data",
+      "title": "Routing and data",
+      "summary": "Client-side routing, protected routes, fetching data, and a shopping cart.",
+      "free": false,
+      "lessons": [
+        "react-routing",
+        "react-protected-routes",
+        "react-fetching-data",
+        "react-project-shopping-cart"
+      ]
+    },
+    {
+      "slug": "going-further",
+      "title": "Going further",
+      "summary": "Context, reducers, refs and memo, custom hooks, class components, and a Kanban board.",
+      "free": false,
+      "lessons": [
+        "react-context",
+        "react-reducers",
+        "react-refs-and-memo",
+        "react-custom-hooks",
+        "react-class-components",
+        "react-project-kanban-board"
+      ]
+    }
+  ]
+}

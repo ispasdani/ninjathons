@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "elements": [
+        "button|Save|||save-btn",
+        "button|Cancel|||",
+        "textbox|Email|Email||",
+        "heading|Settings||Settings|",
+        "listitem|||Milk|",
+        "listitem|||Eggs|"
+      ],
+      "queries": [
+        "getByRole button",
+        "getByRole button name=Save",
+        "getByLabelText Email",
+        "queryByText Error",
+        "getAllByRole listitem",
+        "getByTestId save-btn",
+        "queryAllByRole alert"
+      ]
+    },
+    "output": [
+      "error: multiple",
+      "0",
+      "2",
+      "null",
+      "4,5",
+      "0",
+      "[]"
+    ]
+  }
+]

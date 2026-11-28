@@ -1,0 +1,8 @@
+{
+  "title": "Forms and controlled inputs",
+  "summary": "Controlled inputs driven by state, handling many fields, transforming input as people type, validation and submitting.",
+  "tutorial": false,
+  "exercises": [
+    "react-phone-input"
+  ]
+}

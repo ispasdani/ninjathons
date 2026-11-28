@@ -1,0 +1,8 @@
+{
+  "title": "Refs, memo and performance",
+  "summary": "useRef for DOM access and values that don't render, React.memo, useMemo and useCallback, and finding real performance problems.",
+  "tutorial": false,
+  "exercises": [
+    "react-memo-renders"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "input": {
+      "events": [
+        "edit general",
+        "change general name Ana Silva",
+        "show general",
+        "submit general",
+        "show general",
+        "change work role Dev",
+        "edit work",
+        "change work company Acme",
+        "cancel work",
+        "show work"
+      ]
+    },
+    "output": [
+      "general: name=-, email=- (editing)",
+      "general: name=Ana Silva, email=-",
+      "error: work is not being edited",
+      "work: company=-, role=-"
+    ]
+  }
+]

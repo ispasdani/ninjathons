@@ -1,0 +1,8 @@
+{
+  "title": "Type checking props",
+  "summary": "Catching wrong props early: what PropTypes did, why TypeScript replaced it, and typing components, props and events.",
+  "tutorial": false,
+  "exercises": [
+    "react-prop-types"
+  ]
+}

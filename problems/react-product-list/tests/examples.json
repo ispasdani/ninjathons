@@ -1,0 +1,25 @@
+[
+  {
+    "input": {
+      "json": "[{\"name\":\"Kettle\",\"category\":\"Kitchen\",\"price\":3499,\"stock\":3},{\"name\":\"Mug\",\"category\":\"Kitchen\",\"price\":899,\"stock\":0},{\"name\":\"Lamp\",\"category\":\"Living\",\"price\":4599,\"stock\":7}]",
+      "query": "  KIT ",
+      "sortBy": "price-asc",
+      "inStockOnly": false
+    },
+    "output": [
+      "Mug (8.99)",
+      "Kettle (34.99)"
+    ]
+  },
+  {
+    "input": {
+      "json": "[]",
+      "query": "",
+      "sortBy": "none",
+      "inStockOnly": true
+    },
+    "output": [
+      "No products match"
+    ]
+  }
+]

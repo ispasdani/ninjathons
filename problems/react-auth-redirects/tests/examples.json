@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "events": [
+        "visit /dashboard/reports?range=week",
+        "login member",
+        "visit /admin/users",
+        "visit /login",
+        "logout",
+        "visit /settings",
+        "login admin",
+        "visit /admin/users"
+      ]
+    },
+    "output": [
+      "/login?next=%2Fdashboard%2Freports%3Frange%3Dweek",
+      "/dashboard/reports?range=week",
+      "/forbidden",
+      "/dashboard",
+      "/login?next=%2Fdashboard",
+      "/login?next=%2Fsettings",
+      "/settings",
+      "/admin/users"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Project: CV builder",
+  "summary": "A CV builder with sections you can edit and save: state, controlled inputs, edit and display modes, and drafts.",
+  "tutorial": false,
+  "exercises": [
+    "react-cv-form"
+  ]
+}

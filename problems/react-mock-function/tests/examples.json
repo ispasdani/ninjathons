@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "ops": [
+        "returnValue ok",
+        "returnValueOnce first",
+        "call a 1",
+        "call b",
+        "callCount",
+        "lastCall",
+        "calledWith a 1",
+        "clear",
+        "callCount",
+        "call x",
+        "reset",
+        "call y"
+      ]
+    },
+    "output": [
+      "first",
+      "ok",
+      "2",
+      "[b]",
+      "true",
+      "0",
+      "ok",
+      "undefined"
+    ]
+  }
+]

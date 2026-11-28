@@ -1,0 +1,39 @@
+{
+  "slug": "react-route-matching",
+  "title": "Matching Routes",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "routing",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "matchRoutes",
+    "params": [
+      {
+        "name": "routes",
+        "type": "string[]"
+      },
+      {
+        "name": "urls",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

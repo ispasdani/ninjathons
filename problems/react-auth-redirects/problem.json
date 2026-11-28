@@ -1,0 +1,35 @@
+{
+  "slug": "react-auth-redirects",
+  "title": "Protected Routes",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "routing",
+    "auth"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "navigate",
+    "params": [
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

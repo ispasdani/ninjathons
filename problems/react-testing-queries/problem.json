@@ -1,0 +1,38 @@
+{
+  "slug": "react-testing-queries",
+  "title": "Testing Library Queries",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "testing"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runQueries",
+    "params": [
+      {
+        "name": "elements",
+        "type": "string[]"
+      },
+      {
+        "name": "queries",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

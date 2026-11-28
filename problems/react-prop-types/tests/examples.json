@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "component": "Avatar",
+      "schemaJson": "{\"src\":\"string!\",\"size\":\"number\",\"shape\":\"oneOf:circle|square\",\"tags\":\"arrayOf:string\",\"alt\":\"string!\"}",
+      "propsJson": "{\"src\":\"/a.png\",\"size\":\"48\",\"shape\":\"round\",\"tags\":[\"a\",1],\"onClick\":{}}"
+    },
+    "output": [
+      "Warning: Invalid prop `size` of type `string` supplied to `Avatar`, expected number.",
+      "Warning: Invalid prop `shape` of type `string` supplied to `Avatar`, expected one of [circle, square].",
+      "Warning: Invalid prop `tags` of type `array` supplied to `Avatar`, expected an array of string.",
+      "Warning: The prop `alt` is marked as required in `Avatar`, but its value is `undefined`.",
+      "Warning: Unknown prop `onClick` on `Avatar`."
+    ]
+  }
+]

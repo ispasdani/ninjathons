@@ -1,0 +1,36 @@
+[
+  {
+    "input": {
+      "requests": [
+        "r 0 300",
+        "re 100 50",
+        "rea 200 400",
+        "reac 250 100"
+      ],
+      "ignoreStale": false
+    },
+    "output": [
+      "150 re",
+      "300 r",
+      "350 reac",
+      "600 rea",
+      "final rea"
+    ]
+  },
+  {
+    "input": {
+      "requests": [
+        "r 0 300",
+        "re 100 50",
+        "rea 200 400",
+        "reac 250 100"
+      ],
+      "ignoreStale": true
+    },
+    "output": [
+      "150 re",
+      "350 reac",
+      "final reac"
+    ]
+  }
+]

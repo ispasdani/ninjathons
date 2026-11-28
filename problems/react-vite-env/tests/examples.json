@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "files": [
+        ".env:VITE_API_URL=https://api.example.com",
+        ".env:DB_PASSWORD=hunter2",
+        ".env.development:VITE_API_URL=http://localhost:3000",
+        ".env.local:VITE_FLAG='beta'",
+        ".env.production:VITE_FLAG=off"
+      ],
+      "mode": "development"
+    },
+    "output": [
+      "VITE_API_URL=http://localhost:3000",
+      "VITE_FLAG=beta",
+      "MODE=development",
+      "DEV=true",
+      "PROD=false"
+    ]
+  }
+]

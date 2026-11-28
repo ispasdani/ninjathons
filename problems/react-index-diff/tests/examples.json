@@ -1,0 +1,43 @@
+[
+  {
+    "input": {
+      "oldList": [
+        "milk",
+        "eggs",
+        "bread"
+      ],
+      "newList": [
+        "milk",
+        "jam",
+        "bread",
+        "tea"
+      ]
+    },
+    "output": [
+      "update 1 jam",
+      "insert 3 tea"
+    ]
+  },
+  {
+    "input": {
+      "oldList": [
+        "a",
+        "b",
+        "c"
+      ],
+      "newList": [
+        "z",
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "output": [
+      "update 0 z",
+      "update 1 a",
+      "update 2 b",
+      "insert 3 c"
+    ],
+    "explanation": "One insertion at the start looks like three updates and an insert."
+  }
+]

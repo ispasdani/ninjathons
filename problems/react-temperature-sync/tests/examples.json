@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "events": [
+        "c 100",
+        "f 32",
+        "f 98.6",
+        "c abc",
+        "c ",
+        "f 212.0"
+      ]
+    },
+    "output": [
+      "C=100 F=212 boils",
+      "C=0 F=32 does not boil",
+      "C=37 F=98.6 does not boil",
+      "C=abc F= -",
+      "C= F= -",
+      "C=100 F=212.0 boils"
+    ]
+  }
+]

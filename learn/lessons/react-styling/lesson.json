@@ -1,0 +1,8 @@
+{
+  "title": "Styling React apps",
+  "summary": "Plain CSS and class names, CSS Modules, utility CSS, CSS-in-JS and component libraries, and a helper for conditional classes.",
+  "tutorial": false,
+  "exercises": [
+    "react-class-names"
+  ]
+}

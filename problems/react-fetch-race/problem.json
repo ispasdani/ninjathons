@@ -1,0 +1,39 @@
+{
+  "slug": "react-fetch-race",
+  "title": "Race Conditions in Fetching",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "async",
+    "effects"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "displayedResults",
+    "params": [
+      {
+        "name": "requests",
+        "type": "string[]"
+      },
+      {
+        "name": "ignoreStale",
+        "type": "bool"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

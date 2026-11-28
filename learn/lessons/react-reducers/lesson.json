@@ -1,0 +1,8 @@
+{
+  "title": "Reducers",
+  "summary": "Moving state logic into a reducer with useReducer, actions, purity, and building undo and redo on top.",
+  "tutorial": false,
+  "exercises": [
+    "react-undo-reducer"
+  ]
+}

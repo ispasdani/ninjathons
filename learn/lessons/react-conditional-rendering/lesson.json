@@ -1,0 +1,8 @@
+{
+  "title": "Conditional rendering",
+  "summary": "Showing different UI for different states with if, ternaries and &&, the falsy-zero trap, and handling loading, error and empty states.",
+  "tutorial": false,
+  "exercises": [
+    "react-inbox-view"
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "input": {
+      "html": "<label for=\"email\" class=\"field\">Email</label>\n<input id=\"email\" type=\"email\" autofocus>\n<!-- note -->\n<div style=\"margin-top: 8px; background-color: red\" onclick=\"go()\" data-id=\"7\"><br></div>"
+    },
+    "output": "<label htmlFor=\"email\" className=\"field\">Email</label>\n<input id=\"email\" type=\"email\" autoFocus />\n{/* note */}\n<div style={{ marginTop: \"8px\", backgroundColor: \"red\" }} onClick=\"go()\" data-id=\"7\"><br /></div>"
+  }
+]

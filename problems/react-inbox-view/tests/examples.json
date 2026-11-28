@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "stateJson": "{\"unread\":0,\"loading\":false,\"error\":null,\"filter\":\"\",\"messages\":[{\"from\":\"Ana\",\"subject\":\"Lunch?\",\"read\":false,\"starred\":true},{\"from\":\"Ben\",\"subject\":\"Notes\",\"read\":true,\"starred\":false}],\"hasMore\":true}"
+    },
+    "output": [
+      "Inbox",
+      "• Ana: Lunch? ★",
+      "  Ben: Notes",
+      "[Load more]"
+    ]
+  },
+  {
+    "input": {
+      "stateJson": "{\"unread\":3,\"loading\":false,\"error\":\"Network down\",\"filter\":\"\",\"messages\":[],\"hasMore\":false}"
+    },
+    "output": [
+      "Inbox (3)",
+      "Error: Network down",
+      "[Retry]"
+    ]
+  }
+]

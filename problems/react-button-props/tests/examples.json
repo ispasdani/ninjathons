@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "propsJson": "{}"
+    },
+    "output": "btn btn-primary btn-md"
+  },
+  {
+    "input": {
+      "propsJson": "{\"variant\":\"danger\",\"size\":\"sm\",\"disabled\":true,\"className\":\"mt-2\"}"
+    },
+    "output": "btn btn-danger btn-sm is-disabled mt-2"
+  },
+  {
+    "input": {
+      "propsJson": "{\"variant\":null,\"fullWidth\":1}"
+    },
+    "output": "btn btn-null btn-md btn-block"
+  }
+]

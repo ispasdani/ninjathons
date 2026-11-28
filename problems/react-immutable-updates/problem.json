@@ -1,0 +1,39 @@
+{
+  "slug": "react-immutable-updates",
+  "title": "Immutable Updates",
+  "difficulty": "hard",
+  "tags": [
+    "react",
+    "state",
+    "immutability"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "immutableUpdates",
+    "params": [
+      {
+        "name": "stateJson",
+        "type": "string"
+      },
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "input": {
+      "routes": [
+        "/",
+        "/products",
+        "/products/:id",
+        "/products/new",
+        "/users/:userId/posts/:postId",
+        "/docs/*",
+        "*"
+      ],
+      "urls": [
+        "/products/new",
+        "/products/42?tab=reviews",
+        "/users/7/posts/caf%C3%A9",
+        "/docs/guides/intro",
+        "/docs",
+        "/nope/here",
+        "/"
+      ]
+    },
+    "output": [
+      "/products/new {}",
+      "/products/:id {\"id\":\"42\"}",
+      "/users/:userId/posts/:postId {\"userId\":\"7\",\"postId\":\"café\"}",
+      "/docs/* {\"*\":\"guides/intro\"}",
+      "/docs/* {\"*\":\"\"}",
+      "* {\"*\":\"nope/here\"}",
+      "/ {}"
+    ]
+  }
+]

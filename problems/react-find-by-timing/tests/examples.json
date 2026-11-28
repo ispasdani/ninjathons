@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "appear": [
+        [
+          120,
+          400
+        ],
+        [
+          900,
+          950
+        ]
+      ],
+      "queries": [
+        0,
+        410,
+        880,
+        1000
+      ],
+      "interval": 50,
+      "timeout": 1000
+    },
+    "output": [
+      "found at 150",
+      "found at 910",
+      "found at 930",
+      "timed out at 2000"
+    ]
+  }
+]

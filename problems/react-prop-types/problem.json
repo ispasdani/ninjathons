@@ -1,0 +1,43 @@
+{
+  "slug": "react-prop-types",
+  "title": "Checking Prop Types",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "props",
+    "types"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkProps",
+    "params": [
+      {
+        "name": "component",
+        "type": "string"
+      },
+      {
+        "name": "schemaJson",
+        "type": "string"
+      },
+      {
+        "name": "propsJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

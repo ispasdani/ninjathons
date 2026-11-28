@@ -1,0 +1,8 @@
+{
+  "title": "Sharing state between components",
+  "summary": "Lifting state up to the closest common parent, controlled components, and a single source of truth for related values.",
+  "tutorial": false,
+  "exercises": [
+    "react-temperature-sync"
+  ]
+}

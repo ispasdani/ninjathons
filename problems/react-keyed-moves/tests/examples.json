@@ -1,0 +1,45 @@
+[
+  {
+    "input": {
+      "oldKeys": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "newKeys": [
+        "a",
+        "c",
+        "b",
+        "e"
+      ]
+    },
+    "output": [
+      "move b",
+      "insert e",
+      "remove d"
+    ]
+  },
+  {
+    "input": {
+      "oldKeys": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "newKeys": [
+        "d",
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "output": [
+      "move a",
+      "move b",
+      "move c"
+    ],
+    "explanation": "d stays put and a, b and c are all moved after it."
+  }
+]

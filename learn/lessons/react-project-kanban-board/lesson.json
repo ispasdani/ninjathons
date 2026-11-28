@@ -1,0 +1,8 @@
+{
+  "title": "Project: Kanban board",
+  "summary": "The final React project: a drag-and-drop task board with columns, WIP limits, persistence and tests.",
+  "tutorial": false,
+  "exercises": [
+    "react-kanban-board"
+  ]
+}

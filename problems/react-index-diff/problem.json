@@ -1,0 +1,39 @@
+{
+  "slug": "react-index-diff",
+  "title": "Updating Children by Position",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "virtual-dom",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "diffChildren",
+    "params": [
+      {
+        "name": "oldList",
+        "type": "string[]"
+      },
+      {
+        "name": "newList",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

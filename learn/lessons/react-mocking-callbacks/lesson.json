@@ -1,0 +1,8 @@
+{
+  "title": "Mocking callbacks and modules",
+  "summary": "Passing mock functions as props, asserting how they were called, mocking modules and network requests, and keeping mocks honest.",
+  "tutorial": false,
+  "exercises": [
+    "react-mock-function"
+  ]
+}

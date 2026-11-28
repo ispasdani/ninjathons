@@ -1,0 +1,39 @@
+{
+  "slug": "react-kanban-board",
+  "title": "Project: Kanban Board",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "state",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runKanban",
+    "params": [
+      {
+        "name": "columns",
+        "type": "string[]"
+      },
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Protected routes and redirects",
+  "summary": "Restricting pages to signed-in users, redirecting to login and back, role-based access, and why the server must check too.",
+  "tutorial": false,
+  "exercises": [
+    "react-auth-redirects"
+  ]
+}

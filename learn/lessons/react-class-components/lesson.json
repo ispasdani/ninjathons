@@ -1,0 +1,8 @@
+{
+  "title": "Class components",
+  "summary": "Reading older React code: class components, this.state and setState, lifecycle methods and how they map to hooks.",
+  "tutorial": false,
+  "exercises": [
+    "react-lifecycle-order"
+  ]
+}

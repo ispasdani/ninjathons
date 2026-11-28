@@ -1,0 +1,8 @@
+{
+  "title": "Props",
+  "summary": "Passing data into components, destructuring with defaults, children, spreading props, and why props are read-only.",
+  "tutorial": false,
+  "exercises": [
+    "react-button-props"
+  ]
+}

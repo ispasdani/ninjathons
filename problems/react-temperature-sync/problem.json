@@ -1,0 +1,35 @@
+{
+  "slug": "react-temperature-sync",
+  "title": "Lifting State Up",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "state",
+    "forms"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "syncTemperature",
+    "params": [
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

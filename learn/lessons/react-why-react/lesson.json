@@ -1,0 +1,8 @@
+{
+  "title": "Why React?",
+  "summary": "The problem React solves: keeping the page in sync with data, declarative UI, components, and how React updates only what changed.",
+  "tutorial": false,
+  "exercises": [
+    "react-index-diff"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "actions": [
+        "{\"type\":\"add\",\"id\":\"mug\",\"price\":1200,\"qty\":2}",
+        "{\"type\":\"add\",\"id\":\"tea\",\"price\":650,\"qty\":1}",
+        "{\"type\":\"coupon\",\"code\":\"FIVEOFF\"}",
+        "{\"type\":\"setQty\",\"id\":\"mug\",\"qty\":4}",
+        "{\"type\":\"setQty\",\"id\":\"tea\",\"qty\":0}",
+        "{\"type\":\"clear\"}"
+      ]
+    },
+    "output": [
+      "2 items, total 2899",
+      "3 items, total 3549",
+      "3 items, total 3049",
+      "5 items, total 5449",
+      "4 items, total 4799",
+      "0 items, total 0"
+    ]
+  }
+]

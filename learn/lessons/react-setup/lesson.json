@@ -1,0 +1,8 @@
+{
+  "title": "Setting up a React project",
+  "summary": "Creating a project with Vite, the files it generates, the dev server, environment variables, and React DevTools.",
+  "tutorial": false,
+  "exercises": [
+    "react-vite-env"
+  ]
+}

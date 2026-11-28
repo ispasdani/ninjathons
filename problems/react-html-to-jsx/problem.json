@@ -1,0 +1,36 @@
+{
+  "slug": "react-html-to-jsx",
+  "title": "HTML to JSX",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "jsx",
+    "strings",
+    "regex"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "htmlToJsx",
+    "params": [
+      {
+        "name": "html",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}
