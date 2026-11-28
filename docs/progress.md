@@ -38,6 +38,7 @@ Each entry: date, phase, what was done, and anything left open. One entry per pi
 - **Totals:** 175 lessons and 175 new problems (48 of them HTML and CSS challenges). Each was written from a compact spec in which the reference solution computes every expected output, with at least one wrong solution that must fail. Content badge test updated to 45 badges.
 - Checked: `problems:check` with no slugs passes for every new problem, all 216 lessons, all 9 roadmaps and all 6 weekly sets. The only failures are three existing problems (Add Two Integers, Sum of a List, Two Sum) whose C++ solutions need the Docker runner image, which isn't built on this machine. Vitest passes except three Python driver tests, which fail the same way on `main` (local Python). Typecheck and lint are clean.
 - CI: the 1v1 test "ends on the first full pass…" timed out at vitest's 5 s default on the PR. It judges two real Python submissions, each starting a runner container in CI, so it now has a 30 s timeout. No match code changed.
+- CI: `ihc-grid-tracks`' wrong answer without `grid-auto-rows` passed under Linux fonts, because a content-sized row (about 42px) was within the box tolerance of the required 40px. The required size is now 80px.
 - Open: seed the new content with `npm run problems:seed` (dev, then production) and look at the six roadmaps on `/learn`. Only the first module of each is free, as for the first three roadmaps.
 
 ### 28 Nov 2026 · Ninjathons hidden, new nav, blog
