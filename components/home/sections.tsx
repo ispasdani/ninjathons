@@ -17,6 +17,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
+import { features } from "@/lib/features";
 import { cn } from "@/lib/utils";
 import { CopyCode, DailyCountdown, LevelDemo, LeaderboardDemo, TitleBands } from "./demos";
 import { HeroDemo } from "./hero-demo";
@@ -66,7 +67,6 @@ const CHIPS: [LucideIcon, string][] = [
   [Code, "Algorithms"],
   [Swords, "Ranked 1v1"],
   [Trophy, "Daily challenges"],
-  [Users, "Team ninjathons"],
   [MapIcon, "Territory"],
   [GraduationCap, "Roadmaps"],
 ];
@@ -75,7 +75,7 @@ export function Hero() {
   return (
     <section className={cn(container, "grid items-center gap-12 pt-16 pb-14 sm:pt-24 lg:grid-cols-2 lg:gap-16 lg:pb-20")}>
       <div className="flex flex-col gap-6">
-        <Eyebrow>Coding challenges · 1v1 · Territory · Ninjathons</Eyebrow>
+        <Eyebrow>1v1 races · Territory · Daily and weekly challenges</Eyebrow>
         <h1 className="text-[40px] leading-[1.08] sm:text-6xl sm:leading-[66px]">
           Solve problems. Beat people. Actually get better.
         </h1>
@@ -101,7 +101,7 @@ export function Hero() {
           </Button>
         </div>
         <span className="text-xs text-muted-foreground">
-          Free forever for practice, matches, challenges, ninjathons and every leaderboard.
+          Free forever for practice, matches, challenges and every leaderboard.
         </span>
       </div>
       <HeroDemo />
@@ -126,14 +126,16 @@ export function Languages() {
   );
 }
 
-const MODES: { name: string; file: string; color: WinColor; href: string; icon: LucideIcon; access: string; ranked?: boolean; desc: string }[] = [
-  { name: "Practice", file: "practice.exe", color: "orange", href: "/problems", icon: BookOpen, access: "Free", desc: "Every problem in the library, in any language, with the docs panel open. Earns XP, never costs rating." },
+type Mode = { name: string; file: string; color: WinColor; href: string; icon: LucideIcon; access: string; ranked?: boolean; desc: string };
+
+const MODES = ([
   { name: "1v1 race", file: "race_1v1.exe", color: "pink", href: "/play", icon: Swords, access: "Free", ranked: true, desc: "Find a ranked match, challenge a friend by username or link, or race a ghost when nobody's online." },
-  { name: "Territory", file: "territory.exe", color: "green", href: "/play", icon: Hexagon, access: "Free", ranked: true, desc: "3 to 6 players on one hex map. Solve problems to claim regions and take them from rivals." },
-  { name: "Daily and weekly challenges", file: "daily.exe", color: "yellow", href: "/daily", icon: CalendarDays, access: "Free", desc: "One problem a day and a themed set every week, with streaks and their own leaderboards." },
+  { name: "Territory", file: "territory.exe", color: "green", href: "/play/territory", icon: Hexagon, access: "Free", ranked: true, desc: "3 to 6 players on one hex map. Solve problems to claim regions and take them from rivals." },
+  { name: "Daily and weekly challenges", file: "challenges.exe", color: "yellow", href: "/daily", icon: CalendarDays, access: "Bonus", desc: "Extra rewards on top: one problem a day for your streak, and a themed set every week for points and badges." },
+  { name: "Practice", file: "practice.exe", color: "orange", href: "/problems", icon: BookOpen, access: "Free", desc: "Every problem in the library, in any language, with the docs panel open. Earns XP, never costs rating." },
   { name: "Roadmaps and tutorials", file: "roadmaps.exe", color: "purple", href: "/learn", icon: GraduationCap, access: "Pro", desc: "Guided paths from your first loop to interview-ready. Tutorials and the first module of every roadmap are free." },
   { name: "Ninjathons", file: "ninjathons.exe", color: "blue", href: "/ninjathons", icon: Users, access: "Free to join", desc: "Team events we run, with a brief, a deadline, judges and prizes." },
-];
+] satisfies Mode[] as Mode[]).filter((m) => m.href !== "/ninjathons" || features.ninjathonEvents);
 
 export function Modes() {
   return (
@@ -544,7 +546,7 @@ const BADGES: [name: string, rare: string, icon: LucideIcon, held: boolean][] = 
   ["Core holder", "4% OF PLAYERS", Hexagon, true],
   ["Weekly top 10%", "3% OF PLAYERS", Trophy, true],
   ["Algorithmist", "LOCKED · 2%", GraduationCap, false],
-  ["Ninjathon winner", "LOCKED · 0.4%", Star, false],
+  ["100-day streak", "LOCKED · 0.9%", Star, false],
 ];
 
 export function Progression() {
@@ -820,7 +822,7 @@ export function Pricing({ proPrice }: { proPrice: string | null }) {
             items={[
               "Every exercise, every language",
               "1v1 and Territory, ranked and unranked",
-              "Daily and weekly challenges, ninjathons",
+              "Daily and weekly challenges",
               "XP, levels, badges, every leaderboard",
               "Tutorials, default profile, groups",
             ]}
@@ -858,7 +860,7 @@ export function Pricing({ proPrice }: { proPrice: string | null }) {
             price="Custom"
             per="per event or seat"
             items={[
-              "Public, branded ninjathons",
+              "Branded team coding events",
               "Hiring challenges and candidate reports",
               "Classes, assignments, class leaderboards",
               "Similarity checks",

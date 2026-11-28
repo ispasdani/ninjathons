@@ -1,11 +1,10 @@
 import Link from "next/link";
 
-import { Button } from "@/components/ui/button";
 import { site } from "@/lib/site";
 import { HeaderAuth } from "./header-auth";
 import { Logo } from "./logo";
+import { MainNav } from "./main-nav";
 import { MobileNav } from "./mobile-nav";
-import { NAV_LINKS } from "./nav-links";
 import { ThemeToggle } from "./theme-toggle";
 
 // Sticky 64px header (design.md 5): 80% background with blur, 1px bottom border.
@@ -18,13 +17,7 @@ export function SiteHeader() {
         <Link href="/" aria-label={`${site.name} home`}>
           <Logo markOnPhones />
         </Link>
-        <nav aria-label="Main" className="hidden items-center gap-1 sm:flex">
-          {NAV_LINKS.map((link) => (
-            <Button key={link.href} variant="ghost" size="sm" asChild>
-              <Link href={link.href}>{link.label}</Link>
-            </Button>
-          ))}
-        </nav>
+        <MainNav />
 
         <div className="ml-auto flex items-center gap-2">
           <ThemeToggle />

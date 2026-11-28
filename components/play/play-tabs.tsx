@@ -3,11 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
+import { features } from "@/lib/features";
+
 const MODES = [
   { href: "/play", label: "1v1 race" },
   { href: "/play/territory", label: "Territory" },
-  { href: "/ninjathons", label: "Ninjathons" },
-] as const;
+  ...(features.ninjathonEvents ? [{ href: "/ninjathons", label: "Ninjathons" }] : []),
+];
 
 /** The play modes, as links so each has its own address. */
 export function PlayTabs() {

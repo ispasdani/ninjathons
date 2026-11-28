@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { features } from "@/lib/features";
 import { site } from "@/lib/site";
 import { Logo } from "./logo";
 
@@ -10,10 +11,11 @@ const COLUMNS = [
     label: "Platform",
     links: [
       ["/problems", "Practice"],
-      ["/play", "1v1 and Territory"],
+      ["/play", "1v1 race"],
+      ["/play/territory", "Territory"],
       ["/daily", "Daily challenge"],
       ["/weekly", "Weekly challenge"],
-      ["/ninjathons", "Ninjathons"],
+      ...(features.ninjathonEvents ? [["/ninjathons", "Ninjathons"]] : []),
     ],
   },
   {
@@ -21,6 +23,7 @@ const COLUMNS = [
     links: [
       ["/learn", "Roadmaps"],
       ["/learn", "Tutorials"],
+      ["/blog", "Blog"],
     ],
   },
   {
@@ -49,7 +52,7 @@ export function SiteFooter() {
           <div className="col-span-2 flex flex-col gap-3 md:col-span-1">
             <Logo height={22} />
             <span className="text-[13px] leading-[19px] text-muted-foreground">
-              Coding challenges, 1v1 and Territory matches, roadmaps and ninjathons.
+              Coding challenges, 1v1 and Territory matches, and roadmaps.
             </span>
           </div>
           {COLUMNS.map((column) => (

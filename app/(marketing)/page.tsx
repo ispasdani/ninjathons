@@ -17,7 +17,9 @@ import {
   ResearchAndCoach,
   Roadmaps,
 } from "@/components/home/sections";
+import { NinjathonsComingSoon } from "@/components/home/coming-soon";
 import { api } from "@/convex/_generated/api";
+import { features } from "@/lib/features";
 
 function monthly(price: { amount: number; currency: string } | null) {
   if (!price) return null;
@@ -48,9 +50,10 @@ export default async function HomePage() {
       <Progression />
       <Leaderboards />
       <Profiles />
-      <Ninjathons />
+      {features.ninjathonEvents && <Ninjathons />}
       <Pricing proPrice={monthly(prices?.month ?? null)} />
       <FinalCta />
+      {!features.ninjathonEvents && <NinjathonsComingSoon />}
     </>
   );
 }

@@ -28,7 +28,7 @@ const SCORING = [
   ["RANKED 1V1 WIN", "25 XP"],
   ["TERRITORY 1ST", "40 XP"],
   ["DAILY + STREAK", "UP TO 80 XP"],
-  ["NINJATHON ENTRY", "200 XP"],
+  ["WEEKLY FULL SET", "+100 XP"],
 ];
 
 const WINDOWS = [
