@@ -1,0 +1,12 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f5f5f4;
+}
+figure {
+  margin: 0;
+}
+.img {
+  height: 120px;
+  background: #93c5fd;
+}

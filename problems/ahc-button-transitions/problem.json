@@ -1,0 +1,15 @@
+{
+  "slug": "ahc-button-transitions",
+  "title": "Smooth Button States",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "transitions"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

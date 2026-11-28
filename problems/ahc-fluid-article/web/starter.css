@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+}
+.article {
+  width: 680px;
+  margin: 0 auto;
+}
+.article img {
+  width: 1200px;
+}
+.pullquote {
+  width: 500px;
+}
+pre {
+  background: #f3f4f6;
+}

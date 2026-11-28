@@ -1,0 +1,21 @@
+{
+  "slug": "ahc-portfolio",
+  "title": "Project: Portfolio Page",
+  "difficulty": "hard",
+  "tags": [
+    "html",
+    "css",
+    "responsive",
+    "project"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    380,
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

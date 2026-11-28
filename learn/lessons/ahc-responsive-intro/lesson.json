@@ -1,0 +1,8 @@
+{
+  "title": "Introduction to responsive design",
+  "summary": "Designing one page for every screen: the viewport meta tag, fluid widths, flexible media, and testing at many sizes.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-fluid-article"
+  ]
+}

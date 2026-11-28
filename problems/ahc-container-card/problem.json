@@ -1,0 +1,19 @@
+{
+  "slug": "ahc-container-card",
+  "title": "A Card That Fits Its Container",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "container-queries",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    1100
+  ],
+  "status": "beta",
+  "version": 1
+}

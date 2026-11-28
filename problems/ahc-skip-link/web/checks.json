@@ -1,0 +1,37 @@
+[
+  {
+    "selector": "body > a:first-child",
+    "text": true,
+    "attributes": [
+      "href",
+      "class"
+    ],
+    "styles": [
+      "position",
+      "top",
+      "left",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": "nav a",
+    "text": true,
+    "attributes": [
+      "href"
+    ],
+    "box": true
+  },
+  {
+    "selector": "main",
+    "attributes": [
+      "id",
+      "tabindex"
+    ]
+  },
+  {
+    "selector": "main h1",
+    "text": true,
+    "box": true
+  }
+]

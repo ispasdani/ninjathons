@@ -1,0 +1,25 @@
+[
+  {
+    "selector": ".drawer",
+    "styles": [
+      "position",
+      "left",
+      "transform",
+      "transition-property",
+      "transition-duration",
+      "transition-timing-function"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".scrim",
+    "styles": [
+      "opacity",
+      "pointer-events",
+      "transition-property",
+      "transition-duration",
+      "display"
+    ],
+    "box": true
+  }
+]

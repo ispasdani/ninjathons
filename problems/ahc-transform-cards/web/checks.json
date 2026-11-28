@@ -1,0 +1,20 @@
+[
+  {
+    "selector": ".photos",
+    "styles": [
+      "display",
+      "column-gap",
+      "padding-top"
+    ]
+  },
+  {
+    "selector": ".photo",
+    "styles": [
+      "transform",
+      "box-shadow",
+      "background-color",
+      "padding-bottom"
+    ],
+    "box": true
+  }
+]

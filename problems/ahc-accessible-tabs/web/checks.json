@@ -1,0 +1,32 @@
+[
+  {
+    "selector": "[role=tablist]",
+    "attributes": [
+      "aria-label"
+    ]
+  },
+  {
+    "selector": "[role=tablist] > [role=tab]",
+    "text": true,
+    "attributes": [
+      "type",
+      "id",
+      "aria-controls",
+      "aria-selected",
+      "tabindex"
+    ]
+  },
+  {
+    "selector": "[role=tabpanel]",
+    "attributes": [
+      "id",
+      "aria-labelledby",
+      "tabindex",
+      "hidden"
+    ]
+  },
+  {
+    "selector": "[role=tabpanel] > p",
+    "text": true
+  }
+]

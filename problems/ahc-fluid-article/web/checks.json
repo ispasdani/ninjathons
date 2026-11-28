@@ -1,0 +1,39 @@
+[
+  {
+    "selector": ".article",
+    "styles": [
+      "padding-top"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".article img",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".article p",
+    "styles": [
+      "line-height"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".pullquote",
+    "styles": [
+      "font-style",
+      "border-left-color",
+      "border-left-width"
+    ],
+    "box": true
+  },
+  {
+    "selector": "pre",
+    "styles": [
+      "overflow-x"
+    ],
+    "box": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Colour and contrast",
+  "summary": "Contrast ratios and how they're calculated, WCAG thresholds, not relying on colour alone, and designing for colour blindness.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-contrast-ratio"
+  ]
+}

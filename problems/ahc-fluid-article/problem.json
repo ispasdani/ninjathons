@@ -1,0 +1,19 @@
+{
+  "slug": "ahc-fluid-article",
+  "title": "A Fluid Article",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    360,
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

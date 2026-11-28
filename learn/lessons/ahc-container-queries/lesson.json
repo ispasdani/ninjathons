@@ -1,0 +1,8 @@
+{
+  "title": "Container queries",
+  "summary": "Components that respond to the space they're given rather than the screen: container-type, @container, and container units.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-container-card"
+  ]
+}

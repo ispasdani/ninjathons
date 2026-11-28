@@ -1,0 +1,13 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+[role="tablist"] {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #d1d5db;
+}
+[role="tab"][aria-selected="true"] {
+  border-bottom: 2px solid #4f46e5;
+}

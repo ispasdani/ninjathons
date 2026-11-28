@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+.qty {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0;
+}
+.reviews {
+  height: 60px;
+  overflow: auto;
+  border: 1px solid #e5e7eb;
+  margin-top: 12px;
+}

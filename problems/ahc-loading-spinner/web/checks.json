@@ -1,0 +1,33 @@
+[
+  {
+    "selector": ".loader",
+    "styles": [
+      "display",
+      "flex-direction",
+      "align-items"
+    ]
+  },
+  {
+    "selector": ".spinner",
+    "styles": [
+      "border-top-color",
+      "border-left-color",
+      "border-top-left-radius",
+      "animation-name",
+      "animation-duration",
+      "animation-timing-function",
+      "animation-iteration-count"
+    ]
+  },
+  {
+    "selector": ".label",
+    "styles": [
+      "font-size",
+      "color",
+      "animation-name",
+      "animation-duration",
+      "animation-direction",
+      "animation-iteration-count"
+    ]
+  }
+]

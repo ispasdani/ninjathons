@@ -1,0 +1,25 @@
+[
+  {
+    "selector": "a",
+    "text": true,
+    "attributes": [
+      "href"
+    ]
+  },
+  {
+    "selector": "article > h2 > a",
+    "text": true
+  },
+  {
+    "selector": "article > p",
+    "text": true
+  },
+  {
+    "selector": "article button",
+    "text": true,
+    "attributes": [
+      "type",
+      "aria-label"
+    ]
+  }
+]

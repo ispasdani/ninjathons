@@ -1,0 +1,9 @@
+body {
+  margin: 16px;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #e5e7eb;
+}

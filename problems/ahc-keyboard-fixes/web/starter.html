@@ -1,0 +1,16 @@
+<form class="product">
+  <div class="swatches">
+    <div class="swatch selected" onclick="pick('sand')">Sand</div>
+    <div class="swatch" onclick="pick('moss')">Moss</div>
+    <div class="swatch" onclick="pick('night')">Night</div>
+  </div>
+  <div class="qty">
+    <span onclick="dec()">−</span>
+    <output id="qty">1</output>
+    <span onclick="inc()">+</span>
+  </div>
+  <div onclick="submit()" tabindex="3">Add to basket</div>
+  <section class="reviews">
+    <p>Fits perfectly.</p>
+  </section>
+</form>

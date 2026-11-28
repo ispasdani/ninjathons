@@ -1,0 +1,47 @@
+[
+  {
+    "selector": ".hero",
+    "styles": [
+      "display",
+      "text-align",
+      "color",
+      "background-image",
+      "padding-top"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".hero h1",
+    "styles": [
+      "font-size",
+      "font-weight",
+      "line-height",
+      "animation-name",
+      "animation-duration",
+      "animation-fill-mode",
+      "animation-delay"
+    ]
+  },
+  {
+    "selector": ".hero p",
+    "styles": [
+      "font-size",
+      "max-width",
+      "animation-name",
+      "animation-delay"
+    ]
+  },
+  {
+    "selector": ".cta",
+    "styles": [
+      "display",
+      "background-color",
+      "color",
+      "border-top-left-radius",
+      "text-decoration-line",
+      "transition-property",
+      "animation-name",
+      "animation-delay"
+    ]
+  }
+]

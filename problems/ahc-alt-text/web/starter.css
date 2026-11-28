@@ -1,0 +1,10 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+img {
+  display: block;
+  margin: 8px 0;
+  background: #e5e7eb;
+}

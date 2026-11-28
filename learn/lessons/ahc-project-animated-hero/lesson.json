@@ -1,0 +1,8 @@
+{
+  "title": "Project: Animated landing hero",
+  "summary": "A landing-page hero with a gradient, fluid type and a staggered entrance animation that respects reduced-motion preferences.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-animated-hero"
+  ]
+}

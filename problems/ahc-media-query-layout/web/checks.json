@@ -1,0 +1,34 @@
+[
+  {
+    "selector": ".site-header",
+    "styles": [
+      "display",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".site-header nav",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu-button",
+    "styles": [
+      "display"
+    ]
+  },
+  {
+    "selector": ".layout",
+    "box": true
+  },
+  {
+    "selector": ".layout > *",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  }
+]

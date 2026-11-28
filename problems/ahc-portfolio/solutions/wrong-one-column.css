@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+}
+.intro {
+  padding: 32px 20px;
+  background: #fef3c7;
+  display: grid;
+  gap: 20px;
+  justify-items: center;
+  text-align: center;
+}
+.intro img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.intro h1 {
+  font-size: 32px;
+  margin: 0;
+}
+.work {
+  padding: 32px 20px;
+}
+.work h2 {
+  margin-top: 0;
+}
+.projects {
+  display: grid;
+  gap: 24px;
+}
+.project {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.project img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.project .body {
+  padding: 16px;
+}
+.contact {
+  padding: 32px 20px;
+  background: #1f2937;
+  color: white;
+  text-align: center;
+}
+.contact a {
+  color: #fcd34d;
+}
+@media (min-width: 760px) {
+  .intro {
+    grid-template-columns: 200px 1fr;
+    justify-items: start;
+    text-align: left;
+    padding: 48px 64px;
+  }
+  .intro img {
+    width: 200px;
+    height: 200px;
+  }
+  .intro h1 {
+    font-size: 48px;
+  }
+  .work {
+    padding: 48px 64px;
+  }
+  .projects {
+  }
+}

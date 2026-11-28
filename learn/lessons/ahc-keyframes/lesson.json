@@ -1,0 +1,8 @@
+{
+  "title": "Keyframe animations",
+  "summary": "Multi-step animations with @keyframes: duration, iteration, direction, fill mode, staggering, and when to use them instead of transitions.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-loading-spinner"
+  ]
+}

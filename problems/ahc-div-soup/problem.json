@@ -1,0 +1,16 @@
+{
+  "slug": "ahc-div-soup",
+  "title": "Fixing Div Soup",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "accessibility",
+    "semantics"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

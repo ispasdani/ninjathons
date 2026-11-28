@@ -1,0 +1,15 @@
+{
+  "slug": "ahc-meaningful-links",
+  "title": "Links and Buttons That Make Sense",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "accessibility"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

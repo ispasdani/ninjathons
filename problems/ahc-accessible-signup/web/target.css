@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  max-width: 440px;
+}
+.field {
+  margin-bottom: 16px;
+}
+.field label {
+  display: block;
+  font-weight: 600;
+}
+.error {
+  color: #b91c1c;
+}
+.hint {
+  color: #4b5563;
+}
+[role="alert"] {
+  border: 3px solid #b91c1c;
+  padding: 12px;
+  margin-bottom: 16px;
+}

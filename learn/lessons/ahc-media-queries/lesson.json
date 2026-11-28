@@ -1,0 +1,8 @@
+{
+  "title": "Media queries",
+  "summary": "Changing styles at breakpoints, mobile-first min-width queries, choosing breakpoints from content, and queries for preferences and input.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-media-query-layout"
+  ]
+}

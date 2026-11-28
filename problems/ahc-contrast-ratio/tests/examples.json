@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "foreground": "#000000",
+      "background": "#ffffff"
+    },
+    "output": "21.00 AAA, AA, AA large"
+  },
+  {
+    "input": {
+      "foreground": "#767676",
+      "background": "#ffffff"
+    },
+    "output": "4.54 AA, AA large"
+  },
+  {
+    "input": {
+      "foreground": "#ffffff",
+      "background": "#4f46e5"
+    },
+    "output": "6.28 AA, AA large"
+  },
+  {
+    "input": {
+      "foreground": "#999999",
+      "background": "#ffffff"
+    },
+    "output": "2.84 fail"
+  }
+]

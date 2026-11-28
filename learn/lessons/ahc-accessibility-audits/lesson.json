@@ -1,0 +1,8 @@
+{
+  "title": "Testing and auditing accessibility",
+  "summary": "Automated checkers and what they miss, manual keyboard and screen reader testing, zoom and reflow, and writing an audit.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-audit-report"
+  ]
+}

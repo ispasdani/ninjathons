@@ -1,0 +1,83 @@
+[
+  {
+    "selector": "h1",
+    "text": true,
+    "attributes": [
+      "id"
+    ]
+  },
+  {
+    "selector": "form",
+    "attributes": [
+      "aria-labelledby",
+      "novalidate"
+    ]
+  },
+  {
+    "selector": "[role=alert] p",
+    "text": true
+  },
+  {
+    "selector": "[role=alert] a",
+    "text": true,
+    "attributes": [
+      "href"
+    ]
+  },
+  {
+    "selector": ".field > label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": ".field > input",
+    "attributes": [
+      "id",
+      "name",
+      "type",
+      "autocomplete",
+      "required",
+      "minlength",
+      "aria-invalid",
+      "aria-describedby"
+    ]
+  },
+  {
+    "selector": ".field > p",
+    "text": true,
+    "attributes": [
+      "id",
+      "class"
+    ]
+  },
+  {
+    "selector": "fieldset > legend",
+    "text": true
+  },
+  {
+    "selector": "fieldset input",
+    "attributes": [
+      "type",
+      "name",
+      "value",
+      "id",
+      "checked"
+    ]
+  },
+  {
+    "selector": "fieldset label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": "form > button",
+    "text": true,
+    "attributes": [
+      "type"
+    ]
+  }
+]
