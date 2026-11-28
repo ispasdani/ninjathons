@@ -1,0 +1,8 @@
+{
+  "title": "Introduction to CSS Grid",
+  "summary": "Two-dimensional layout: grid containers and items, columns, rows and gaps, and how grid differs from flexbox.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-grid-basics"
+  ]
+}

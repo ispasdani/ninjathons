@@ -1,0 +1,32 @@
+{
+  "slug": "ihc-flatten-nesting",
+  "title": "Flatten Nested CSS",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "strings",
+    "stacks"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "flattenNesting",
+    "params": [
+      {
+        "name": "lines",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-selector-practice",
+  "title": "Selectors Without Classes",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "selectors"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -30,6 +30,12 @@ export const ROADMAP_BADGES = [
   { slug: "programming-basics", title: "Programming basics", name: "Basics done" },
   { slug: "data-structures-and-algorithms", title: "Data structures and algorithms", name: "Algorithmist" },
   { slug: "interview-prep", title: "Interview prep", name: "Interview ready" },
+  { slug: "intermediate-html-and-css", title: "Intermediate HTML and CSS", name: "Layout crafter" },
+  { slug: "javascript", title: "JavaScript", name: "Script ninja" },
+  { slug: "advanced-html-and-css", title: "Advanced HTML and CSS", name: "Polished pages" },
+  { slug: "react", title: "React", name: "Component builder" },
+  { slug: "databases", title: "Databases", name: "Query master" },
+  { slug: "nodejs", title: "NodeJS", name: "Back-end ninja" },
 ];
 
 const languages = Object.keys(LANGUAGES) as Language[];

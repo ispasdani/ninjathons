@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-type-scale",
+  "title": "Type Scale with rem and em",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "units"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

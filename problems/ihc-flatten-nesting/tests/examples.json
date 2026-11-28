@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "lines": [
+        ".card {",
+        "  padding: 16px;",
+        "  .title {",
+        "    font-weight: 700;",
+        "  }",
+        "  &:hover {",
+        "    border-color: blue;",
+        "  }",
+        "}"
+      ]
+    },
+    "output": [
+      ".card { padding: 16px; }",
+      ".card .title { font-weight: 700; }",
+      ".card:hover { border-color: blue; }"
+    ]
+  },
+  {
+    "input": {
+      "lines": [
+        "nav {",
+        "  ul {",
+        "    li {",
+        "      display: inline;",
+        "    }",
+        "  }",
+        "}"
+      ]
+    },
+    "output": [
+      "nav ul li { display: inline; }"
+    ],
+    "explanation": "nav and nav ul have no declarations, so only the innermost rule is printed."
+  }
+]

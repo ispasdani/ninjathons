@@ -1,0 +1,8 @@
+{
+  "title": "Choices: radios, checkboxes and selects",
+  "summary": "Picking the right control for a question, grouping with fieldset and legend, and what each control sends.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-pizza-order"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Positioning",
+  "summary": "static, relative, absolute, fixed and sticky: what each does, what it's positioned against, and the patterns they unlock.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-avatar-badge"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Sizing tracks",
+  "summary": "fr units, repeat(), minmax(), explicit and implicit tracks, and how the browser shares out space.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-grid-tracks"
+  ]
+}

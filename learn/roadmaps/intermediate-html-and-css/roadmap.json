@@ -1,0 +1,56 @@
+{
+  "title": "Intermediate HTML and CSS",
+  "summary": "Beyond the basics: tables, SVG and semantic structure, the cascade in depth, positioning, custom properties, real forms, and CSS Grid, finished with four page-building projects.",
+  "order": 4,
+  "modules": [
+    {
+      "slug": "more-html",
+      "title": "More HTML",
+      "summary": "Emmet, SVG, tables, lists and the landmark elements that give a page its structure.",
+      "free": true,
+      "lessons": ["ihc-emmet", "ihc-svg", "ihc-tables", "ihc-lists-in-depth", "ihc-page-structure"]
+    },
+    {
+      "slug": "text-and-the-cascade",
+      "title": "Text and the cascade",
+      "summary": "Resets, units, typography, backgrounds and shadows, and exactly how the browser decides which rule wins.",
+      "free": false,
+      "lessons": ["ihc-default-styles", "ihc-css-units", "ihc-text-styles", "ihc-more-css-properties", "ihc-the-cascade"]
+    },
+    {
+      "slug": "selectors-and-positioning",
+      "title": "Selectors and positioning",
+      "summary": "Combinators, attribute selectors, pseudo-classes and pseudo-elements, positioning and z-index.",
+      "free": false,
+      "lessons": ["ihc-advanced-selectors", "ihc-pseudo-classes-and-elements", "ihc-positioning", "ihc-stacking"]
+    },
+    {
+      "slug": "css-power-tools",
+      "title": "CSS power tools",
+      "summary": "calc and clamp, custom properties, browser support, and what frameworks and preprocessors add.",
+      "free": false,
+      "lessons": ["ihc-css-functions", "ihc-custom-properties", "ihc-browser-compatibility", "ihc-frameworks-and-preprocessors"]
+    },
+    {
+      "slug": "forms",
+      "title": "Forms",
+      "summary": "Sending data, choosing controls, built-in validation and styling, ending with a full sign-up page.",
+      "free": false,
+      "lessons": ["ihc-form-basics", "ihc-form-controls", "ihc-form-validation", "ihc-styling-forms", "ihc-project-sign-up-page"]
+    },
+    {
+      "slug": "grid",
+      "title": "CSS Grid",
+      "summary": "Two-dimensional layout: tracks, placement, responsive grids, named areas, and when to use flexbox instead.",
+      "free": false,
+      "lessons": ["ihc-grid-intro", "ihc-grid-tracks", "ihc-grid-placement", "ihc-grid-advanced", "ihc-grid-areas", "ihc-flexbox-or-grid"]
+    },
+    {
+      "slug": "projects",
+      "title": "Projects",
+      "summary": "A menu card, a pricing section, a photo gallery and an admin dashboard.",
+      "free": false,
+      "lessons": ["ihc-project-menu-card", "ihc-project-pricing-table", "ihc-project-photo-gallery", "ihc-project-admin-dashboard"]
+    }
+  ]
+}

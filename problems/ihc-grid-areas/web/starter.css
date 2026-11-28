@@ -1,0 +1,8 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 24px;
+}
+.app > * {
+  background: #e0e7ff;
+  padding: 12px;
+}

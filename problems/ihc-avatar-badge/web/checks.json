@@ -1,0 +1,35 @@
+[
+  {
+    "selector": ".header",
+    "styles": [
+      "position",
+      "top",
+      "border-bottom-width"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".avatar",
+    "styles": [
+      "position"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".avatar img",
+    "styles": [
+      "border-top-left-radius"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".badge",
+    "styles": [
+      "position",
+      "background-color",
+      "color",
+      "font-weight"
+    ],
+    "box": true
+  }
+]

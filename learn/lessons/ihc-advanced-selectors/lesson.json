@@ -1,0 +1,8 @@
+{
+  "title": "Advanced selectors",
+  "summary": "Child, sibling and attribute selectors: reaching exactly the elements you mean without adding classes everywhere.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-selector-practice"
+  ]
+}

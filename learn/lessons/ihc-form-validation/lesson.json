@@ -1,0 +1,8 @@
+{
+  "title": "Form validation in HTML",
+  "summary": "Required fields, lengths, ranges and patterns checked by the browser, the matching CSS states, and helpful error messages.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-validated-fields"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Browser compatibility",
+  "summary": "How new CSS reaches browsers, checking support with Can I use and Baseline, @supports, and progressive enhancement.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-browser-coverage"
+  ]
+}

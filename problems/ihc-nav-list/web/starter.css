@@ -1,0 +1,14 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+.menu a {
+  color: #2563eb;
+}

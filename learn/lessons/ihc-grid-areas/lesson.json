@@ -1,0 +1,8 @@
+{
+  "title": "Named lines and template areas",
+  "summary": "Drawing a layout in ASCII with grid-template-areas, naming lines, and rearranging a layout by changing one property.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-grid-areas"
+  ]
+}

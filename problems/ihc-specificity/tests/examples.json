@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "selector": "nav ul li a"
+    },
+    "output": [
+      0,
+      0,
+      4
+    ],
+    "explanation": "Four element names."
+  },
+  {
+    "input": {
+      "selector": "#main .card:hover > p::first-line"
+    },
+    "output": [
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "input": {
+      "selector": "a:not(.external, #home)"
+    },
+    "output": [
+      1,
+      0,
+      1
+    ],
+    "explanation": ":not counts its most specific argument, #home."
+  }
+]

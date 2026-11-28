@@ -1,0 +1,25 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body, h1, p, ul {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+button {
+  font: inherit;
+}
+body {
+  font-family: system-ui, sans-serif;
+  padding: 24px;
+  width: 400px;
+}
+.stack > * + * {
+  margin-top: 16px;
+}

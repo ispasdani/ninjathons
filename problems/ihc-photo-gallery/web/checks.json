@@ -1,0 +1,33 @@
+[
+  {
+    "selector": ".gallery",
+    "styles": [
+      "display",
+      "grid-auto-flow"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".gallery figure",
+    "styles": [
+      "border-top-left-radius"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".gallery img",
+    "styles": [
+      "object-fit"
+    ],
+    "box": true
+  },
+  {
+    "selector": "figcaption",
+    "styles": [
+      "position",
+      "color",
+      "background-color"
+    ],
+    "box": true
+  }
+]

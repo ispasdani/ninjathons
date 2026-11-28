@@ -1,0 +1,8 @@
+{
+  "title": "Page structure and landmarks",
+  "summary": "Header, nav, main, article, section, aside and footer: what each means, and how they turn a page into something people can navigate.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-article-layout"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Project: Sign-up page",
+  "summary": "Build a complete two-panel sign-up page from a brief, putting HTML forms, validation and layout together.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-signup-page"
+  ]
+}

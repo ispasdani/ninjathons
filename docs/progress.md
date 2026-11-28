@@ -26,6 +26,11 @@ Content track: 88 of 150–200 problems (5 of them HTML and CSS), 20 of ~20 tuto
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
 
+### 28 Nov 2026 · Web development roadmaps
+- **Six new roadmaps** (orders 4 to 9) on the full-stack JavaScript topics: Intermediate HTML and CSS, JavaScript, Advanced HTML and CSS, React, Databases, NodeJS. The topics and their order follow the usual full-stack path, but every lesson, example, exercise and project is written from scratch (the best-known free curriculum is CC BY-NC-SA, which a Pro product can't reuse). Each course has more lessons and projects than that path. Outline and conventions: [curriculum](notes/curriculum.md#web-development-roadmaps-28-nov-2026).
+- **Roadmap size limits raised** to 4 to 10 modules of 2 to 6 lessons (`scripts/lib/learn.ts`, decisions §17), and a badge per new roadmap in `ROADMAP_BADGES`.
+- **Intermediate HTML and CSS:** 7 modules, 33 lessons (5 of them projects), 33 new exercises in `problems/ihc-*`: 30 web challenges and 3 function problems (Selector Specificity, Browser Coverage, Flatten Nested CSS).
+
 ### 28 Nov 2026 · Ninjathons hidden, new nav, blog
 - **Ninjathon events are hidden** until they open: `lib/features.ts` turns them on only when `NEXT_PUBLIC_NINJATHON_EVENTS=on`. While off, `/ninjathons` and every event page answer 404 (`app/(app)/ninjathons/layout.tsx`), and the Play tabs, footer, Ninjathons board, Ninjathons badges, home page section, mode card and copy leave them out. The admin pages and the Convex functions stay as they are (admins only; no events are published). Turning the variable on brings everything back.
 - **Coming-soon window** in the bottom-right corner of the home page (`components/home/coming-soon.tsx`), shorter on phones. Closing it is remembered in that browser.

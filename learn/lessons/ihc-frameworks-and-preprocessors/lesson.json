@@ -1,0 +1,8 @@
+{
+  "title": "Frameworks and preprocessors",
+  "summary": "What Bootstrap, Tailwind and Sass give you, what they cost, and nesting, which plain CSS can now do too.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-flatten-nesting"
+  ]
+}

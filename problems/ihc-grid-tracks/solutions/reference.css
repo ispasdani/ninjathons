@@ -1,0 +1,18 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 24px;
+  width: 760px;
+}
+.tile {
+  background: #c7d2fe;
+  padding: 12px;
+  border-radius: 6px;
+}
+.layout {
+  width: 700px;
+  display: grid;
+  grid-template-columns: 200px 1fr 2fr;
+  grid-template-rows: 60px 120px;
+  grid-auto-rows: 40px;
+  gap: 12px;
+}

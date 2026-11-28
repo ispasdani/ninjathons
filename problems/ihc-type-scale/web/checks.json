@@ -1,0 +1,39 @@
+[
+  {
+    "selector": "h1",
+    "styles": [
+      "font-size",
+      "margin-bottom"
+    ],
+    "box": true
+  },
+  {
+    "selector": "h2",
+    "styles": [
+      "font-size",
+      "margin-bottom"
+    ],
+    "box": true
+  },
+  {
+    "selector": "p",
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".note",
+    "styles": [
+      "font-size"
+    ]
+  },
+  {
+    "selector": ".card",
+    "styles": [
+      "padding-top",
+      "padding-left"
+    ],
+    "box": true
+  }
+]

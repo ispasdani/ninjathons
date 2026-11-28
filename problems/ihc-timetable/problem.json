@@ -1,0 +1,16 @@
+{
+  "slug": "ihc-timetable",
+  "title": "Class Timetable",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "tables",
+    "accessibility"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

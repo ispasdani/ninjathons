@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-styled-inputs",
+  "title": "Styled Form Fields",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "forms"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

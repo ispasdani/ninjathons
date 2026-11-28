@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-article-layout",
+  "title": "Blog Post Skeleton",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "semantics"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

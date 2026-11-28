@@ -1,0 +1,32 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 24px;
+}
+.app > * {
+  background: #e0e7ff;
+  padding: 12px;
+}
+.app {
+  width: 760px;
+  height: 480px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  grid-template-rows: 64px 1fr 48px;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+  gap: 12px;
+}
+header {
+  grid-area: header;
+}
+nav {
+  grid-area: sidebar;
+}
+main {
+  grid-area: content;
+}
+footer {
+  grid-area: footer;
+}

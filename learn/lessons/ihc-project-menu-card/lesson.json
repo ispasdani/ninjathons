@@ -1,0 +1,8 @@
+{
+  "title": "Project: Café menu card",
+  "summary": "A print-style menu built from semantic HTML and careful typography: tables for prices, spacing and a little decoration.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-menu-card"
+  ]
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "selector": ".card",
+    "styles": [
+      "background-color",
+      "color",
+      "border-top-left-radius",
+      "border-top-color",
+      "padding-top"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card a",
+    "styles": [
+      "color"
+    ]
+  },
+  {
+    "selector": ".card .tag",
+    "styles": [
+      "background-color"
+    ]
+  }
+]

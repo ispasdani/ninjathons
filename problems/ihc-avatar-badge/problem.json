@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-avatar-badge",
+  "title": "Avatar with a Badge",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "positioning"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

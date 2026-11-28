@@ -1,0 +1,8 @@
+{
+  "title": "SVG: drawing with markup",
+  "summary": "Vector graphics written as HTML-like elements: the viewBox, basic shapes, paths, and making icons accessible.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-svg-badge"
+  ]
+}

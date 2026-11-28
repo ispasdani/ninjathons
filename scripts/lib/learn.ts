@@ -20,9 +20,9 @@ export const ROADMAPS_DIR = "learn/roadmaps";
 const MIN_EXERCISES = 1;
 const MAX_EXERCISES = 3;
 const MIN_MODULES = 4;
-const MAX_MODULES = 6;
+const MAX_MODULES = 10;
 const MIN_MODULE_LESSONS = 2;
-const MAX_MODULE_LESSONS = 4;
+const MAX_MODULE_LESSONS = 6;
 
 const lessonFile = v.object({
   title: v.string(),

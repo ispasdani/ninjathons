@@ -1,0 +1,8 @@
+{
+  "title": "Tables for tabular data",
+  "summary": "Rows, header cells, captions, scope and spanning cells, and why tables are for data and never for layout.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-timetable"
+  ]
+}

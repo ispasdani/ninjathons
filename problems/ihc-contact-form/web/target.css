@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+form {
+  max-width: 420px;
+}
+p {
+  margin: 0 0 12px;
+}

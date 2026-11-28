@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-reset",
+  "title": "A Small Reset",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "defaults"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "selector": "label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": "input",
+    "attributes": [
+      "type",
+      "id",
+      "required",
+      "minlength",
+      "maxlength",
+      "pattern",
+      "min",
+      "max",
+      "aria-describedby"
+    ]
+  },
+  {
+    "selector": "#username-hint",
+    "text": true
+  },
+  {
+    "selector": "button",
+    "text": true
+  }
+]

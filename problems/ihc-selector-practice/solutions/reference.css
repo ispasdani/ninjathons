@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+}
+section > p {
+  color: #4b5563;
+}
+h2 + p {
+  margin-top: 0;
+}
+input[type="text"],
+input[type="email"] {
+  border: 1px solid #9ca3af;
+  padding: 6px;
+}
+a[href^="https"] {
+  color: #047857;
+}
+a[href$=".pdf"] {
+  font-weight: 700;
+}
+h2 ~ label {
+  display: block;
+  margin-bottom: 8px;
+}

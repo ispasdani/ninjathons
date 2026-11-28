@@ -1,0 +1,43 @@
+[
+  {
+    "selector": "body",
+    "styles": [
+      "margin-top",
+      "padding-top",
+      "padding-left"
+    ]
+  },
+  {
+    "selector": "h1",
+    "styles": [
+      "margin-bottom"
+    ],
+    "box": true
+  },
+  {
+    "selector": "p",
+    "box": true
+  },
+  {
+    "selector": "ul",
+    "styles": [
+      "list-style-type",
+      "padding-left"
+    ],
+    "box": true
+  },
+  {
+    "selector": "img",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": "button",
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  }
+]

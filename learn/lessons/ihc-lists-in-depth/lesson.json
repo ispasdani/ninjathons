@@ -1,0 +1,8 @@
+{
+  "title": "Lists in depth",
+  "summary": "Ordered, unordered and description lists, nesting, numbering attributes, and when a list is the right element.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-recipe-lists"
+  ]
+}

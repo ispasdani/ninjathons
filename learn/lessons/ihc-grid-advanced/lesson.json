@@ -1,0 +1,8 @@
+{
+  "title": "Responsive grids with auto-fit and auto-fill",
+  "summary": "Grids that choose their own number of columns, the difference between auto-fit and auto-fill, and alignment in grid.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-auto-fit-cards"
+  ]
+}

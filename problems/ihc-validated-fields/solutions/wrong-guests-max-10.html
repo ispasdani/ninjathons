@@ -1,0 +1,11 @@
+<form>
+  <p>
+    <label for="username">Username</label>
+    <input type="text" id="username" required minlength="3" maxlength="16" pattern="[A-Za-z0-9_]+" aria-describedby="username-hint">
+  </p>
+  <p id="username-hint">3 to 16 letters, numbers or underscores.</p>
+  <p><label for="guests">Guests</label> <input type="number" id="guests" required min="1" max="10"></p>
+  <p><label for="date">Date</label> <input type="date" id="date" required min="2027-01-01"></p>
+  <p><label for="website">Website</label> <input type="url" id="website"></p>
+  <button type="submit">Book</button>
+</form>

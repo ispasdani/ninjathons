@@ -1,0 +1,45 @@
+[
+  {
+    "selector": ".kicker",
+    "styles": [
+      "text-transform",
+      "font-size",
+      "letter-spacing",
+      "font-weight",
+      "color"
+    ]
+  },
+  {
+    "selector": "h2",
+    "styles": [
+      "font-size",
+      "font-weight",
+      "line-height",
+      "margin-top"
+    ]
+  },
+  {
+    "selector": ".lead",
+    "styles": [
+      "font-style",
+      "font-size",
+      "line-height"
+    ]
+  },
+  {
+    "selector": ".title-line",
+    "styles": [
+      "white-space",
+      "overflow-x",
+      "text-overflow"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".quote",
+    "styles": [
+      "text-align",
+      "text-shadow"
+    ]
+  }
+]

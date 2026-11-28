@@ -1,0 +1,13 @@
+[
+  {
+    "selector": ".app",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".app > *",
+    "box": true
+  }
+]

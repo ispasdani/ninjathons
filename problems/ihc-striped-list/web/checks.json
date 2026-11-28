@@ -1,0 +1,20 @@
+[
+  {
+    "selector": ".board",
+    "styles": [
+      "list-style-type",
+      "padding-left"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".board li",
+    "styles": [
+      "background-color",
+      "font-weight",
+      "opacity",
+      "padding-left"
+    ],
+    "box": true
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "selector": "header > h1",
+    "text": true
+  },
+  {
+    "selector": "header nav a",
+    "text": true,
+    "attributes": [
+      "href"
+    ]
+  },
+  {
+    "selector": "main > article > h2",
+    "text": true
+  },
+  {
+    "selector": "main > article p",
+    "text": true
+  },
+  {
+    "selector": "main > article time",
+    "text": true,
+    "attributes": [
+      "datetime"
+    ]
+  },
+  {
+    "selector": "main > aside > h2",
+    "text": true
+  },
+  {
+    "selector": "body > footer p",
+    "text": true
+  }
+]

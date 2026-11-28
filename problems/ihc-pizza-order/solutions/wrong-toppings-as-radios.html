@@ -1,0 +1,24 @@
+<form>
+  <fieldset>
+    <legend>Size</legend>
+    <input type="radio" name="size" value="s" id="size-s"> <label for="size-s">Small</label>
+    <input type="radio" name="size" value="m" id="size-m" checked> <label for="size-m">Medium</label>
+    <input type="radio" name="size" value="l" id="size-l"> <label for="size-l">Large</label>
+  </fieldset>
+  <fieldset>
+    <legend>Toppings</legend>
+    <input type="radio" name="toppings" value="olives" id="t-olives"> <label for="t-olives">Olives</label>
+    <input type="checkbox" name="toppings" value="mushrooms" id="t-mushrooms"> <label for="t-mushrooms">Mushrooms</label>
+    <input type="checkbox" name="toppings" value="chilli" id="t-chilli"> <label for="t-chilli">Chilli</label>
+  </fieldset>
+  <p>
+    <label for="crust">Crust</label>
+    <select id="crust" name="crust">
+      <option value="classic">Classic</option>
+      <option value="thin">Thin</option>
+      <option value="stuffed">Stuffed</option>
+    </select>
+  </p>
+  <p><label for="notes">Delivery notes</label> <textarea id="notes" name="notes"></textarea></p>
+  <button type="submit">Order</button>
+</form>

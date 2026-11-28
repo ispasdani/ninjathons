@@ -1,0 +1,32 @@
+{
+  "slug": "ihc-specificity",
+  "title": "Selector Specificity",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "strings",
+    "parsing"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "specificity",
+    "params": [
+      {
+        "name": "selector",
+        "type": "string"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

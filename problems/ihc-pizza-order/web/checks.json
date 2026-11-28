@@ -1,0 +1,48 @@
+[
+  {
+    "selector": "fieldset > legend",
+    "text": true
+  },
+  {
+    "selector": "fieldset input",
+    "attributes": [
+      "type",
+      "name",
+      "value",
+      "id",
+      "checked"
+    ]
+  },
+  {
+    "selector": "label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": "select",
+    "attributes": [
+      "id",
+      "name"
+    ]
+  },
+  {
+    "selector": "select option",
+    "text": true,
+    "attributes": [
+      "value"
+    ]
+  },
+  {
+    "selector": "textarea",
+    "attributes": [
+      "id",
+      "name"
+    ]
+  },
+  {
+    "selector": "button",
+    "text": true
+  }
+]

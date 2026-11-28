@@ -1,0 +1,13 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+nav {
+  display: flex;
+  gap: 12px;
+}
+main {
+  display: flex;
+  gap: 32px;
+}
