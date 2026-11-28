@@ -1,0 +1,8 @@
+{
+  "title": "Storing passwords safely",
+  "summary": "Why passwords are hashed, salts and work factors, bcrypt and Argon2, verifying without leaking timing, and upgrading old hashes.",
+  "tutorial": false,
+  "exercises": [
+    "node-password-hashes"
+  ]
+}

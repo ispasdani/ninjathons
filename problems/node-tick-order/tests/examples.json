@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "program": [
+        "log start",
+        "timeout log T1",
+        "immediate log I1 ; nextTick log NT-in-I1",
+        "promise log P1 ; nextTick log NT-in-P1",
+        "nextTick log NT1",
+        "promise log P2",
+        "log end"
+      ]
+    },
+    "output": [
+      "start",
+      "end",
+      "NT1",
+      "P1",
+      "P2",
+      "NT-in-P1",
+      "I1",
+      "NT-in-I1",
+      "T1"
+    ]
+  }
+]

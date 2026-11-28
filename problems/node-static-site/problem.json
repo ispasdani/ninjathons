@@ -1,0 +1,40 @@
+{
+  "slug": "node-static-site",
+  "title": "Project: Serving an Information Site",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "http",
+    "security",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "serveStatic",
+    "params": [
+      {
+        "name": "files",
+        "type": "string[]"
+      },
+      {
+        "name": "urls",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

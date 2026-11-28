@@ -1,0 +1,8 @@
+{
+  "title": "API authentication with JWTs",
+  "summary": "Token-based auth for APIs: what a JSON Web Token contains, signing and verifying, claims like exp and aud, storage, and the trade-offs against sessions.",
+  "tutorial": false,
+  "exercises": [
+    "node-jwt-claims"
+  ]
+}

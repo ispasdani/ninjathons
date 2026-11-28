@@ -575,7 +575,7 @@ Agreed 8 Oct 2026, at the start of phase 7. Adds to the roadmap's rules (Learn, 
 ### XP, badges and the Learning board
 
 - **XP (roadmap, Progression): 15 per lesson or tutorial, 100 per module,** once each, keyed `lesson:<slug>` and `module:<roadmap>:<module>`. A finished roadmap gives its badge, not more XP. Exercise solves give their normal solve XP on top.
-- **Badges (4):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
+- **Badges (4, then 10 with the six web development roadmaps on 28 Nov 2026):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
 - **Learning board:** learning XP (lessons and modules), all time and per calendar month in UTC, with Global, Country and Group scopes and ties to whoever got there first, like the Level board.
 - **Account deletion** removes the player's lesson and roadmap progress.
 

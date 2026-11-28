@@ -1,0 +1,43 @@
+{
+  "slug": "node-http-response",
+  "title": "Writing an HTTP Response",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "http",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "httpResponse",
+    "params": [
+      {
+        "name": "status",
+        "type": "int"
+      },
+      {
+        "name": "headers",
+        "type": "string[]"
+      },
+      {
+        "name": "body",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

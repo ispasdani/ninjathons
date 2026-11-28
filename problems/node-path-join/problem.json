@@ -1,0 +1,35 @@
+{
+  "slug": "node-path-join",
+  "title": "Joining Paths",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "paths",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "joinPaths",
+    "params": [
+      {
+        "name": "parts",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

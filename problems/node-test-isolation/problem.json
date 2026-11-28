@@ -1,0 +1,39 @@
+{
+  "slug": "node-test-isolation",
+  "title": "Isolating Database Tests",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "testing",
+    "databases"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runTestSuite",
+    "params": [
+      {
+        "name": "tests",
+        "type": "string[]"
+      },
+      {
+        "name": "strategy",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Forms and validation",
+  "summary": "Handling form submissions, sanitising and validating with express-validator, showing errors with the user's input preserved, and Post/Redirect/Get.",
+  "tutorial": false,
+  "exercises": [
+    "node-validate-body"
+  ]
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "users": [
+        "ana:visitor",
+        "ben:member",
+        "root:admin"
+      ],
+      "events": [
+        "view",
+        "post hello",
+        "login ana",
+        "post Is anyone here?",
+        "view",
+        "join letmein",
+        "join open-sesame",
+        "view",
+        "delete 1",
+        "login root",
+        "delete 1",
+        "view"
+      ]
+    },
+    "output": [
+      "no messages",
+      "401 log in first",
+      "hi ana",
+      "posted #1",
+      "Anonymous: Is anyone here?",
+      "403 wrong passcode",
+      "welcome to the club",
+      "ana: Is anyone here?",
+      "403 admins only",
+      "hi root",
+      "deleted #1",
+      "no messages"
+    ]
+  }
+]

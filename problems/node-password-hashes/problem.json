@@ -1,0 +1,44 @@
+{
+  "slug": "node-password-hashes",
+  "title": "Verifying Password Hashes",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "auth",
+    "security",
+    "hashing"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "verifyPasswords",
+    "params": [
+      {
+        "name": "stored",
+        "type": "string[]"
+      },
+      {
+        "name": "attempts",
+        "type": "string[]"
+      },
+      {
+        "name": "currentCost",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

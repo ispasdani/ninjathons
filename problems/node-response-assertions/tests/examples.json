@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "responseJson": "{\"status\":201,\"headers\":{\"Content-Type\":\"application/json; charset=utf-8\",\"Location\":\"/notes/7\"},\"body\":{\"id\":7,\"title\":\"Milk\",\"tags\":[\"shop\"],\"owner\":{\"name\":\"Ana\"}}}",
+      "expectations": [
+        "status 201",
+        "header content-type /json/",
+        "header location /notes/8",
+        "header X-Missing x",
+        "body owner.name \"Ana\"",
+        "body tags.0 \"food\"",
+        "length tags 1",
+        "body nope 1",
+        "teapot"
+      ]
+    },
+    "output": [
+      "ok",
+      "ok",
+      "expected header location to be \"/notes/8\", got \"/notes/7\"",
+      "expected header X-Missing, but it is missing",
+      "ok",
+      "expected body.tags.0 to equal \"food\", got \"shop\"",
+      "ok",
+      "expected body.nope to equal 1, got undefined",
+      "bad expectation"
+    ]
+  }
+]

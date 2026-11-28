@@ -1,0 +1,8 @@
+{
+  "title": "Project: Social network",
+  "summary": "The final project: a small social network with follow requests, posts, likes, comments, a feed and suggestions, bringing the whole path together.",
+  "tutorial": false,
+  "exercises": [
+    "node-social-feed"
+  ]
+}

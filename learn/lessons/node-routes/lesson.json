@@ -1,0 +1,8 @@
+{
+  "title": "Routes",
+  "summary": "Route methods and paths, route parameters, optional and wildcard segments, routers for grouping, and why route order matters.",
+  "tutorial": false,
+  "exercises": [
+    "node-express-router"
+  ]
+}

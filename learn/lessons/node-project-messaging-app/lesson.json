@@ -1,0 +1,8 @@
+{
+  "title": "Project: Messaging app",
+  "summary": "A real-time chat app with rooms, direct messages and unread counts, using WebSockets, a REST API and a database.",
+  "tutorial": false,
+  "exercises": [
+    "node-chat-rooms"
+  ]
+}

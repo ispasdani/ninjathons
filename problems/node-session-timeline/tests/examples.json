@@ -1,0 +1,36 @@
+[
+  {
+    "input": {
+      "maxAge": 100,
+      "rolling": true,
+      "events": [
+        "0 request",
+        "5 login ana",
+        "50 request",
+        "120 request",
+        "130 logout",
+        "131 restore s1",
+        "132 request",
+        "200 login ben",
+        "250 clearCookies",
+        "260 restore s2",
+        "261 request",
+        "400 request"
+      ]
+    },
+    "output": [
+      "anonymous",
+      "logged in as ana (new session s1)",
+      "ana (expires 150)",
+      "ana (expires 220)",
+      "logged out",
+      "cookie set to s1",
+      "anonymous",
+      "logged in as ben (new session s2)",
+      "cookies cleared",
+      "cookie set to s2",
+      "ben (expires 361)",
+      "anonymous"
+    ]
+  }
+]

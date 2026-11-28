@@ -1,0 +1,39 @@
+{
+  "slug": "node-response-assertions",
+  "title": "Asserting on Responses",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "testing",
+    "json"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkExpectations",
+    "params": [
+      {
+        "name": "responseJson",
+        "type": "string"
+      },
+      {
+        "name": "expectations",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "requests": [
+        "0 GET /",
+        "10 POST /new Ana|Hello there",
+        "20 POST /new |anonymous?",
+        "100 POST /new Ben|  Hi Ana  ",
+        "130 GET /",
+        "4000 GET /messages/2",
+        "90000 GET /messages/9",
+        "90000 DELETE /messages/1"
+      ]
+    },
+    "output": [
+      "200 no messages yet",
+      "302 /",
+      "400 name must be 1 to 20 characters",
+      "302 /",
+      "200 Ben: Hi Ana (just now) | Ana: Hello there (2 min ago)",
+      "200 #2 Ben: Hi Ana",
+      "404 no such message",
+      "404 not found"
+    ]
+  }
+]

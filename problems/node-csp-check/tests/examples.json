@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "policy": "default-src 'self'; script-src 'self' https://cdn.example.com/js/; img-src * data:; style-src 'self' 'unsafe-inline'",
+      "pageOrigin": "https://shop.example.com",
+      "loads": [
+        "script /app.js",
+        "script https://cdn.example.com/js/lib.js",
+        "script https://cdn.example.com/other.js",
+        "script inline",
+        "style inline",
+        "img https://images.example.org/a.png",
+        "img data:image/png;base64,AAA",
+        "connect https://api.example.com/cart",
+        "font https://shop.example.com/f.woff2"
+      ]
+    },
+    "output": [
+      "allowed",
+      "allowed",
+      "blocked by script-src",
+      "blocked by script-src",
+      "allowed",
+      "allowed",
+      "allowed",
+      "blocked by default-src",
+      "allowed"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Middleware",
+  "summary": "The request pipeline: functions that run in order, next(), built-in and third-party middleware, mounting, and error-handling middleware.",
+  "tutorial": false,
+  "exercises": [
+    "node-middleware-chain"
+  ]
+}

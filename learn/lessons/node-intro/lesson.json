@@ -1,0 +1,8 @@
+{
+  "title": "Introduction to the back end",
+  "summary": "What a server does, how the front end and back end talk over HTTP, and the jobs a back end takes on.",
+  "tutorial": false,
+  "exercises": [
+    "node-path-join"
+  ]
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "input": {
+      "status": 200,
+      "headers": [
+        "content-type: text/html; charset=utf-8",
+        "X-POWERED-BY:  me"
+      ],
+      "body": "<p>Olá</p>"
+    },
+    "output": [
+      "HTTP/1.1 200 OK",
+      "Content-Type: text/html; charset=utf-8",
+      "X-Powered-By: me",
+      "Content-Length: 11",
+      "",
+      "<p>Olá</p>"
+    ]
+  },
+  {
+    "input": {
+      "status": 204,
+      "headers": [
+        "Cache-Control: no-store",
+        "content-length: 99"
+      ],
+      "body": ""
+    },
+    "output": [
+      "HTTP/1.1 204 No Content",
+      "Cache-Control: no-store",
+      ""
+    ]
+  }
+]

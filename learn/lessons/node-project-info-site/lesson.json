@@ -1,0 +1,8 @@
+{
+  "title": "Project: Basic information site",
+  "summary": "A small website served with Node's built-in http module: routing URLs to HTML files, 404 pages, redirects, and blocking path traversal.",
+  "tutorial": false,
+  "exercises": [
+    "node-static-site"
+  ]
+}

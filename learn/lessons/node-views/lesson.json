@@ -1,0 +1,8 @@
+{
+  "title": "Views and templates",
+  "summary": "Rendering HTML on the server with a template engine, layouts and partials, passing data to views, and automatic escaping.",
+  "tutorial": false,
+  "exercises": [
+    "node-template-engine"
+  ]
+}

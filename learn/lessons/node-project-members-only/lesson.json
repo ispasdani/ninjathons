@@ -1,0 +1,8 @@
+{
+  "title": "Project: Members only",
+  "summary": "An exclusive clubhouse: sign-up with hashed passwords, sessions, a secret passcode to join, and messages whose authors only members can see.",
+  "tutorial": false,
+  "exercises": [
+    "node-members-only"
+  ]
+}

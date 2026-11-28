@@ -1,0 +1,42 @@
+[
+  {
+    "input": {
+      "parts": [
+        "/srv/app",
+        "public/",
+        "./css",
+        "../img/logo.png"
+      ]
+    },
+    "output": "/srv/app/public/img/logo.png"
+  },
+  {
+    "input": {
+      "parts": [
+        "src",
+        "/etc",
+        "nginx"
+      ]
+    },
+    "output": "/etc/nginx"
+  },
+  {
+    "input": {
+      "parts": [
+        "..",
+        "a",
+        "../../b"
+      ]
+    },
+    "output": "../../b"
+  },
+  {
+    "input": {
+      "parts": [
+        "a",
+        ".."
+      ]
+    },
+    "output": "."
+  }
+]

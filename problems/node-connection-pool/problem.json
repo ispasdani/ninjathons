@@ -1,0 +1,36 @@
+{
+  "slug": "node-connection-pool",
+  "title": "Connection Pools",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "postgres",
+    "simulation"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runPool",
+    "params": [
+      {
+        "name": "max",
+        "type": "int"
+      },
+      {
+        "name": "queries",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

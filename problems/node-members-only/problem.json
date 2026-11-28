@@ -1,0 +1,40 @@
+{
+  "slug": "node-members-only",
+  "title": "Project: Members Only",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "auth",
+    "authorization",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "membersOnly",
+    "params": [
+      {
+        "name": "users",
+        "type": "string[]"
+      },
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

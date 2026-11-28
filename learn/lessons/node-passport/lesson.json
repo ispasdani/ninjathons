@@ -1,0 +1,8 @@
+{
+  "title": "Authentication with Passport",
+  "summary": "Logging users in with Passport's local strategy, serialising users into the session, protecting routes, and defending against guessing.",
+  "tutorial": false,
+  "exercises": [
+    "node-login-lockout"
+  ]
+}

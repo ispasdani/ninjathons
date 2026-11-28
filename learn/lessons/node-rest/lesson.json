@@ -1,0 +1,8 @@
+{
+  "title": "REST APIs",
+  "summary": "Designing JSON APIs: resources and URLs, methods and their meaning, status codes, validation errors, pagination, and versioning.",
+  "tutorial": false,
+  "exercises": [
+    "node-rest-api"
+  ]
+}

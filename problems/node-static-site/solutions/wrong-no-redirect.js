@@ -1,0 +1,14 @@
+function serveStatic(files, urls) {
+  const exists = new Set(files);
+  return urls.map((url) => {
+    let path = url.split(/[?#]/)[0];
+    let decoded;
+    try { decoded = decodeURIComponent(path); } catch { return "400 bad request"; }
+    if (decoded.split("/").includes("..") || decoded.includes("\\") || decoded.includes("\0")) return "400 bad request";
+    const name = decoded === "/" ? "index" : decoded.slice(1);
+    for (const candidate of [name + ".html", name, name + "/index.html"]) {
+      if (exists.has(candidate)) return "200 " + candidate;
+    }
+    return "404 404.html";
+  });
+}

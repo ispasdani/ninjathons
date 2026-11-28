@@ -1,0 +1,8 @@
+{
+  "title": "Controllers and request data",
+  "summary": "Keeping route handlers thin with controllers, reading params, query strings and bodies, and handling errors in async handlers.",
+  "tutorial": false,
+  "exercises": [
+    "node-query-parse"
+  ]
+}

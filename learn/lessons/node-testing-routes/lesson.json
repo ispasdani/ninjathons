@@ -1,0 +1,8 @@
+{
+  "title": "Testing routes",
+  "summary": "Testing an Express app with Supertest: sending requests, asserting on status, headers and bodies, structuring the app for testing, and writing useful failure messages.",
+  "tutorial": false,
+  "exercises": [
+    "node-response-assertions"
+  ]
+}

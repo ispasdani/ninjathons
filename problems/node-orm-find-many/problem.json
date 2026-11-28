@@ -1,0 +1,40 @@
+{
+  "slug": "node-orm-find-many",
+  "title": "ORM Queries",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "orm",
+    "prisma",
+    "json"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "findMany",
+    "params": [
+      {
+        "name": "dataJson",
+        "type": "string"
+      },
+      {
+        "name": "queryJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

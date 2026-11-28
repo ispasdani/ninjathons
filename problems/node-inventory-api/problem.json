@@ -1,0 +1,36 @@
+{
+  "slug": "node-inventory-api",
+  "title": "Project: Inventory App",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "express",
+    "crud",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "inventoryApi",
+    "params": [
+      {
+        "name": "requests",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

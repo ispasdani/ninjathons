@@ -20,7 +20,7 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 88 of 150–200 problems (5 of them HTML and CSS), 20 of ~20 tutorials, 3 of 3 roadmaps, 6 of 6 weekly sets, 2 blog posts.
+Content track: 266 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts.
 
 ## Log
 
@@ -34,6 +34,10 @@ Each entry: date, phase, what was done, and anything left open. One entry per pi
 - **Advanced HTML and CSS:** 5 modules, 20 lessons (3 projects: animated hero, accessible sign-up form, portfolio), 20 new exercises in `problems/ahc-*`: 18 web challenges and 2 function problems (Contrast Checker, Accessibility Audit).
 - **React:** 7 modules, 30 lessons (4 projects: CV builder, memory game, shopping cart, Kanban board), 30 new JavaScript/TypeScript exercises in `problems/react-*`, each modelling one React idea as a plain function (keyed reconciliation, state update queues, effect timing, memo re-renders, route ranking, reducers and so on).
 - **Databases:** 4 modules, 12 lessons (2 projects: a tiny SQL engine and a library's overdue report), 12 new exercises in `problems/db-*`, in any language: the judge has no SQL, so each one implements what a query does (WHERE and ORDER BY, GROUP BY and HAVING, the four joins, ON DELETE rules, index range lookups, transactions) with the matching SQL in the statement.
+- **NodeJS:** 7 modules, 31 lessons (9 projects: information site, message board, inventory app, file uploader, members only, blog API, photo tagging, messaging app, social network), 31 new JavaScript/TypeScript exercises in `problems/node-*` (path joining, Node's event-loop phases, `require` resolution, Express route matching and middleware, templates, sessions, lockouts, CSP, CORS, JWT claims and so on).
+- **Totals:** 175 lessons and 175 new problems (48 of them HTML and CSS challenges). Each was written from a compact spec in which the reference solution computes every expected output, with at least one wrong solution that must fail. Content badge test updated to 45 badges.
+- Checked: `problems:check` with no slugs passes for every new problem, all 216 lessons, all 9 roadmaps and all 6 weekly sets. The only failures are three existing problems (Add Two Integers, Sum of a List, Two Sum) whose C++ solutions need the Docker runner image, which isn't built on this machine. Vitest passes except three Python driver tests, which fail the same way on `main` (local Python). Typecheck and lint are clean.
+- Open: seed the new content with `npm run problems:seed` (dev, then production) and look at the six roadmaps on `/learn`. Only the first module of each is free, as for the first three roadmaps.
 
 ### 28 Nov 2026 · Ninjathons hidden, new nav, blog
 - **Ninjathon events are hidden** until they open: `lib/features.ts` turns them on only when `NEXT_PUBLIC_NINJATHON_EVENTS=on`. While off, `/ninjathons` and every event page answer 404 (`app/(app)/ninjathons/layout.tsx`), and the Play tabs, footer, Ninjathons board, Ninjathons badges, home page section, mode card and copy leave them out. The admin pages and the Convex functions stay as they are (admins only; no events are published). Turning the variable on brings everything back.

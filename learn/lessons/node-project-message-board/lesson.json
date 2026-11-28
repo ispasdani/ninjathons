@@ -1,0 +1,8 @@
+{
+  "title": "Project: Mini message board",
+  "summary": "A message board with Express and EJS: listing messages, a form to post new ones, a page per message, and validation.",
+  "tutorial": false,
+  "exercises": [
+    "node-message-board"
+  ]
+}

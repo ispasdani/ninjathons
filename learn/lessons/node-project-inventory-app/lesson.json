@@ -1,0 +1,8 @@
+{
+  "title": "Project: Inventory app",
+  "summary": "A full CRUD app for a shop's stock with Express, EJS and PostgreSQL: categories and items, validation, and safe deletes.",
+  "tutorial": false,
+  "exercises": [
+    "node-inventory-api"
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "schema": [
+        "NODE_ENV enum:development,production,test default=development",
+        "PORT port default=3000",
+        "DATABASE_URL url required",
+        "SESSION_SECRET string required",
+        "TRUST_PROXY bool default=false"
+      ],
+      "env": [
+        "PORT=8080",
+        "DATABASE_URL=postgresql://app:pw@db.internal:5432/app",
+        "SESSION_SECRET=s3cret=with=equals",
+        "TRUST_PROXY=Yes"
+      ]
+    },
+    "output": [
+      "ok {\"NODE_ENV\":\"development\",\"PORT\":8080,\"DATABASE_URL\":\"postgresql://app:pw@db.internal:5432/app\",\"SESSION_SECRET\":\"s3cret=with=equals\",\"TRUST_PROXY\":true}"
+    ]
+  },
+  {
+    "input": {
+      "schema": [
+        "PORT port",
+        "DATABASE_URL url required",
+        "WORKERS int required"
+      ],
+      "env": [
+        "PORT=99999",
+        "DATABASE_URL=localhost:5432",
+        "WORKERS="
+      ]
+    },
+    "output": [
+      "PORT must be a port (1-65535)",
+      "DATABASE_URL must be a URL",
+      "WORKERS is required"
+    ]
+  }
+]

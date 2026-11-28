@@ -1,0 +1,8 @@
+{
+  "title": "Securing an Express app",
+  "summary": "The common web attacks and their defences: security headers with helmet, Content Security Policy, CSRF, rate limiting, and keeping dependencies patched.",
+  "tutorial": false,
+  "exercises": [
+    "node-csp-check"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "PostgreSQL from Node",
+  "summary": "Installing PostgreSQL, connecting with node-postgres, parameterised queries, and keeping SQL out of your controllers.",
+  "tutorial": false,
+  "exercises": [
+    "node-sql-params"
+  ]
+}

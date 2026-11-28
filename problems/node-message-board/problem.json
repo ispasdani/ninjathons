@@ -1,0 +1,35 @@
+{
+  "slug": "node-message-board",
+  "title": "Project: Mini Message Board",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "express",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "messageBoard",
+    "params": [
+      {
+        "name": "requests",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}
