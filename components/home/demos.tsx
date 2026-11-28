@@ -135,7 +135,6 @@ const BOARDS: { id: string; name: string; by: string; rows: Row[]; you: string }
   { id: "daily", name: "Daily", by: "CURRENT STREAK", rows: [["rakan", "SA", "212 days"], ["tess", "IE", "187 days"], ["hollow", "RO", "151 days"], ["pavel", "CZ", "98 days"]], you: "12 days" },
   { id: "weekly", name: "Weekly", by: "POINTS THIS WEEK", rows: [["sato_r", "JP", "900"], ["lina.k", "PL", "900"], ["kvasir", "NO", "700"], ["nora.s", "DK", "700"]], you: "500" },
   { id: "learning", name: "Learning", by: "LEARNING XP", rows: [["mira", "DK", "2,140"], ["olu", "NG", "1,955"], ["aria_p", "IN", "1,830"], ["ilse", "NL", "1,610"]], you: "465" },
-  { id: "ninjathons", name: "Ninjathons", by: "EVENT PLACEMENTS", rows: [["kvasir", "NO", "3 wins"], ["lina.k", "PL", "2 wins"], ["olu", "NG", "2 wins"], ["zeno", "IT", "1 win"]], you: "1 entry" },
 ];
 const SCOPES = [
   { id: "global", name: "Global", rank: "#1,284" },

@@ -14,6 +14,7 @@ import type { Id } from "@/convex/_generated/dataModel";
 import { countryName } from "@/lib/countries";
 import { duration } from "@/lib/duration";
 import { useNow } from "@/lib/use-now";
+import { features } from "@/lib/features";
 import { cn } from "@/lib/utils";
 
 export type BoardTab = "level" | "month" | "1v1" | "territory" | "daily" | "weekly" | "learning" | "learning-month" | "ninjathons";
@@ -31,7 +32,7 @@ const BOARDS: [BoardTab, string][] = [
   ["learning", "Learning"],
   ["learning-month", "Learning this month"],
   ["ninjathons", "Ninjathons"],
-];
+].filter(([id]) => id !== "ninjathons" || features.ninjathonEvents) as [BoardTab, string][];
 
 const ABOUT: Record<BoardTab, string> = {
   level: "Total XP from every area. XP only goes up.",

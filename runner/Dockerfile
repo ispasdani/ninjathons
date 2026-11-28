@@ -9,7 +9,11 @@
 # official images (same digest): Docker Hub limits anonymous pulls, and shared
 # CI runners hit that limit. For the same reason there is no `# syntax=` line;
 # BuildKit's built-in Dockerfile parser covers everything used here.
-FROM public.ecr.aws/docker/library/ubuntu:26.04
+# The mirror rate-limits too ("429 Data limit exceeded"), so CI retries a
+# failed build with BASE_IMAGE=docker.io/library/ubuntu:26.04: the same image
+# from Docker Hub, which rarely limits at the same moment.
+ARG BASE_IMAGE=public.ecr.aws/docker/library/ubuntu:26.04
+FROM ${BASE_IMAGE}
 
 ENV LANG=C.UTF-8
 ARG DEBIAN_FRONTEND=noninteractive

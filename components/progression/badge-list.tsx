@@ -4,6 +4,7 @@ import { useConvexAuth, useQuery } from "convex/react";
 import { Check, Lock } from "lucide-react";
 
 import { api } from "@/convex/_generated/api";
+import { features } from "@/lib/features";
 import { cn } from "@/lib/utils";
 
 const GROUPS = [
@@ -16,7 +17,7 @@ const GROUPS = [
   ["challenges", "Challenges"],
   ["learn", "Learn"],
   ["ninjathons", "Ninjathons"],
-] as const;
+].filter(([group]) => group !== "ninjathons" || features.ninjathonEvents);
 
 function rarityText(rarity: number) {
   if (rarity === 0) return "No one yet";
@@ -26,7 +27,9 @@ function rarityText(rarity: number) {
 
 /** Every badge by area, with its rarity and, when signed in, yours. */
 export function BadgeList() {
-  const badges = useQuery(api.badges.list);
+  const all = useQuery(api.badges.list);
+  // Badges for hidden features stay out of the list and the count.
+  const badges = all?.filter((b) => b.group !== "ninjathons" || features.ninjathonEvents);
   const { isAuthenticated } = useConvexAuth();
   const earned = badges?.filter((b) => b.earnedAt !== null).length ?? 0;
 

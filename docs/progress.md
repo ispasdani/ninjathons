@@ -2,7 +2,7 @@
 
 Where the build stands against the phases in the roadmap (Build order) and [decisions §12](notes/decisions.md#12-build-plan-phases). Update this file in the same commit as the work: change the phase table when a phase starts or finishes, and add a log entry, newest first.
 
-**Now:** Phase 9, Ninjathons, is done: one event ran from creation to its results page on dev. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** a signed-in pass over the ninjathon screens (registering, the team card, handing in, the admin editor and judging; `dnis` is an admin on dev), the pull request for phase 9, then phase 10, Closed beta and launch.
+**Now:** Launch focus is 1v1 races and Territory, with Daily and Weekly as bonus challenges. Ninjathon events are built (phase 9) but hidden behind `NEXT_PUBLIC_NINJATHON_EVENTS` until they open; the home page says they are coming soon. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** write blog posts for search, then phase 10, Closed beta and launch.
 
 ## Phases
 
@@ -20,11 +20,21 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 88 of 150–200 problems (5 of them HTML and CSS), 20 of ~20 tutorials, 3 of 3 roadmaps, 6 of 6 weekly sets.
+Content track: 88 of 150–200 problems (5 of them HTML and CSS), 20 of ~20 tutorials, 3 of 3 roadmaps, 6 of 6 weekly sets, 2 blog posts.
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 28 Nov 2026 · Ninjathons hidden, new nav, blog
+- **Ninjathon events are hidden** until they open: `lib/features.ts` turns them on only when `NEXT_PUBLIC_NINJATHON_EVENTS=on`. While off, `/ninjathons` and every event page answer 404 (`app/(app)/ninjathons/layout.tsx`), and the Play tabs, footer, Ninjathons board, Ninjathons badges, home page section, mode card and copy leave them out. The admin pages and the Convex functions stay as they are (admins only; no events are published). Turning the variable on brings everything back.
+- **Coming-soon window** in the bottom-right corner of the home page (`components/home/coming-soon.tsx`), shorter on phones. Closing it is remembered in that browser.
+- **The nav** has a **Play** menu (1v1 race, Territory) and a **Challenges** menu (Daily, Weekly), then Learn, Problems, Leaderboards, Badges and Blog. On phones the menus become labelled groups. The current page is highlighted. The home page now leads with 1v1 and Territory and calls Daily and Weekly a bonus.
+- **Blog** at `/blog` and `/blog/<slug>`, built at deploy time from Markdown in `content/blog/` (front matter: title, description, date, optional updated, tags, draft; see `lib/blog.ts`). Each post has a canonical link, Open Graph article tags and `BlogPosting` JSON-LD. First posts: how 1v1 races work, and Territory explained.
+- **SEO basics:** `app/sitemap.ts` (public pages and every post), `app/robots.ts` (keeps signed-in, admin and ninjathon pages out), `metadataBase` from `NEXT_PUBLIC_SITE_URL` (in `.env.example`; set it to the real domain on deploy).
+- Checked in the browser at desktop and 375 px: both menus, the phone menu, the window and closing it, the blog index and a post, `/ninjathons` 404, the sitemap and robots, no page overflow. Typecheck passes apart from the existing missing `playwright-core`; lint is clean on the changed files.
+- CI on the PR failed before any check ran: Amazon's public mirror answered `429 Data limit exceeded` for the ubuntu base image. `runner/Dockerfile` now takes `BASE_IMAGE` (the mirror by default), and both workflows retry a failed build once with Docker Hub's copy of the same image.
+- Open: `NEXT_PUBLIC_SITE_URL` must be set in Vercel before launch, or the sitemap and canonical links point at localhost.
 
 ### 14 Oct 2026 · Onboarding after sign-up, username change in Settings
 - Found in the manual test pass (1.2, 1.3). A new sign-up landed on `/` instead of `/onboarding`, since the home page has no username check and Clerk had no sign-up redirect. Clerk now falls back to `/onboarding` after sign-up; a sign-up that started from a page still goes back there, and the app layouts send it on to onboarding.
