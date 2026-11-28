@@ -1,0 +1,9 @@
+{
+  "title": "Project: Tic-tac-toe",
+  "summary": "A game split into a gameboard, players and a game controller, with as little global code as possible.",
+  "tutorial": false,
+  "exercises": [
+    "js-tic-tac-toe-winner",
+    "js-tic-tac-toe-game"
+  ]
+}

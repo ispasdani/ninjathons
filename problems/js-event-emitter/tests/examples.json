@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "ops": [
+        "on save log",
+        "once save toast",
+        "on save log",
+        "emit save",
+        "emit save",
+        "off save log",
+        "emit save",
+        "emit load"
+      ]
+    },
+    "output": [
+      "log,toast,log",
+      "log,log",
+      "log",
+      "-"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "slug": "js-json-paths",
+  "title": "Reading JSON Paths",
+  "difficulty": "easy",
+  "tags": [
+    "json",
+    "objects"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "pickPaths",
+    "params": [
+      {
+        "name": "json",
+        "type": "string"
+      },
+      {
+        "name": "paths",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

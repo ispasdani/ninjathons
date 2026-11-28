@@ -1,0 +1,8 @@
+{
+  "title": "Modern JavaScript (ECMAScript)",
+  "summary": "Who decides what JavaScript is, how features are added each year, and the modern syntax you should use every day.",
+  "tutorial": false,
+  "exercises": [
+    "js-config-merge"
+  ]
+}

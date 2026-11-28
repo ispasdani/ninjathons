@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "base": "https://api.example.com/v1/forecast?units=metric#top",
+      "params": [
+        "q=São Paulo",
+        "days=3",
+        "units=",
+        "lang=pt"
+      ]
+    },
+    "output": "https://api.example.com/v1/forecast?days=3&lang=pt&q=S%C3%A3o+Paulo#top"
+  }
+]

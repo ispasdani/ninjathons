@@ -1,0 +1,47 @@
+{
+  "slug": "js-signup-validation",
+  "title": "Sign-up Validation",
+  "difficulty": "easy",
+  "tags": [
+    "validation",
+    "regex",
+    "forms"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "validateSignup",
+    "params": [
+      {
+        "name": "username",
+        "type": "string"
+      },
+      {
+        "name": "email",
+        "type": "string"
+      },
+      {
+        "name": "password",
+        "type": "string"
+      },
+      {
+        "name": "confirm",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

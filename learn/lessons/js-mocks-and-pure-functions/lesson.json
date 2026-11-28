@@ -1,0 +1,8 @@
+{
+  "title": "Pure functions, mocks and fake timers",
+  "summary": "Designing code that's easy to test, isolating side effects, mocking dependencies, and controlling time in tests.",
+  "tutorial": false,
+  "exercises": [
+    "js-debounce-times"
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "title": "Hello World"
+    },
+    "output": "hello-world"
+  },
+  {
+    "input": {
+      "title": "Salt & Pepper"
+    },
+    "output": "salt-and-pepper"
+  },
+  {
+    "input": {
+      "title": "Crème brûlée à São Paulo"
+    },
+    "output": "creme-brulee-a-sao-paulo"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "The event loop",
+  "summary": "How one thread juggles timers, promises and events: the call stack, task queue and microtask queue, and why order sometimes surprises.",
+  "tutorial": false,
+  "exercises": [
+    "js-event-loop-order"
+  ]
+}

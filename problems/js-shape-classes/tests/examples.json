@@ -1,0 +1,19 @@
+[
+  {
+    "input": {
+      "specs": [
+        "circle 1",
+        "rect 3 4",
+        "square 2",
+        "triangle 3 4 5"
+      ]
+    },
+    "output": [
+      "Circle: 3.14",
+      "Rectangle: 12.00",
+      "Square: 4.00",
+      "Triangle: 6.00",
+      "Total: 25.14"
+    ]
+  }
+]

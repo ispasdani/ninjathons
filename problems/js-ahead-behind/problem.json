@@ -1,0 +1,40 @@
+{
+  "slug": "js-ahead-behind",
+  "title": "Ahead and Behind",
+  "difficulty": "easy",
+  "tags": [
+    "git",
+    "graphs",
+    "sets"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "aheadBehind",
+    "params": [
+      {
+        "name": "commits",
+        "type": "string[]"
+      },
+      {
+        "name": "local",
+        "type": "string"
+      },
+      {
+        "name": "remote",
+        "type": "string"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Working with remotes",
+  "summary": "Remote repositories, fetch vs pull, ahead and behind, upstream branches, and pushing safely.",
+  "tutorial": false,
+  "exercises": [
+    "js-ahead-behind"
+  ]
+}

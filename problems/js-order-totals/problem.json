@@ -1,0 +1,34 @@
+{
+  "slug": "js-order-totals",
+  "title": "Order Totals",
+  "difficulty": "easy",
+  "tags": [
+    "objects",
+    "json"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "summarizeOrders",
+    "params": [
+      {
+        "name": "json",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

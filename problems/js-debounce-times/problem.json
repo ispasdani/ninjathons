@@ -1,0 +1,38 @@
+{
+  "slug": "js-debounce-times",
+  "title": "Debounce with a Fake Clock",
+  "difficulty": "easy",
+  "tags": [
+    "testing",
+    "timers"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "debounceFires",
+    "params": [
+      {
+        "name": "calls",
+        "type": "int[]"
+      },
+      {
+        "name": "wait",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

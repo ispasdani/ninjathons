@@ -1,0 +1,8 @@
+{
+  "title": "Objects in depth",
+  "summary": "Creating and changing objects, dot and bracket access, looping over keys, copying, destructuring and the spread syntax.",
+  "tutorial": false,
+  "exercises": [
+    "js-order-totals"
+  ]
+}

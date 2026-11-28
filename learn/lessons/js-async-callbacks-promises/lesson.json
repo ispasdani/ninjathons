@@ -1,0 +1,8 @@
+{
+  "title": "Asynchronous code: callbacks and promises",
+  "summary": "Why JavaScript is asynchronous, callbacks and their problems, promises and chaining, and running tasks together.",
+  "tutorial": false,
+  "exercises": [
+    "js-promise-pool"
+  ]
+}

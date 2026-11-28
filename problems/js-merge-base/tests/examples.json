@@ -1,0 +1,43 @@
+[
+  {
+    "input": {
+      "commits": [
+        "a 1",
+        "b 2 a",
+        "c 3 b",
+        "d 4 c",
+        "e 5 b",
+        "f 6 e"
+      ],
+      "a": "d",
+      "b": "f"
+    },
+    "output": "b"
+  },
+  {
+    "input": {
+      "commits": [
+        "a 1",
+        "b 2 a",
+        "c 3 a",
+        "d 4 b c",
+        "e 5 c b"
+      ],
+      "a": "d",
+      "b": "e"
+    },
+    "output": "c",
+    "explanation": "Criss-cross: both b and c are best common ancestors; c is newer."
+  },
+  {
+    "input": {
+      "commits": [
+        "x 1",
+        "y 2"
+      ],
+      "a": "x",
+      "b": "y"
+    },
+    "output": "none"
+  }
+]

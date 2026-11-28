@@ -1,0 +1,27 @@
+[
+  {
+    "input": {
+      "ops": [
+        "append dog",
+        "append cat",
+        "prepend fish",
+        "print",
+        "insertAt bird 2",
+        "removeAt 0",
+        "find cat",
+        "reverse",
+        "print",
+        "at 5",
+        "tail"
+      ]
+    },
+    "output": [
+      "( fish ) -> ( dog ) -> ( cat ) -> null",
+      "fish",
+      "2",
+      "( cat ) -> ( bird ) -> ( dog ) -> null",
+      "out of range",
+      "dog"
+    ]
+  }
+]

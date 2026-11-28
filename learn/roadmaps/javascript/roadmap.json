@@ -1,0 +1,136 @@
+{
+  "title": "JavaScript",
+  "summary": "Real JavaScript applications: objects and classes, closures and modules, tooling, async code and APIs, testing, data structures and algorithms, and Git, with thirteen projects along the way.",
+  "order": 5,
+  "modules": [
+    {
+      "slug": "objects",
+      "title": "Objects",
+      "summary": "Objects in depth, constructors, prototypes and this, and a first project.",
+      "free": true,
+      "lessons": [
+        "js-objects-in-depth",
+        "js-constructors",
+        "js-prototypes",
+        "js-this",
+        "js-project-library"
+      ]
+    },
+    {
+      "slug": "factories-closures-classes",
+      "title": "Factories, closures and classes",
+      "summary": "Factory functions, scope and closures, the module pattern, tic-tac-toe, and classes.",
+      "free": false,
+      "lessons": [
+        "js-factory-functions",
+        "js-closures-and-scope",
+        "js-module-pattern",
+        "js-project-tic-tac-toe",
+        "js-classes",
+        "js-class-features"
+      ]
+    },
+    {
+      "slug": "tooling",
+      "title": "Tooling",
+      "summary": "ES modules, npm, bundlers and build config, and a restaurant site built with them.",
+      "free": false,
+      "lessons": [
+        "js-es-modules",
+        "js-npm",
+        "js-bundlers",
+        "js-bundler-config",
+        "js-project-restaurant-page"
+      ]
+    },
+    {
+      "slug": "organising-an-app",
+      "title": "Organising an app",
+      "summary": "JSON, object-oriented design principles, dates, and a todo app with projects.",
+      "free": false,
+      "lessons": [
+        "js-json",
+        "js-oop-principles",
+        "js-dates",
+        "js-project-todo-list"
+      ]
+    },
+    {
+      "slug": "real-world-javascript",
+      "title": "JavaScript in the real world",
+      "summary": "Linting, form validation, modern syntax and error handling, and a reusable validator.",
+      "free": false,
+      "lessons": [
+        "js-linting-and-formatting",
+        "js-form-validation",
+        "js-ecmascript",
+        "js-error-handling",
+        "js-project-form-validator"
+      ]
+    },
+    {
+      "slug": "async-and-apis",
+      "title": "Async and APIs",
+      "summary": "Promises, the event loop, fetch and APIs, async/await, and a weather app.",
+      "free": false,
+      "lessons": [
+        "js-async-callbacks-promises",
+        "js-event-loop",
+        "js-working-with-apis",
+        "js-async-await",
+        "js-project-weather-app"
+      ]
+    },
+    {
+      "slug": "testing",
+      "title": "Testing",
+      "summary": "Automated tests, test-driven development, mocks and fake timers.",
+      "free": false,
+      "lessons": [
+        "js-testing-basics",
+        "js-project-testing-practice",
+        "js-mocks-and-pure-functions",
+        "js-tdd-workflow"
+      ]
+    },
+    {
+      "slug": "computer-science",
+      "title": "A bit of computer science",
+      "summary": "Algorithms, recursion, time and space complexity, and the common data structures.",
+      "free": false,
+      "lessons": [
+        "js-cs-intro",
+        "js-recursion",
+        "js-project-recursion",
+        "js-time-complexity",
+        "js-space-complexity",
+        "js-data-structures-tour"
+      ]
+    },
+    {
+      "slug": "data-structure-projects",
+      "title": "Data structure projects",
+      "summary": "Build a linked list, a hash map and a binary search tree, and find knight paths with BFS.",
+      "free": false,
+      "lessons": [
+        "js-project-linked-list",
+        "js-hash-maps-inside",
+        "js-project-hash-map",
+        "js-project-binary-search-tree",
+        "js-project-knight-moves"
+      ]
+    },
+    {
+      "slug": "git-and-finishing-up",
+      "title": "Git and finishing up",
+      "summary": "How Git stores history, remotes, teamwork, and a final Battleship game.",
+      "free": false,
+      "lessons": [
+        "js-git-under-the-hood",
+        "js-git-remotes",
+        "js-git-in-a-team",
+        "js-project-battleship"
+      ]
+    }
+  ]
+}

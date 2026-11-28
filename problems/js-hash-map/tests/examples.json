@@ -1,0 +1,25 @@
+[
+  {
+    "input": {
+      "ops": [
+        "set apple red",
+        "set banana yellow",
+        "set apple green",
+        "get apple",
+        "has kiwi",
+        "length",
+        "remove banana",
+        "remove banana",
+        "keys"
+      ]
+    },
+    "output": [
+      "green",
+      "false",
+      "2",
+      "true",
+      "false",
+      "apple"
+    ]
+  }
+]

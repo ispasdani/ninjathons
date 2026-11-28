@@ -1,0 +1,24 @@
+[
+  {
+    "input": {
+      "values": [
+        "1994",
+        "MCMXCIV",
+        "IIII",
+        "0",
+        "XLII",
+        "IC",
+        "3999"
+      ]
+    },
+    "output": [
+      "MCMXCIV",
+      "1994",
+      "invalid",
+      "invalid",
+      "42",
+      "invalid",
+      "MMMCMXCIX"
+    ]
+  }
+]

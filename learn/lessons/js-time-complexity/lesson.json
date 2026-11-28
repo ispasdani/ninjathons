@@ -1,0 +1,8 @@
+{
+  "title": "Time complexity",
+  "summary": "Describing how running time grows with input size using Big O, recognising common complexities, and spotting them in code.",
+  "tutorial": false,
+  "exercises": [
+    "js-pair-count"
+  ]
+}

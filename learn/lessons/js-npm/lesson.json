@@ -1,0 +1,8 @@
+{
+  "title": "npm and package.json",
+  "summary": "Installing packages, package.json and the lock file, dependencies vs devDependencies, scripts, and reading version ranges.",
+  "tutorial": false,
+  "exercises": [
+    "js-semver-ranges"
+  ]
+}

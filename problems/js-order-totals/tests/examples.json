@@ -1,0 +1,15 @@
+[
+  {
+    "input": {
+      "json": "[{\"customer\":\"ana\",\"items\":[{\"name\":\"tea\",\"qty\":2,\"price\":3}]},{\"customer\":\"ben\",\"items\":[]},{\"customer\":\"ana\",\"items\":[{\"name\":\"cake\",\"qty\":1,\"price\":5}]}]"
+    },
+    "output": "{\"ana\":11,\"ben\":0}",
+    "explanation": "Ana spends 6 + 5; Ben's order is empty."
+  },
+  {
+    "input": {
+      "json": "[]"
+    },
+    "output": "{}"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Getters, setters, static and private members",
+  "summary": "Computed properties with get and set, static methods, #private fields, and class fields.",
+  "tutorial": false,
+  "exercises": [
+    "js-thermometer"
+  ]
+}

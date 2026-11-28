@@ -1,0 +1,8 @@
+{
+  "title": "Git under the hood",
+  "summary": "Commits as snapshots linked to their parents, branches as movable labels, HEAD, and what log, merge and rebase actually do to the graph.",
+  "tutorial": false,
+  "exercises": [
+    "js-git-log"
+  ]
+}

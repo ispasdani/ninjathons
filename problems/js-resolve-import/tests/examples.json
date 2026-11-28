@@ -1,0 +1,31 @@
+[
+  {
+    "input": {
+      "from": "src/pages/home.js",
+      "spec": "../utils/format",
+      "files": [
+        "src/utils/format.js",
+        "src/pages/home.js"
+      ]
+    },
+    "output": "src/utils/format.js"
+  },
+  {
+    "input": {
+      "from": "src/app.js",
+      "spec": "@/components",
+      "files": [
+        "src/components/index.js"
+      ]
+    },
+    "output": "src/components/index.js"
+  },
+  {
+    "input": {
+      "from": "src/app.js",
+      "spec": "../../secret",
+      "files": []
+    },
+    "output": "error"
+  }
+]

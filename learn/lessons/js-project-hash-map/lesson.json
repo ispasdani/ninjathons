@@ -1,0 +1,8 @@
+{
+  "title": "Project: Hash map",
+  "summary": "Building a hash map with buckets, collision handling and automatic growth, then using it for a hash set.",
+  "tutorial": false,
+  "exercises": [
+    "js-hash-map"
+  ]
+}

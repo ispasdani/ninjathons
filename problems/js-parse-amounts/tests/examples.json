@@ -1,0 +1,27 @@
+[
+  {
+    "input": {
+      "inputs": [
+        "12.50",
+        " 1,000 ",
+        "3.999",
+        "-4",
+        "",
+        "12,34",
+        "1000000.01",
+        "7.5"
+      ]
+    },
+    "output": [
+      "1250",
+      "100000",
+      "error: too many decimals",
+      "error: negative",
+      "error: empty",
+      "error: not a number",
+      "error: too large",
+      "750",
+      "total: 102000"
+    ]
+  }
+]

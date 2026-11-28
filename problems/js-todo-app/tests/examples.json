@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "ops": [
+        "project|Work",
+        "add|Work|Report|2026-12-01|high",
+        "add|Work|Email|2026-11-30|low",
+        "add|Inbox|Milk|2026-11-29|medium",
+        "done|Work|Email",
+        "list|Work",
+        "move|Inbox|Milk|Work",
+        "projects",
+        "drop|Inbox"
+      ]
+    },
+    "output": [
+      "Work: [ ] Report (2026-12-01, high); [x] Email (2026-11-30, low)",
+      "Inbox(0) Work(2)",
+      "error: cannot drop"
+    ]
+  }
+]

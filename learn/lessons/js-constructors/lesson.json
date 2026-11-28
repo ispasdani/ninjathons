@@ -1,0 +1,8 @@
+{
+  "title": "Object constructors",
+  "summary": "Making many similar objects with constructor functions and new, and what new actually does.",
+  "tutorial": false,
+  "exercises": [
+    "js-bank-accounts"
+  ]
+}

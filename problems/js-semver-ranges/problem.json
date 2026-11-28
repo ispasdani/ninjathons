@@ -1,0 +1,38 @@
+{
+  "slug": "js-semver-ranges",
+  "title": "Version Ranges",
+  "difficulty": "medium",
+  "tags": [
+    "npm",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "satisfies",
+    "params": [
+      {
+        "name": "version",
+        "type": "string"
+      },
+      {
+        "name": "range",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

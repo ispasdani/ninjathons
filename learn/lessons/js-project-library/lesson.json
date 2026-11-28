@@ -1,0 +1,8 @@
+{
+  "title": "Project: Library app",
+  "summary": "A reading-list app built from book objects: adding, removing, toggling and listing, first as logic and then on the page.",
+  "tutorial": false,
+  "exercises": [
+    "js-library-app"
+  ]
+}

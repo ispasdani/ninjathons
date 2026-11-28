@@ -1,0 +1,31 @@
+{
+  "slug": "js-merge-sort",
+  "title": "Merge Sort",
+  "difficulty": "medium",
+  "tags": [
+    "recursion",
+    "sorting"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "mergeSort",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 2000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

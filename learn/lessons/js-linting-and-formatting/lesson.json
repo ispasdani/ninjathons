@@ -1,0 +1,8 @@
+{
+  "title": "Linting and formatting",
+  "summary": "ESLint for catching bugs, Prettier for consistent style, running them in your editor, and how linters actually work.",
+  "tutorial": false,
+  "exercises": [
+    "js-mini-linter"
+  ]
+}

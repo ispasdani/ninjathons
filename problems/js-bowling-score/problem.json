@@ -1,0 +1,35 @@
+{
+  "slug": "js-bowling-score",
+  "title": "Bowling Score",
+  "difficulty": "medium",
+  "tags": [
+    "testing",
+    "tdd",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "bowlingScore",
+    "params": [
+      {
+        "name": "rolls",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "A tour of common data structures",
+  "summary": "Stacks, queues, linked lists, hash maps, trees and graphs: what each is good at, and the costs of their operations.",
+  "tutorial": false,
+  "exercises": [
+    "js-two-stack-queue"
+  ]
+}

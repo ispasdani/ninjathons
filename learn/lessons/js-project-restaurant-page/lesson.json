@@ -1,0 +1,8 @@
+{
+  "title": "Project: Restaurant page",
+  "summary": "A single-page restaurant site with tabs, built entirely from JavaScript modules and bundled with webpack.",
+  "tutorial": false,
+  "exercises": [
+    "js-menu-html"
+  ]
+}

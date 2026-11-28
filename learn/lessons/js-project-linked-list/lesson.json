@@ -1,0 +1,8 @@
+{
+  "title": "Project: Linked list",
+  "summary": "Building a singly linked list from nodes and pointers: adding, removing, searching and reversing without an array.",
+  "tutorial": false,
+  "exercises": [
+    "js-linked-list"
+  ]
+}

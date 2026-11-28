@@ -1,0 +1,8 @@
+{
+  "title": "Factory functions",
+  "summary": "Creating objects with plain functions that return them, private state through closures, and composing behaviour instead of inheriting it.",
+  "tutorial": false,
+  "exercises": [
+    "js-counter-factory"
+  ]
+}

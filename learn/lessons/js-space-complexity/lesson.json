@@ -1,0 +1,8 @@
+{
+  "title": "Space complexity",
+  "summary": "How much memory an algorithm needs as input grows, in-place algorithms, and trading memory for speed.",
+  "tutorial": false,
+  "exercises": [
+    "js-dedupe-sorted"
+  ]
+}

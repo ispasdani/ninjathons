@@ -1,0 +1,9 @@
+{
+  "title": "Project: Recursion",
+  "summary": "Merge sort and generating every subset: two classic algorithms that are much easier to write recursively.",
+  "tutorial": false,
+  "exercises": [
+    "js-merge-sort",
+    "js-all-subsets"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Form validation with JavaScript",
+  "summary": "The Constraint Validation API, custom messages, validating as people type, and checks HTML attributes can't express.",
+  "tutorial": false,
+  "exercises": [
+    "js-signup-validation"
+  ]
+}

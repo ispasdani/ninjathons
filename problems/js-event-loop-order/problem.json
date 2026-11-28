@@ -1,0 +1,35 @@
+{
+  "slug": "js-event-loop-order",
+  "title": "Event Loop Order",
+  "difficulty": "hard",
+  "tags": [
+    "async",
+    "event-loop",
+    "simulation"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "eventLoopOrder",
+    "params": [
+      {
+        "name": "program",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

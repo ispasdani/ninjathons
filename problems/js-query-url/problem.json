@@ -1,0 +1,39 @@
+{
+  "slug": "js-query-url",
+  "title": "Building API URLs",
+  "difficulty": "easy",
+  "tags": [
+    "apis",
+    "urls",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "buildUrl",
+    "params": [
+      {
+        "name": "base",
+        "type": "string"
+      },
+      {
+        "name": "params",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

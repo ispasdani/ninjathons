@@ -1,0 +1,42 @@
+{
+  "slug": "js-rate-limiter",
+  "title": "Rate Limiter",
+  "difficulty": "medium",
+  "tags": [
+    "closures",
+    "queues"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "rateLimit",
+    "params": [
+      {
+        "name": "times",
+        "type": "int[]"
+      },
+      {
+        "name": "limit",
+        "type": "int"
+      },
+      {
+        "name": "windowMs",
+        "type": "int"
+      }
+    ],
+    "returns": "bool[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

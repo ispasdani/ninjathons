@@ -1,0 +1,24 @@
+[
+  {
+    "input": {
+      "keys": [
+        "apple",
+        "banana",
+        "carrot",
+        "apple",
+        "date"
+      ],
+      "capacity": 4,
+      "loadFactor": 0.75
+    },
+    "output": [
+      "apple -> 2",
+      "banana -> 1",
+      "carrot -> 3",
+      "apple -> 2",
+      "grow 8",
+      "date -> 6",
+      "longest 1"
+    ]
+  }
+]

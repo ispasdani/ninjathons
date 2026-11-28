@@ -1,0 +1,25 @@
+[
+  {
+    "input": {
+      "ops": [
+        "enqueue 1",
+        "enqueue 2",
+        "peek",
+        "dequeue",
+        "enqueue 3",
+        "size",
+        "dequeue",
+        "dequeue",
+        "dequeue"
+      ]
+    },
+    "output": [
+      "1",
+      "1",
+      "2",
+      "2",
+      "3",
+      "empty"
+    ]
+  }
+]

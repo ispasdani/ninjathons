@@ -1,0 +1,38 @@
+{
+  "slug": "js-due-labels",
+  "title": "Due Date Labels",
+  "difficulty": "easy",
+  "tags": [
+    "dates",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "dueLabels",
+    "params": [
+      {
+        "name": "today",
+        "type": "string"
+      },
+      {
+        "name": "dates",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

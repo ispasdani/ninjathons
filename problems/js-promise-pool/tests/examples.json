@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "durations": [
+        300,
+        100,
+        200,
+        100,
+        50
+      ],
+      "limit": 2
+    },
+    "output": [
+      300,
+      100,
+      300,
+      400,
+      350
+    ],
+    "explanation": "Task 1 ends at 100 and starts task 2 (ends 300); task 0 and task 2 end at 300 and start tasks 3 and 4."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Bundlers",
+  "summary": "Why bundlers exist, what they do with your module graph, loaders for CSS and images, and splitting code into chunks.",
+  "tutorial": false,
+  "exercises": [
+    "js-code-splitting"
+  ]
+}

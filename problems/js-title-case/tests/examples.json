@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "text": "the lord of the rings"
+    },
+    "output": "The Lord of the Rings"
+  },
+  {
+    "input": {
+      "text": "  a NASA guide to the iPhone  "
+    },
+    "output": "A NASA Guide to the iPhone"
+  },
+  {
+    "input": {
+      "text": "state-of-the-art tools to live by"
+    },
+    "output": "State-Of-The-Art Tools to Live By"
+  }
+]

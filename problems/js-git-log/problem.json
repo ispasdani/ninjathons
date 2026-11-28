@@ -1,0 +1,35 @@
+{
+  "slug": "js-git-log",
+  "title": "git log",
+  "difficulty": "easy",
+  "tags": [
+    "git",
+    "graphs"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "gitLog",
+    "params": [
+      {
+        "name": "commits",
+        "type": "string[]"
+      },
+      {
+        "name": "head",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

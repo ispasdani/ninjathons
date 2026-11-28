@@ -1,0 +1,8 @@
+{
+  "title": "Test-driven development in practice",
+  "summary": "A full TDD session on a classic kata, growing a design from tests, and the habits that make testing stick.",
+  "tutorial": false,
+  "exercises": [
+    "js-bowling-score"
+  ]
+}

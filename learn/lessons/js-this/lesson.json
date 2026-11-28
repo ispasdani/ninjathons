@@ -1,0 +1,8 @@
+{
+  "title": "The this keyword",
+  "summary": "What this refers to in each way a function can be called, and how call, apply, bind and arrow functions change it.",
+  "tutorial": false,
+  "exercises": [
+    "js-what-is-this"
+  ]
+}

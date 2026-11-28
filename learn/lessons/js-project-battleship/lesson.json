@@ -1,0 +1,8 @@
+{
+  "title": "Project: Battleship",
+  "summary": "The JavaScript course's final project: a full game built test-first, with ships, gameboards, players and a computer opponent.",
+  "tutorial": false,
+  "exercises": [
+    "js-battleship"
+  ]
+}

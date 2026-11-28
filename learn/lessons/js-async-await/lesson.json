@@ -1,0 +1,8 @@
+{
+  "title": "Async and await",
+  "summary": "Writing asynchronous code that reads like synchronous code, error handling with try/catch, and running awaits in parallel.",
+  "tutorial": false,
+  "exercises": [
+    "js-retry-backoff"
+  ]
+}

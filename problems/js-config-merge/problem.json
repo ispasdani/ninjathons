@@ -1,0 +1,39 @@
+{
+  "slug": "js-config-merge",
+  "title": "Merging Settings",
+  "difficulty": "medium",
+  "tags": [
+    "objects",
+    "json",
+    "recursion"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "mergeConfig",
+    "params": [
+      {
+        "name": "defaults",
+        "type": "string"
+      },
+      {
+        "name": "overrides",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

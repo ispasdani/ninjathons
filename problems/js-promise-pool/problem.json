@@ -1,0 +1,39 @@
+{
+  "slug": "js-promise-pool",
+  "title": "Limited Concurrency",
+  "difficulty": "medium",
+  "tags": [
+    "async",
+    "promises",
+    "simulation"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runPool",
+    "params": [
+      {
+        "name": "durations",
+        "type": "int[]"
+      },
+      {
+        "name": "limit",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}
