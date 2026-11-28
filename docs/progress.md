@@ -33,6 +33,7 @@ Each entry: date, phase, what was done, and anything left open. One entry per pi
 - **Blog** at `/blog` and `/blog/<slug>`, built at deploy time from Markdown in `content/blog/` (front matter: title, description, date, optional updated, tags, draft; see `lib/blog.ts`). Each post has a canonical link, Open Graph article tags and `BlogPosting` JSON-LD. First posts: how 1v1 races work, and Territory explained.
 - **SEO basics:** `app/sitemap.ts` (public pages and every post), `app/robots.ts` (keeps signed-in, admin and ninjathon pages out), `metadataBase` from `NEXT_PUBLIC_SITE_URL` (in `.env.example`; set it to the real domain on deploy).
 - Checked in the browser at desktop and 375 px: both menus, the phone menu, the window and closing it, the blog index and a post, `/ninjathons` 404, the sitemap and robots, no page overflow. Typecheck passes apart from the existing missing `playwright-core`; lint is clean on the changed files.
+- CI on the PR failed before any check ran: Amazon's public mirror answered `429 Data limit exceeded` for the ubuntu base image. `runner/Dockerfile` now takes `BASE_IMAGE` (the mirror by default), and both workflows retry a failed build once with Docker Hub's copy of the same image.
 - Open: `NEXT_PUBLIC_SITE_URL` must be set in Vercel before launch, or the sitemap and canonical links point at localhost.
 
 ### 14 Oct 2026 · Onboarding after sign-up, username change in Settings
