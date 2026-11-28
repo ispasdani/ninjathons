@@ -1,0 +1,8 @@
+{
+  "title": "Aggregates and GROUP BY",
+  "summary": "Summarising rows with COUNT, SUM, AVG, MIN and MAX, grouping with GROUP BY, filtering groups with HAVING, and the NULL rules.",
+  "tutorial": false,
+  "exercises": [
+    "db-group-by"
+  ]
+}

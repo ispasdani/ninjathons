@@ -1,0 +1,8 @@
+{
+  "title": "Introduction to Express",
+  "summary": "What Express adds on top of Node's http module, a first app, requests and responses, and what an HTTP response really looks like.",
+  "tutorial": false,
+  "exercises": [
+    "node-http-response"
+  ]
+}

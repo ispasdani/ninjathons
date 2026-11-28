@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "tokens": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzQyIiwiaXNzIjoiYXV0aC5leGFtcGxlLmNvbSIsImF1ZCI6WyJhcGkiLCJ3ZWIiXSwiZXhwIjoyMDAwLCJuYmYiOjkwMH0.sig",
+        "eyJhbGciOiJub25lIn0.eyJzdWIiOiJhZG1pbiIsImV4cCI6MjAwMH0.sig",
+        "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyXzQyIiwiaXNzIjoiYXV0aC5leGFtcGxlLmNvbSIsImF1ZCI6ImFwaSIsImV4cCI6OTk1fQ.sig",
+        "not.a.jwt!"
+      ],
+      "now": 1000,
+      "issuer": "auth.example.com",
+      "audience": "api",
+      "leeway": 5
+    },
+    "output": [
+      "valid for user_42",
+      "invalid: algorithm none not allowed",
+      "invalid: expired",
+      "invalid: malformed"
+    ]
+  }
+]

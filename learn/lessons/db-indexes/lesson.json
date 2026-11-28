@@ -1,0 +1,8 @@
+{
+  "title": "Indexes",
+  "summary": "How indexes make lookups fast, B-trees, which columns to index, composite indexes, EXPLAIN, and what indexes cost.",
+  "tutorial": false,
+  "exercises": [
+    "db-index-range"
+  ]
+}

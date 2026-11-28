@@ -1,0 +1,35 @@
+{
+  "slug": "js-todo-app",
+  "title": "Project: Todo List",
+  "difficulty": "hard",
+  "tags": [
+    "objects",
+    "classes",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runTodos",
+    "params": [
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

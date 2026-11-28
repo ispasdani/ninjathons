@@ -1,0 +1,36 @@
+{
+  "slug": "js-binary-search-tree",
+  "title": "Project: Binary Search Tree",
+  "difficulty": "hard",
+  "tags": [
+    "trees",
+    "recursion",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runTree",
+    "params": [
+      {
+        "name": "values",
+        "type": "int[]"
+      },
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

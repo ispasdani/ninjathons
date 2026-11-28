@@ -1,0 +1,38 @@
+{
+  "slug": "js-discount-rules",
+  "title": "Pluggable Discounts",
+  "difficulty": "medium",
+  "tags": [
+    "oop",
+    "classes"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkout",
+    "params": [
+      {
+        "name": "cart",
+        "type": "string[]"
+      },
+      {
+        "name": "rules",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "input": {
+      "program": [
+        "log start",
+        "timeout t1 0",
+        "micro log m1",
+        "micro micro log m2",
+        "timeout t2 0 log t2 ; micro log m3",
+        "log end"
+      ]
+    },
+    "output": [
+      "start",
+      "end",
+      "m1",
+      "m2",
+      "t1",
+      "t2",
+      "m3"
+    ],
+    "explanation": "Synchronous logs, then all microtasks (m1, then m2 which m1's sibling queued), then the timers; m3 runs right after t2."
+  }
+]

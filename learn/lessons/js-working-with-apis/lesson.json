@@ -1,0 +1,8 @@
+{
+  "title": "Working with APIs",
+  "summary": "Calling web APIs with fetch: requests and responses, status codes, query strings, API keys and CORS.",
+  "tutorial": false,
+  "exercises": [
+    "js-query-url"
+  ]
+}

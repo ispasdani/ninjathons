@@ -1,0 +1,8 @@
+{
+  "title": "Project: Weather app",
+  "summary": "A weather forecast app using a real API: fetching, processing JSON into something useful, loading states, and units.",
+  "tutorial": false,
+  "exercises": [
+    "js-weather-summary"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "react-query-cache",
+  "title": "Caching Fetched Data",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "hooks",
+    "caching"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "cacheRequests",
+    "params": [
+      {
+        "name": "requests",
+        "type": "string[]"
+      },
+      {
+        "name": "staleTime",
+        "type": "int"
+      },
+      {
+        "name": "cacheTime",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

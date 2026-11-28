@@ -1,0 +1,43 @@
+{
+  "slug": "js-resolve-import",
+  "title": "Resolving Imports",
+  "difficulty": "medium",
+  "tags": [
+    "bundlers",
+    "strings",
+    "paths"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "resolveImport",
+    "params": [
+      {
+        "name": "from",
+        "type": "string"
+      },
+      {
+        "name": "spec",
+        "type": "string"
+      },
+      {
+        "name": "files",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "files": [
+        "index.html",
+        "about.html",
+        "contact-me.html",
+        "style.css",
+        "blog/index.html",
+        "404.html"
+      ],
+      "urls": [
+        "/",
+        "/about",
+        "/about/",
+        "/style.css?v=3",
+        "/blog",
+        "/%2e%2e/secret",
+        "/nope",
+        "/contact%2Dme"
+      ]
+    },
+    "output": [
+      "200 index.html",
+      "200 about.html",
+      "301 /about",
+      "200 style.css",
+      "200 blog/index.html",
+      "400 bad request",
+      "404 404.html",
+      "200 contact-me.html"
+    ]
+  }
+]

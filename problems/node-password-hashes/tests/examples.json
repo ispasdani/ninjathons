@@ -1,0 +1,25 @@
+[
+  {
+    "input": {
+      "stored": [
+        "$toy$3$abcd$173f852c",
+        "$toy$3$abcd$173f852c",
+        "$toy$99$abcd$173f852c",
+        "toy$3$abcd$173f852c"
+      ],
+      "attempts": [
+        "hunter2",
+        "hunter3",
+        "hunter2",
+        "hunter2"
+      ],
+      "currentCost": 4
+    },
+    "output": [
+      "ok, rehash to cost 4",
+      "wrong password",
+      "invalid hash",
+      "invalid hash"
+    ]
+  }
+]

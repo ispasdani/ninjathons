@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "defaults": "{\"theme\":\"light\",\"editor\":{\"tabSize\":2,\"wrap\":true},\"plugins\":[\"git\"],\"beta\":false}",
+      "overrides": "{\"editor\":{\"tabSize\":4},\"plugins\":[\"lint\"],\"beta\":null,\"lang\":\"pt\"}"
+    },
+    "output": "{\"theme\":\"light\",\"editor\":{\"tabSize\":4,\"wrap\":true},\"plugins\":[\"lint\"],\"lang\":\"pt\"}"
+  }
+]

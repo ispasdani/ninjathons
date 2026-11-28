@@ -1,0 +1,94 @@
+{
+  "title": "NodeJS",
+  "summary": "The back end in JavaScript: Node and Express, PostgreSQL and Prisma, sessions and passwords, REST APIs with CORS and JWTs, testing, and nine projects up to a social network.",
+  "order": 9,
+  "modules": [
+    {
+      "slug": "getting-started",
+      "title": "Getting started",
+      "summary": "What a back end does, how Node works, modules and files, and a site built with Node alone.",
+      "free": true,
+      "lessons": [
+        "node-intro",
+        "node-what-is-node",
+        "node-modules-and-files",
+        "node-project-info-site"
+      ]
+    },
+    {
+      "slug": "express",
+      "title": "Express",
+      "summary": "Routes, controllers, views, middleware, and forms with validation.",
+      "free": false,
+      "lessons": [
+        "node-express-intro",
+        "node-routes",
+        "node-controllers",
+        "node-views",
+        "node-middleware",
+        "node-forms-and-validation"
+      ]
+    },
+    {
+      "slug": "databases-from-node",
+      "title": "Databases from Node",
+      "summary": "A message board, PostgreSQL with node-postgres, and an inventory app.",
+      "free": false,
+      "lessons": [
+        "node-project-message-board",
+        "node-postgres-intro",
+        "node-using-pg",
+        "node-project-inventory-app"
+      ]
+    },
+    {
+      "slug": "orms-and-deployment",
+      "title": "ORMs and deployment",
+      "summary": "Prisma, a file uploader, and getting apps online.",
+      "free": false,
+      "lessons": [
+        "node-prisma",
+        "node-project-file-uploader",
+        "node-deployment"
+      ]
+    },
+    {
+      "slug": "authentication",
+      "title": "Authentication",
+      "summary": "Sessions, Passport, password hashing, security headers, and a members-only clubhouse.",
+      "free": false,
+      "lessons": [
+        "node-sessions",
+        "node-passport",
+        "node-password-hashing",
+        "node-security-config",
+        "node-project-members-only"
+      ]
+    },
+    {
+      "slug": "apis",
+      "title": "APIs",
+      "summary": "REST design, CORS, JWTs, a blog API and a photo-tagging game.",
+      "free": false,
+      "lessons": [
+        "node-rest",
+        "node-cors",
+        "node-jwt",
+        "node-project-blog-api",
+        "node-project-photo-tagging"
+      ]
+    },
+    {
+      "slug": "testing-and-capstones",
+      "title": "Testing and capstones",
+      "summary": "Testing routes and databases, a messaging app, and a social network.",
+      "free": false,
+      "lessons": [
+        "node-testing-routes",
+        "node-testing-databases",
+        "node-project-messaging-app",
+        "node-project-social-network"
+      ]
+    }
+  ]
+}

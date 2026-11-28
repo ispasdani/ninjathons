@@ -1,0 +1,8 @@
+{
+  "title": "Default styles and resets",
+  "summary": "Where browser default styles come from, how they differ between browsers, and writing a small reset you understand line by line.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-reset"
+  ]
+}

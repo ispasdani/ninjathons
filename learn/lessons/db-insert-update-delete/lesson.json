@@ -1,0 +1,8 @@
+{
+  "title": "Changing data",
+  "summary": "INSERT, UPDATE and DELETE, returning changed rows, upserts, and the habits that prevent changing the wrong rows.",
+  "tutorial": false,
+  "exercises": [
+    "db-run-statements"
+  ]
+}

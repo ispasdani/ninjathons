@@ -1,0 +1,8 @@
+{
+  "title": "Project: Admin dashboard",
+  "summary": "The course's final project: a full dashboard layout with grid areas, nested grids and flexbox, from given HTML.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-admin-dashboard"
+  ]
+}

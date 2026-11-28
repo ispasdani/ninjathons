@@ -1,0 +1,8 @@
+{
+  "title": "Backgrounds, borders, shadows and overflow",
+  "summary": "The properties that make a box look finished: backgrounds and gradients, borders and radius, shadows, opacity, overflow and the cursor.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-notification-card"
+  ]
+}

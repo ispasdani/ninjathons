@@ -1,0 +1,21 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+header {
+  padding: 16px;
+}
+nav {
+  display: flex;
+  gap: 16px;
+}
+.skip-link {
+  display: none;
+  padding: 8px 12px;
+  background: #111827;
+  color: white;
+  border-radius: 6px;
+}
+.skip-link:focus {
+  top: 16px;
+}

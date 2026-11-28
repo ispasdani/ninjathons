@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "dataJson": "[{\"id\":1,\"title\":\"Dune\",\"year\":1965,\"rating\":4.5,\"author\":\"Herbert\"},{\"id\":2,\"title\":\"Emma\",\"year\":1815,\"rating\":null,\"author\":\"Austen\"},{\"id\":3,\"title\":\"Dune Messiah\",\"year\":1969,\"rating\":3.9,\"author\":\"Herbert\"},{\"id\":4,\"title\":\"Kindred\",\"year\":1979,\"rating\":4.6,\"author\":\"Butler\"}]",
+      "queryJson": "{\"where\":{\"OR\":[{\"title\":{\"contains\":\"dune\",\"mode\":\"insensitive\"}},{\"year\":{\"gt\":1970}}],\"NOT\":{\"id\":3}},\"orderBy\":[{\"rating\":\"desc\"}],\"select\":{\"title\":true,\"rating\":true}}"
+    },
+    "output": "[{\"title\":\"Kindred\",\"rating\":4.6},{\"title\":\"Dune\",\"rating\":4.5}]"
+  }
+]

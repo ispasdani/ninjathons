@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "tests": [
+        "creates a user; insert users 1; expect users 1",
+        "lists users; insert users 2; expect users 2",
+        "deletes posts; insert posts 3; delete posts 1; expect posts 2"
+      ],
+      "strategy": "none"
+    },
+    "output": [
+      "creates a user: pass",
+      "lists users: FAIL (expected 2 users, found 3)",
+      "deletes posts: pass"
+    ]
+  },
+  {
+    "input": {
+      "tests": [
+        "creates a user; insert users 1; expect users 1",
+        "lists users; insert users 2; expect users 2",
+        "deletes posts; insert posts 3; delete posts 1; expect posts 2"
+      ],
+      "strategy": "transaction"
+    },
+    "output": [
+      "creates a user: pass",
+      "lists users: pass",
+      "deletes posts: pass"
+    ]
+  }
+]

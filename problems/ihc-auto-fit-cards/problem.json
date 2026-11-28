@@ -1,0 +1,20 @@
+{
+  "slug": "ihc-auto-fit-cards",
+  "title": "Responsive Cards Without Media Queries",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "grid",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    420,
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

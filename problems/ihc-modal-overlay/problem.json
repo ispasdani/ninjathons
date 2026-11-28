@@ -1,0 +1,16 @@
+{
+  "slug": "ihc-modal-overlay",
+  "title": "Modal Overlay",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "positioning",
+    "z-index"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

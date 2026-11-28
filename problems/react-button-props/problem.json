@@ -1,0 +1,35 @@
+{
+  "slug": "react-button-props",
+  "title": "Props with Defaults",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "props",
+    "destructuring"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "buttonClass",
+    "params": [
+      {
+        "name": "propsJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

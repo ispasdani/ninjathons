@@ -1,0 +1,8 @@
+{
+  "title": "Project: Binary search tree",
+  "summary": "A balanced BST built from an array: insert, delete, search, four traversals, height, depth and rebalancing.",
+  "tutorial": false,
+  "exercises": [
+    "js-binary-search-tree"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "js-hash-buckets",
+  "title": "Hash Codes and Buckets",
+  "difficulty": "medium",
+  "tags": [
+    "hash-maps",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "hashBuckets",
+    "params": [
+      {
+        "name": "keys",
+        "type": "string[]"
+      },
+      {
+        "name": "capacity",
+        "type": "int"
+      },
+      {
+        "name": "loadFactor",
+        "type": "double"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

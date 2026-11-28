@@ -1,0 +1,47 @@
+{
+  "slug": "node-require-resolve",
+  "title": "How require Finds Files",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "modules",
+    "paths"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "resolveRequire",
+    "params": [
+      {
+        "name": "from",
+        "type": "string"
+      },
+      {
+        "name": "request",
+        "type": "string"
+      },
+      {
+        "name": "files",
+        "type": "string[]"
+      },
+      {
+        "name": "packages",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

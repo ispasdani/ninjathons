@@ -1,0 +1,16 @@
+{
+  "slug": "ihc-notification-card",
+  "title": "Notification Card",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "backgrounds",
+    "borders"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

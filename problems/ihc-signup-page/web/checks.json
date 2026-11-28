@@ -1,0 +1,68 @@
+[
+  {
+    "selector": ".page",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".brand",
+    "styles": [
+      "background-color",
+      "color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".brand h1",
+    "text": true,
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": "main",
+    "box": true
+  },
+  {
+    "selector": "main h2",
+    "text": true,
+    "box": true
+  },
+  {
+    "selector": ".grid",
+    "styles": [
+      "display",
+      "column-gap"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".field label",
+    "text": true,
+    "attributes": [
+      "for"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".field input",
+    "attributes": [
+      "type",
+      "id",
+      "required",
+      "minlength"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".grid button",
+    "text": true,
+    "styles": [
+      "background-color"
+    ],
+    "box": true
+  }
+]

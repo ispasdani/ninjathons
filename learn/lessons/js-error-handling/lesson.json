@@ -1,0 +1,8 @@
+{
+  "title": "Errors and error handling",
+  "summary": "Throwing and catching, error types, custom error classes, finally, and deciding what to catch and what to let crash.",
+  "tutorial": false,
+  "exercises": [
+    "js-parse-amounts"
+  ]
+}

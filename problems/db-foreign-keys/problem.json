@@ -1,0 +1,52 @@
+{
+  "slug": "db-foreign-keys",
+  "title": "Foreign Keys on Delete",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "relationships",
+    "constraints"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runDeletes",
+    "params": [
+      {
+        "name": "authors",
+        "type": "int[]"
+      },
+      {
+        "name": "books",
+        "type": "int[][]"
+      },
+      {
+        "name": "reviews",
+        "type": "int[][]"
+      },
+      {
+        "name": "onDeleteBook",
+        "type": "string"
+      },
+      {
+        "name": "onDeleteReview",
+        "type": "string"
+      },
+      {
+        "name": "deletes",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

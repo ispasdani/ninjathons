@@ -1,0 +1,8 @@
+{
+  "title": "Project: Memory game",
+  "summary": "A card game that fetches images from an API, shuffles on every click and tracks the score and best score.",
+  "tutorial": false,
+  "exercises": [
+    "react-memory-game"
+  ]
+}

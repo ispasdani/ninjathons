@@ -1,0 +1,21 @@
+{
+  "slug": "ahc-wrapping-cards",
+  "title": "Cards That Wrap",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "flexbox",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    360,
+    760,
+    1100
+  ],
+  "status": "beta",
+  "version": 1
+}

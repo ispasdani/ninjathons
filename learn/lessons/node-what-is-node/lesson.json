@@ -1,0 +1,8 @@
+{
+  "title": "What Node.js is",
+  "summary": "The runtime, V8 and libuv, non-blocking I/O, the Node event loop's phases, and nextTick, promises, setImmediate and timers.",
+  "tutorial": false,
+  "exercises": [
+    "node-tick-order"
+  ]
+}

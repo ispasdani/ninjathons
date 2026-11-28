@@ -1,0 +1,8 @@
+{
+  "title": "Project: Form validator",
+  "summary": "A reusable, schema-driven validator for any form, with live messages that help instead of nagging.",
+  "tutorial": false,
+  "exercises": [
+    "js-form-validator"
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "selector": "article.card"
+  },
+  {
+    "selector": "article h2.title",
+    "text": true
+  },
+  {
+    "selector": "p.meta time",
+    "text": true,
+    "attributes": [
+      "datetime"
+    ]
+  },
+  {
+    "selector": "ul.highlights > li",
+    "text": true
+  },
+  {
+    "selector": "footer.actions > button.primary",
+    "text": true,
+    "attributes": [
+      "type"
+    ]
+  },
+  {
+    "selector": "footer.actions > a.secondary",
+    "text": true,
+    "attributes": [
+      "href"
+    ]
+  }
+]

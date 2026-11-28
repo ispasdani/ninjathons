@@ -1,0 +1,8 @@
+{
+  "title": "Project: Portfolio page",
+  "summary": "The course's final project: a personal portfolio that works from a small phone to a laptop, written mobile first.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-portfolio"
+  ]
+}

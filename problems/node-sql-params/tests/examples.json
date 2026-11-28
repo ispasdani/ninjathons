@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "sql": "SELECT * FROM users WHERE email = :email AND created_at > :since::date AND note <> ':email' OR referrer = :email",
+      "paramsJson": "{\"email\":\"ana@example.com\",\"since\":\"2026-01-01\"}"
+    },
+    "output": [
+      "SELECT * FROM users WHERE email = $1 AND created_at > $2::date AND note <> ':email' OR referrer = $1",
+      "[\"ana@example.com\",\"2026-01-01\"]"
+    ]
+  },
+  {
+    "input": {
+      "sql": "DELETE FROM sessions WHERE id = :id",
+      "paramsJson": "{}"
+    },
+    "output": [
+      "error: missing parameter id"
+    ]
+  }
+]

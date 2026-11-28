@@ -1,0 +1,40 @@
+[
+  {
+    "selector": "form",
+    "attributes": [
+      "action",
+      "method"
+    ]
+  },
+  {
+    "selector": "form label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": "form input",
+    "attributes": [
+      "type",
+      "id",
+      "name",
+      "autocomplete"
+    ]
+  },
+  {
+    "selector": "form textarea",
+    "attributes": [
+      "id",
+      "name",
+      "rows"
+    ]
+  },
+  {
+    "selector": "form button",
+    "text": true,
+    "attributes": [
+      "type"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "OOP principles",
+  "summary": "Single responsibility, loose coupling, the open/closed idea and composition: guidelines for organising objects that keep code easy to change.",
+  "tutorial": false,
+  "exercises": [
+    "js-discount-rules"
+  ]
+}

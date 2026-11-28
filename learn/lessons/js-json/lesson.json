@@ -1,0 +1,8 @@
+{
+  "title": "JSON",
+  "summary": "The JSON format, parsing and stringifying, what doesn't survive the trip, and navigating nested data safely.",
+  "tutorial": false,
+  "exercises": [
+    "js-json-paths"
+  ]
+}

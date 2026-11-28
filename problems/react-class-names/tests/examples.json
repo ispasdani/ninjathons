@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "argsJson": "[\"btn\", {\"btn-active\": true, \"btn-disabled\": false}, null, [\"card\", [\"card-lg\", 0]], 3]"
+    },
+    "output": "btn btn-active card card-lg 3"
+  },
+  {
+    "input": {
+      "argsJson": "[]"
+    },
+    "output": ""
+  }
+]

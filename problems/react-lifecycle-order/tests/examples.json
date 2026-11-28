@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "tree": [
+        "App -",
+        "List App",
+        "Item List",
+        "Footer App"
+      ],
+      "events": [
+        "mount",
+        "setState List",
+        "unmount"
+      ]
+    },
+    "output": [
+      "App.constructor",
+      "App.render",
+      "List.constructor",
+      "List.render",
+      "Item.constructor",
+      "Item.render",
+      "Item.componentDidMount",
+      "List.componentDidMount",
+      "Footer.constructor",
+      "Footer.render",
+      "Footer.componentDidMount",
+      "App.componentDidMount",
+      "List.shouldComponentUpdate",
+      "List.render",
+      "Item.shouldComponentUpdate",
+      "Item.render",
+      "Item.componentDidUpdate",
+      "List.componentDidUpdate",
+      "App.componentWillUnmount",
+      "List.componentWillUnmount",
+      "Item.componentWillUnmount",
+      "Footer.componentWillUnmount"
+    ]
+  }
+]

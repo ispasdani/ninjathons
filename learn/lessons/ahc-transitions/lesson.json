@@ -1,0 +1,8 @@
+{
+  "title": "Transitions",
+  "summary": "Animating between two states smoothly: which properties, duration, easing and delay, and good defaults for interface motion.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-button-transitions"
+  ]
+}

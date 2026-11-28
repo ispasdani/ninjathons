@@ -1,0 +1,39 @@
+{
+  "slug": "js-form-validator",
+  "title": "Project: Form Validator",
+  "difficulty": "hard",
+  "tags": [
+    "validation",
+    "json",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "validateForm",
+    "params": [
+      {
+        "name": "schemaJson",
+        "type": "string"
+      },
+      {
+        "name": "valuesJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

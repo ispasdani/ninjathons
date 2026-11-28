@@ -1,0 +1,8 @@
+{
+  "title": "Scope and closures",
+  "summary": "Where variables are visible, block scope with let and const, and functions that remember the variables around them.",
+  "tutorial": false,
+  "exercises": [
+    "js-rate-limiter"
+  ]
+}

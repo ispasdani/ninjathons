@@ -1,0 +1,35 @@
+{
+  "slug": "node-rest-api",
+  "title": "A RESTful Resource",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "rest",
+    "http"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "notesApi",
+    "params": [
+      {
+        "name": "requests",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

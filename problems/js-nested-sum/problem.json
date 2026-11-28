@@ -1,0 +1,34 @@
+{
+  "slug": "js-nested-sum",
+  "title": "Depth-Weighted Sum",
+  "difficulty": "easy",
+  "tags": [
+    "recursion",
+    "json"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "nestedSum",
+    "params": [
+      {
+        "name": "json",
+        "type": "string"
+      }
+    ],
+    "returns": "long"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

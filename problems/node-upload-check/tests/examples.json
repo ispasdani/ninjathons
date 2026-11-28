@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "uploads": [
+        "docs|Report Q3 (final).pdf|application/pdf|1200",
+        "docs|report q3 final.PDF|application/pdf|900",
+        "docs|../../etc/passwd|text/plain|10",
+        "pics|holiday.jpg.exe|application/octet-stream|50",
+        "pics|cat.png|image/jpeg|50",
+        "pics|.hidden.png|image/png|50",
+        "pics|Café.JPG|image/jpeg|5000"
+      ],
+      "maxBytes": 4000,
+      "quotaBytes": 2500
+    },
+    "output": [
+      "saved docs/Report-Q3-final.pdf",
+      "saved docs/report-q3-final-1.pdf",
+      "rejected ../../etc/passwd: type not allowed",
+      "rejected holiday.jpg.exe: type not allowed",
+      "rejected cat.png: type mismatch",
+      "saved pics/hidden.png",
+      "rejected Café.JPG: too large"
+    ]
+  }
+]

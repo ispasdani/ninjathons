@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "username": "ana_99",
+      "email": "ana@example.com",
+      "password": "Sunflower7",
+      "confirm": "Sunflower7"
+    },
+    "output": []
+  },
+  {
+    "input": {
+      "username": "Ana",
+      "email": "ana@",
+      "password": "ana12345",
+      "confirm": "ana1234"
+    },
+    "output": [
+      "username: lowercase letters, digits and _ only",
+      "email: invalid",
+      "password: needs an uppercase letter",
+      "password: must not contain the username",
+      "confirm: does not match"
+    ]
+  }
+]

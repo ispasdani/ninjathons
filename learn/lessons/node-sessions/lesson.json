@@ -1,0 +1,8 @@
+{
+  "title": "Sessions and cookies",
+  "summary": "How servers remember who you are: cookies, server-side sessions, session ids, expiry and rolling sessions, and secure cookie settings.",
+  "tutorial": false,
+  "exercises": [
+    "node-session-timeline"
+  ]
+}

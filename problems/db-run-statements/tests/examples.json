@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "statements": [
+        "INSERT 1 ana 34",
+        "INSERT 2 ben 17",
+        "INSERT 2 cho 40",
+        "UPDATE age=18 WHERE name=ben",
+        "SELECT WHERE age>=18",
+        "DELETE WHERE age<30 AND name!=ana",
+        "UPDATE id=1 WHERE name=cho",
+        "UPDATE age=0",
+        "SELECT"
+      ]
+    },
+    "output": [
+      "INSERT 1",
+      "INSERT 1",
+      "error: duplicate key 2",
+      "UPDATE 1",
+      "1:ana:34 2:ben:18",
+      "DELETE 1",
+      "UPDATE 0",
+      "UPDATE 1",
+      "1:ana:0"
+    ]
+  }
+]

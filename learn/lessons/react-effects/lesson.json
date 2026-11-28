@@ -1,0 +1,8 @@
+{
+  "title": "Effects",
+  "summary": "Synchronising with things outside React using useEffect: dependencies, cleanup, when effects run, and when you don't need one.",
+  "tutorial": false,
+  "exercises": [
+    "react-effect-timeline"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Project: Accessible sign-up form",
+  "summary": "A sign-up form built for keyboard, screen reader and autofill users, including an error summary and field-level errors after a failed submit.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-accessible-signup"
+  ]
+}

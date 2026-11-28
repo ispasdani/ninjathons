@@ -1,0 +1,8 @@
+{
+  "title": "The module pattern",
+  "summary": "One object with private state and a public interface, made with an IIFE, and how it organises an app before real modules.",
+  "tutorial": false,
+  "exercises": [
+    "js-event-emitter"
+  ]
+}

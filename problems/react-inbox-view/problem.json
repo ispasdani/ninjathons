@@ -1,0 +1,34 @@
+{
+  "slug": "react-inbox-view",
+  "title": "Conditional Rendering",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "conditional-rendering"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "renderInbox",
+    "params": [
+      {
+        "name": "stateJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

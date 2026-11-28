@@ -1,0 +1,36 @@
+{
+  "slug": "ahc-contrast-ratio",
+  "title": "Contrast Checker",
+  "difficulty": "medium",
+  "tags": [
+    "accessibility",
+    "colour",
+    "math"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "contrastReport",
+    "params": [
+      {
+        "name": "foreground",
+        "type": "string"
+      },
+      {
+        "name": "background",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

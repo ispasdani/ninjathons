@@ -1,0 +1,16 @@
+{
+  "slug": "ahc-smooth-drawer",
+  "title": "A Drawer That Animates Smoothly",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "animation",
+    "performance"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

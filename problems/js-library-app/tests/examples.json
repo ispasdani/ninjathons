@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "ops": [
+        "add|Dune|Frank Herbert|412|no",
+        "add|Emma|Jane Austen|474|yes",
+        "list",
+        "toggle|0",
+        "remove|1",
+        "unread",
+        "list"
+      ]
+    },
+    "output": [
+      "0: Dune by Frank Herbert, 412 pages, not read yet; 1: Emma by Jane Austen, 474 pages, read",
+      "0",
+      "0: Dune by Frank Herbert, 412 pages, read"
+    ]
+  }
+]

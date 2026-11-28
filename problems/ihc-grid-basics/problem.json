@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-grid-basics",
+  "title": "First Grid",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "grid"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

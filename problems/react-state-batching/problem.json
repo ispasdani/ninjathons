@@ -1,0 +1,39 @@
+{
+  "slug": "react-state-batching",
+  "title": "State Updates and Snapshots",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "state",
+    "closures"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "simulateClicks",
+    "params": [
+      {
+        "name": "start",
+        "type": "int"
+      },
+      {
+        "name": "clicks",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

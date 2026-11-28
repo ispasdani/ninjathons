@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-grid-tracks",
+  "title": "Sizing Tracks",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "grid"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

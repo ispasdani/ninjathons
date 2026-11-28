@@ -1,0 +1,8 @@
+{
+  "title": "Emmet: write HTML faster",
+  "summary": "Abbreviations that expand into whole blocks of HTML, and the handful of operators worth learning by heart.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-nav-list"
+  ]
+}

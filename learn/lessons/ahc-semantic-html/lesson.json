@@ -1,0 +1,8 @@
+{
+  "title": "Semantic HTML for accessibility",
+  "summary": "How the accessibility tree is built from your HTML, why native elements beat rebuilt ones, and fixing div soup.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-div-soup"
+  ]
+}

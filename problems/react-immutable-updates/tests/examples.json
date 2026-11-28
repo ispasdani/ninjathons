@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "stateJson": "{\"user\":{\"name\":\"Ana\",\"address\":{\"city\":\"Porto\"}},\"todos\":[{\"text\":\"Milk\",\"done\":false}],\"theme\":\"light\"}",
+      "ops": [
+        "set user.address.city \"Lisbon\"",
+        "toggle todos.0.done",
+        "set theme \"light\"",
+        "push todos {\"text\":\"Tea\",\"done\":false}",
+        "remove todos 0"
+      ]
+    },
+    "output": [
+      "root,user,user.address",
+      "root,todos,todos.0",
+      "no change",
+      "root,todos",
+      "root,todos",
+      "{\"user\":{\"name\":\"Ana\",\"address\":{\"city\":\"Lisbon\"}},\"todos\":[{\"text\":\"Tea\",\"done\":false}],\"theme\":\"light\"}"
+    ]
+  }
+]

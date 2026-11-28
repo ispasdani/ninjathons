@@ -1,0 +1,35 @@
+{
+  "slug": "node-social-feed",
+  "title": "Project: Social Network",
+  "difficulty": "hard",
+  "tags": [
+    "node",
+    "graphs",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "socialNetwork",
+    "params": [
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

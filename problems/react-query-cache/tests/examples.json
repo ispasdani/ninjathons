@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "requests": [
+        "user 0",
+        "user 1000",
+        "user 6000",
+        "posts 6000",
+        "user 6001 invalidate",
+        "user 6002",
+        "posts 400000"
+      ],
+      "staleTime": 5000,
+      "cacheTime": 300000
+    },
+    "output": [
+      "user loading",
+      "user fresh",
+      "user stale, refetching",
+      "posts loading",
+      "user invalidated",
+      "user stale, refetching",
+      "posts loading"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+.page {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 24px;
+  width: 960px;
+  padding: 24px;
+}
+.card-slot {
+}
+.card {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: #fff7ed;
+  border-radius: 12px;
+}
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.card h3 {
+  margin-top: 0;
+  font-size: 18px;
+}
+@container (min-width: 420px) {
+  .card {
+    grid-template-columns: 160px 1fr;
+  }
+  .card h3 {
+    font-size: 22px;
+  }
+}

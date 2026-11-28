@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "users": [
+        "t1:ana:author",
+        "t2:ben:reader",
+        "t9:root:admin"
+      ],
+      "requests": [
+        "t1 POST /posts Hello world",
+        "- GET /posts",
+        "t1 GET /posts",
+        "- GET /posts/1",
+        "t2 POST /posts/1/publish",
+        "t1 POST /posts/1/publish",
+        "- POST /posts/1/comments Nice!",
+        "t2 POST /posts/1/comments ",
+        "- GET /posts/1",
+        "t2 POST /posts Can I?",
+        "bad GET /posts",
+        "t9 DELETE /posts/1",
+        "- GET /posts/1/comments"
+      ]
+    },
+    "output": [
+      "201 /posts/1",
+      "200 -",
+      "200 1*",
+      "404 no such post",
+      "404 no such post",
+      "200 published",
+      "201 comment added",
+      "422 text is required",
+      "200 ana: Hello world (1 comments)",
+      "403 authors only",
+      "401 invalid token",
+      "204",
+      "404 no such post"
+    ]
+  }
+]

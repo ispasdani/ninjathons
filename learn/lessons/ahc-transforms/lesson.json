@@ -1,0 +1,8 @@
+{
+  "title": "Transforms",
+  "summary": "Moving, rotating, scaling and skewing elements without affecting layout, transform order, the origin, and 3D.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-transform-cards"
+  ]
+}

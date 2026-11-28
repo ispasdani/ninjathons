@@ -1,0 +1,43 @@
+{
+  "slug": "react-undo-reducer",
+  "title": "Undo and Redo",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "reducers",
+    "state"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runHistory",
+    "params": [
+      {
+        "name": "initial",
+        "type": "string"
+      },
+      {
+        "name": "limit",
+        "type": "int"
+      },
+      {
+        "name": "actions",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

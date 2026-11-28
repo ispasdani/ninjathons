@@ -1,0 +1,8 @@
+{
+  "title": "Custom properties (CSS variables)",
+  "summary": "Defining and using variables, inheritance and scope, fallbacks, and theming a whole site by changing a few values.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-theme-variables"
+  ]
+}

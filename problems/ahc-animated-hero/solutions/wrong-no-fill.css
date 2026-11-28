@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+.hero {
+  min-height: 480px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  padding: 48px 24px;
+  background: linear-gradient(135deg, #312e81, #7c3aed);
+}
+.hero h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+}
+.hero p {
+  font-size: 20px;
+  opacity: 0.85;
+  max-width: 36ch;
+  margin: 16px auto 28px;
+}
+.cta {
+  display: inline-block;
+  padding: 14px 28px;
+  background: white;
+  color: #4c1d95;
+  font-weight: 700;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 150ms;
+}
+.hero h1,
+.hero p,
+.cta {
+  animation: rise 600ms ease-out;
+}
+.hero p {
+  animation-delay: 120ms;
+}
+.cta {
+  animation-delay: 240ms;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero h1,
+  .hero p,
+  .cta {
+    animation: none;
+  }
+}

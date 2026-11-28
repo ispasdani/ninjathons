@@ -1,0 +1,8 @@
+{
+  "title": "Project: Knight moves",
+  "summary": "Modelling a chessboard as a graph and finding the shortest knight path with breadth-first search.",
+  "tutorial": false,
+  "exercises": [
+    "js-knight-moves"
+  ]
+}

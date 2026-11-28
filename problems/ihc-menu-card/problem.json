@@ -1,0 +1,20 @@
+{
+  "slug": "ihc-menu-card",
+  "title": "Project: Café Menu",
+  "difficulty": "medium",
+  "tags": [
+    "html",
+    "css",
+    "project"
+  ],
+  "mode": "web",
+  "edit": [
+    "html",
+    "css"
+  ],
+  "viewports": [
+    800
+  ],
+  "status": "beta",
+  "version": 1
+}

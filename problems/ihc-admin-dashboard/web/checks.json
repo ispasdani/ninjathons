@@ -1,0 +1,56 @@
+[
+  {
+    "selector": ".dashboard",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".sidebar",
+    "styles": [
+      "background-color",
+      "color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".sidebar li",
+    "box": true
+  },
+  {
+    "selector": ".sidebar a",
+    "styles": [
+      "color",
+      "text-decoration-line"
+    ]
+  },
+  {
+    "selector": ".topbar",
+    "styles": [
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".actions button",
+    "box": true
+  },
+  {
+    "selector": ".content > section",
+    "box": true
+  },
+  {
+    "selector": ".card",
+    "styles": [
+      "border-left-width",
+      "border-left-color",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".panel",
+    "box": true
+  }
+]

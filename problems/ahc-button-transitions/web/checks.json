@@ -1,0 +1,16 @@
+[
+  {
+    "selector": ".btn",
+    "styles": [
+      "background-color",
+      "color",
+      "border-top-left-radius",
+      "cursor",
+      "transition-property",
+      "transition-duration",
+      "transition-timing-function",
+      "transition-delay"
+    ],
+    "box": true
+  }
+]

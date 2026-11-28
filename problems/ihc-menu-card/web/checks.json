@@ -1,0 +1,67 @@
+[
+  {
+    "selector": ".menu",
+    "styles": [
+      "background-color",
+      "border-top-color",
+      "border-top-width"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu h1",
+    "text": true,
+    "styles": [
+      "font-size",
+      "color",
+      "text-align"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".tagline",
+    "text": true,
+    "styles": [
+      "text-transform",
+      "letter-spacing"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu h2",
+    "text": true,
+    "styles": [
+      "text-transform",
+      "border-bottom-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu th",
+    "text": true,
+    "attributes": [
+      "scope"
+    ],
+    "styles": [
+      "text-align",
+      "font-weight"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu td",
+    "text": true,
+    "styles": [
+      "text-align"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".menu footer p",
+    "text": true,
+    "styles": [
+      "font-style"
+    ],
+    "box": true
+  }
+]

@@ -1,0 +1,8 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  height: 600px;
+}
+.content {
+  padding: 16px;
+}

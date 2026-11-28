@@ -1,0 +1,8 @@
+{
+  "title": "Testing basics",
+  "summary": "Why automated tests matter, writing tests with Jest or Vitest, the arrange-act-assert shape, and test-driven development.",
+  "tutorial": false,
+  "exercises": [
+    "js-slugify"
+  ]
+}

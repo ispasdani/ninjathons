@@ -1,0 +1,8 @@
+{
+  "title": "JSX",
+  "summary": "Writing markup in JavaScript: the differences from HTML, embedding expressions, attributes as props, and what JSX compiles to.",
+  "tutorial": false,
+  "exercises": [
+    "react-html-to-jsx"
+  ]
+}

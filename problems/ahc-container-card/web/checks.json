@@ -1,0 +1,39 @@
+[
+  {
+    "selector": ".page",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card-slot",
+    "styles": [
+      "container-type"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card",
+    "styles": [
+      "background-color",
+      "border-top-left-radius"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card img",
+    "styles": [
+      "object-fit",
+      "aspect-ratio"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card h3",
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Fetching data",
+  "summary": "Loading data in effects with loading and error states, avoiding race conditions with cleanup, and why most apps use a data library.",
+  "tutorial": false,
+  "exercises": [
+    "react-fetch-race"
+  ]
+}

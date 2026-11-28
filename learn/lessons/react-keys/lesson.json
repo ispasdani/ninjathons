@@ -1,0 +1,8 @@
+{
+  "title": "Keys",
+  "summary": "Why React needs keys to match list items, how it reuses and moves DOM nodes, choosing good keys, and the bugs bad keys cause.",
+  "tutorial": false,
+  "exercises": [
+    "react-keyed-moves"
+  ]
+}

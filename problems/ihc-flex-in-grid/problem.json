@@ -1,0 +1,16 @@
+{
+  "slug": "ihc-flex-in-grid",
+  "title": "Grid Outside, Flexbox Inside",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "grid",
+    "flexbox"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Placing items",
+  "summary": "Placing items by line number, spanning tracks, negative lines, overlapping items, and auto-placement with dense packing.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-grid-placement"
+  ]
+}

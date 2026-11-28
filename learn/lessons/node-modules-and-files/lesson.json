@@ -1,0 +1,8 @@
+{
+  "title": "Modules, npm and the file system",
+  "summary": "CommonJS and ES modules in Node, how require resolves files and packages, reading and writing files, and environment basics.",
+  "tutorial": false,
+  "exercises": [
+    "node-require-resolve"
+  ]
+}

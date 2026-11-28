@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+}
+.card {
+  width: min(90%, 600px);
+  margin: 24px auto;
+  padding: clamp(16px, 4vw, 32px);
+  background: #f1f5f9;
+}
+.card h2 {
+  font-size: clamp(1.25rem, 1rem + 2vw, 2.5rem);
+  margin-top: 0;
+}
+.card .sidebar {
+  width: calc(100% - 2 * 24px);
+  background: #e2e8f0;
+}
+.card .stat {
+  width: max(120px, 30%);
+  background: #cbd5e1;
+}

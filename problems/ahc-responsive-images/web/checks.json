@@ -1,0 +1,31 @@
+[
+  {
+    "selector": "body > img",
+    "attributes": [
+      "src",
+      "srcset",
+      "sizes",
+      "alt",
+      "width",
+      "height",
+      "loading"
+    ]
+  },
+  {
+    "selector": "picture > source",
+    "attributes": [
+      "media",
+      "type",
+      "srcset"
+    ]
+  },
+  {
+    "selector": "picture > img",
+    "attributes": [
+      "src",
+      "alt",
+      "width",
+      "height"
+    ]
+  }
+]

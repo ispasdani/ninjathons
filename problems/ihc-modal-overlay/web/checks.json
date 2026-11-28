@@ -1,0 +1,28 @@
+[
+  {
+    "selector": ".toolbar",
+    "styles": [
+      "position",
+      "z-index",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".backdrop",
+    "styles": [
+      "position",
+      "z-index",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".dialog",
+    "styles": [
+      "background-color",
+      "border-top-left-radius"
+    ],
+    "box": true
+  }
+]

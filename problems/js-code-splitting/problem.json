@@ -1,0 +1,38 @@
+{
+  "slug": "js-code-splitting",
+  "title": "Code Splitting",
+  "difficulty": "hard",
+  "tags": [
+    "bundlers",
+    "graphs"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "splitChunks",
+    "params": [
+      {
+        "name": "modules",
+        "type": "string[]"
+      },
+      {
+        "name": "entry",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

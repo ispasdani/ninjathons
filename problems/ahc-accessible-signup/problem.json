@@ -1,0 +1,17 @@
+{
+  "slug": "ahc-accessible-signup",
+  "title": "Project: Accessible Sign-up Form",
+  "difficulty": "medium",
+  "tags": [
+    "html",
+    "forms",
+    "accessibility",
+    "project"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

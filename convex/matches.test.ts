@@ -157,7 +157,9 @@ describe("matches", () => {
     expect(view?.players.find((p) => p.you)?.submits).toBe(2);
   });
 
-  it("ends on the first full pass, rating both players and giving match XP", async () => {
+  // Two real runs: in CI each starts a runner container, which can take longer
+  // than vitest's 5 s default.
+  it("ends on the first full pass, rating both players and giving match XP", { timeout: 30_000 }, async () => {
     // Real code through the local runner, which needs real timers.
     vi.useRealTimers();
     const { t, ada, bob, asAda, asBob, match } = await seeded();

@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "modules": [
+        "app: router ui | settings",
+        "router: | admin",
+        "ui: icons |",
+        "icons: |",
+        "settings: ui form |",
+        "form: |",
+        "admin: ui charts | settings",
+        "charts: |"
+      ],
+      "entry": "app"
+    },
+    "output": [
+      "main: app icons router ui",
+      "admin: admin charts",
+      "settings: form settings"
+    ]
+  }
+]

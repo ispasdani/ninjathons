@@ -1,0 +1,20 @@
+{
+  "slug": "ihc-fluid-card",
+  "title": "Fluid Sizes with clamp()",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "functions",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    400,
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

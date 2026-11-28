@@ -1,0 +1,8 @@
+{
+  "title": "CSS functions: calc, min, max and clamp",
+  "summary": "Doing maths in CSS, mixing units, and fluid sizes that adapt to the screen without a single media query.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-fluid-card"
+  ]
+}

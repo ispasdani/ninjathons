@@ -1,0 +1,8 @@
+{
+  "title": "The WCAG guidelines",
+  "summary": "What WCAG is, the four principles, the A/AA/AAA levels, and a handful of success criteria every site should meet, including bypass blocks.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-skip-link"
+  ]
+}

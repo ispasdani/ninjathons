@@ -1,0 +1,43 @@
+{
+  "slug": "js-battleship",
+  "title": "Project: Battleship",
+  "difficulty": "medium",
+  "tags": [
+    "classes",
+    "games",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "playBattleship",
+    "params": [
+      {
+        "name": "size",
+        "type": "int"
+      },
+      {
+        "name": "ships",
+        "type": "string[]"
+      },
+      {
+        "name": "attacks",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

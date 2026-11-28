@@ -1,0 +1,8 @@
+{
+  "title": "Recursion",
+  "summary": "Functions that call themselves: base cases, the call stack, recursive data, and when a loop is better.",
+  "tutorial": false,
+  "exercises": [
+    "js-nested-sum"
+  ]
+}

@@ -1,6 +1,6 @@
 # Curriculum (phase 7 content)
 
-Outline for the Learn content, agreed 8 Oct 2026: about 20 tutorials, 3 roadmaps, and the new problems they need. Rules are in [decisions §17](decisions.md#17-learn): a lesson ends in 1 to 3 exercises (at least one outside the weekly sets), a roadmap has 4 to 6 modules of 2 to 4 lessons, tutorials can be reused in any module, a roadmap lesson lives in one module, and only the first module is free.
+Outline for the Learn content, agreed 8 Oct 2026: about 20 tutorials, 3 roadmaps, and the new problems they need. Rules are in [decisions §17](decisions.md#17-learn): a lesson ends in 1 to 3 exercises (at least one outside the weekly sets), a roadmap has 4 to 10 modules of 2 to 6 lessons (4 to 6 of 2 to 4 until 28 Nov 2026), tutorials can be reused in any module, a roadmap lesson lives in one module, and only the first module is free.
 
 Marks: **(new)** is a problem to write; \* is in a weekly set, so it joins its lesson only once its week has started.
 
@@ -99,3 +99,82 @@ How to work through a problem with someone watching. Assumes roadmap 2. Its exer
 2. ✅ The 6 tutorial problems, the remaining tutorials (15 after step 1), and the DSA roadmap (1 lesson + 1 problem).
 3. ✅ The 10 Interview prep problems and its 11 lessons.
 4. The 3 HTML and CSS challenges go with their lessons, in steps 1 and 2.
+
+# Web development roadmaps (28 Nov 2026)
+
+Six more roadmaps, orders 4 to 9, covering the same topics as a full-stack JavaScript path (intermediate and advanced HTML and CSS, JavaScript, React, databases, Node.js), in the usual order but written from scratch: our own explanations, examples, exercises and projects, never text or project briefs copied from another curriculum (other curricula are often CC BY-NC-SA, which a Pro product can't use). Each course has more lessons and more projects than the usual path: topics that are usually one lesson are split where they deserve it, and every course gets extra projects.
+
+- **Slug prefixes:** `ihc-`, `js-`, `ahc-`, `react-`, `db-`, `node-`. Exercises are new problems with the same prefix.
+- **Projects are lessons** named "Project: …" whose exercises are bigger problems (a game's rules, a router, a gameboard) or a whole page to build.
+- **Exercise kinds:** HTML and CSS courses use web challenges (plus a few function problems, such as specificity and contrast ratio); JavaScript, React and Node use JavaScript/TypeScript function problems that model the idea in plain functions (a reducer, a route matcher, a middleware chain); Databases uses function problems over rows, in any language, since the judge has no SQL.
+- **Code examples** are JavaScript (and HTML/CSS), not JavaScript and Python, since these courses are about the web platform.
+
+## Roadmap 4: Intermediate HTML and CSS (badge: Layout crafter)
+
+| Module | Lessons |
+|---|---|
+| 1. More HTML (free) | `ihc-emmet`, `ihc-svg`, `ihc-tables`, `ihc-lists-in-depth`, `ihc-page-structure` |
+| 2. Text and the cascade | `ihc-default-styles`, `ihc-css-units`, `ihc-text-styles`, `ihc-more-css-properties`, `ihc-the-cascade` |
+| 3. Selectors and positioning | `ihc-advanced-selectors`, `ihc-pseudo-classes-and-elements`, `ihc-positioning`, `ihc-stacking` |
+| 4. CSS power tools | `ihc-css-functions`, `ihc-custom-properties`, `ihc-browser-compatibility`, `ihc-frameworks-and-preprocessors` |
+| 5. Forms | `ihc-form-basics`, `ihc-form-controls`, `ihc-form-validation`, `ihc-styling-forms`, `ihc-project-sign-up-page` |
+| 6. Grid | `ihc-grid-intro`, `ihc-grid-tracks`, `ihc-grid-placement`, `ihc-grid-advanced`, `ihc-grid-areas`, `ihc-flexbox-or-grid` |
+| 7. Projects | `ihc-project-menu-card`, `ihc-project-pricing-table`, `ihc-project-photo-gallery`, `ihc-project-admin-dashboard` |
+
+## Roadmap 5: JavaScript (badge: Script ninja)
+
+| Module | Lessons |
+|---|---|
+| 1. Objects (free) | `js-objects-in-depth`, `js-constructors`, `js-prototypes`, `js-this`, `js-project-library` |
+| 2. Factories, closures and classes | `js-factory-functions`, `js-closures-and-scope`, `js-module-pattern`, `js-project-tic-tac-toe`, `js-classes`, `js-class-features` |
+| 3. Tooling | `js-es-modules`, `js-npm`, `js-bundlers`, `js-bundler-config`, `js-project-restaurant-page` |
+| 4. Organising an app | `js-json`, `js-oop-principles`, `js-dates`, `js-project-todo-list` |
+| 5. JavaScript in the real world | `js-linting-and-formatting`, `js-form-validation`, `js-ecmascript`, `js-error-handling`, `js-project-form-validator` |
+| 6. Async and APIs | `js-async-callbacks-promises`, `js-event-loop`, `js-working-with-apis`, `js-async-await`, `js-project-weather-app` |
+| 7. Testing | `js-testing-basics`, `js-project-testing-practice`, `js-mocks-and-pure-functions`, `js-tdd-workflow` |
+| 8. A bit of computer science | `js-cs-intro`, `js-recursion`, `js-project-recursion`, `js-time-complexity`, `js-space-complexity`, `js-data-structures-tour` |
+| 9. Data structure projects | `js-project-linked-list`, `js-hash-maps-inside`, `js-project-hash-map`, `js-project-binary-search-tree`, `js-project-knight-moves` |
+| 10. Git and finishing up | `js-git-under-the-hood`, `js-git-remotes`, `js-git-in-a-team`, `js-project-battleship` |
+
+## Roadmap 6: Advanced HTML and CSS (badge: Polished pages)
+
+| Module | Lessons |
+|---|---|
+| 1. Animation (free) | `ahc-transforms`, `ahc-transitions`, `ahc-keyframes`, `ahc-animation-performance` |
+| 2. Accessibility basics | `ahc-accessibility-intro`, `ahc-wcag`, `ahc-semantic-html`, `ahc-color-and-contrast` |
+| 3. Accessibility in practice | `ahc-keyboard-navigation`, `ahc-meaningful-text`, `ahc-aria`, `ahc-accessibility-audits` |
+| 4. Responsive design | `ahc-responsive-intro`, `ahc-natural-responsiveness`, `ahc-responsive-images`, `ahc-media-queries`, `ahc-container-queries` |
+| 5. Projects | `ahc-project-animated-hero`, `ahc-project-accessible-signup`, `ahc-project-portfolio` |
+
+## Roadmap 7: React (badge: Component builder)
+
+| Module | Lessons |
+|---|---|
+| 1. Getting started (free) | `react-why-react`, `react-setup`, `react-components`, `react-jsx` |
+| 2. Rendering and props | `react-rendering-lists`, `react-keys`, `react-props`, `react-conditional-rendering` |
+| 3. State and effects | `react-state`, `react-state-in-depth`, `react-lifting-state`, `react-effects`, `react-project-cv-builder` |
+| 4. Building apps | `react-styling`, `react-type-checking`, `react-controlled-forms`, `react-project-memory-game` |
+| 5. Testing | `react-testing-intro`, `react-mocking-callbacks`, `react-testing-async` |
+| 6. Routing and data | `react-routing`, `react-protected-routes`, `react-fetching-data`, `react-project-shopping-cart` |
+| 7. Going further | `react-context`, `react-reducers`, `react-refs-and-memo`, `react-custom-hooks`, `react-class-components`, `react-project-kanban-board` |
+
+## Roadmap 8: Databases (badge: Query master)
+
+| Module | Lessons |
+|---|---|
+| 1. Databases and SQL (free) | `db-intro`, `db-select` |
+| 2. Asking better questions | `db-aggregates`, `db-joins`, `db-subqueries` |
+| 3. Designing schemas | `db-keys-and-relationships`, `db-normalization`, `db-indexes` |
+| 4. Changing data | `db-insert-update-delete`, `db-transactions`, `db-project-query-practice`, `db-project-library-reports` |
+
+## Roadmap 9: NodeJS (badge: Back-end ninja)
+
+| Module | Lessons |
+|---|---|
+| 1. Getting started (free) | `node-intro`, `node-what-is-node`, `node-modules-and-files`, `node-project-info-site` |
+| 2. Express | `node-express-intro`, `node-routes`, `node-controllers`, `node-views`, `node-middleware`, `node-forms-and-validation` |
+| 3. Databases from Node | `node-project-message-board`, `node-postgres-intro`, `node-using-pg`, `node-project-inventory-app` |
+| 4. ORMs and deployment | `node-prisma`, `node-project-file-uploader`, `node-deployment` |
+| 5. Authentication | `node-sessions`, `node-passport`, `node-password-hashing`, `node-security-config`, `node-project-members-only` |
+| 6. APIs | `node-rest`, `node-cors`, `node-jwt`, `node-project-blog-api`, `node-project-photo-tagging` |
+| 7. Testing and capstones | `node-testing-routes`, `node-testing-databases`, `node-project-messaging-app`, `node-project-social-network` |

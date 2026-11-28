@@ -1,0 +1,46 @@
+{
+  "slug": "js-retry-backoff",
+  "title": "Retry with Backoff",
+  "difficulty": "easy",
+  "tags": [
+    "async",
+    "errors"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "retrySummary",
+    "params": [
+      {
+        "name": "outcomes",
+        "type": "string[]"
+      },
+      {
+        "name": "maxAttempts",
+        "type": "int"
+      },
+      {
+        "name": "baseDelay",
+        "type": "int"
+      },
+      {
+        "name": "maxDelay",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

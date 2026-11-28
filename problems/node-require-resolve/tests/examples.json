@@ -1,0 +1,47 @@
+[
+  {
+    "input": {
+      "from": "app/src/server.js",
+      "request": "./routes",
+      "files": [
+        "app/src/routes/index.js",
+        "app/src/routes.json"
+      ],
+      "packages": []
+    },
+    "output": "app/src/routes.json"
+  },
+  {
+    "input": {
+      "from": "app/src/server.js",
+      "request": "express",
+      "files": [
+        "app/node_modules/express/lib/express.js"
+      ],
+      "packages": [
+        "app/node_modules/express=lib/express"
+      ]
+    },
+    "output": "app/node_modules/express/lib/express.js"
+  },
+  {
+    "input": {
+      "from": "app/src/server.js",
+      "request": "path",
+      "files": [],
+      "packages": []
+    },
+    "output": "node:path"
+  },
+  {
+    "input": {
+      "from": "app/src/server.js",
+      "request": "../config",
+      "files": [
+        "app/config.json"
+      ],
+      "packages": []
+    },
+    "output": "app/config.json"
+  }
+]

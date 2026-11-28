@@ -565,7 +565,7 @@ Agreed 8 Oct 2026, at the start of phase 7. Adds to the roadmap's rules (Learn, 
 
 - **One kind of lesson:** a page of teaching (Markdown, with code in JavaScript and Python unless the lesson is about one language) that ends in 1 to 3 exercises. Exercises are ordinary library problems (or HTML and CSS challenges), so anyone can still solve them from the library; the teaching around them is what's Pro.
 - **A tutorial is a lesson that stands on its own.** Tutorials are free and public: readable signed out, with their own pages for search. About 20 at launch.
-- **A roadmap is an ordered path of 4 to 6 modules,** each 2 to 4 lessons, drawn as nodes on a path with progress per node. A module can use tutorials (which stay free) as well as lessons written for the roadmap.
+- **A roadmap is an ordered path of 4 to 10 modules,** each 2 to 6 lessons (raised from 4 to 6 modules of 2 to 4 lessons on 28 Nov 2026, for the web development roadmaps), drawn as nodes on a path with progress per node. A module can use tutorials (which stay free) as well as lessons written for the roadmap.
 - **Pro (phase 8): the first module of each roadmap is free, the rest is Pro.** Each module records whether it's the free preview now; everything stays open until phase 8 adds the lock and its refusal tests. Lesson text is served by a Convex query, never built into a page, so phase 8 only has to lock the query. A roadmap's title and outline are public.
 - **A tutorial in several roadmaps** shows its place (module, previous and next) in the roadmap it was opened from, passed as `?roadmap=<slug>` by the roadmap page; otherwise in the first roadmap by order.
 - **A lesson is finished when you've opened it signed in and every exercise is solved,** in any language, in any order. Solves from before count, so a player who already solved the exercises finishes the lesson by opening it. No "mark as read" button.
@@ -575,7 +575,7 @@ Agreed 8 Oct 2026, at the start of phase 7. Adds to the roadmap's rules (Learn, 
 ### XP, badges and the Learning board
 
 - **XP (roadmap, Progression): 15 per lesson or tutorial, 100 per module,** once each, keyed `lesson:<slug>` and `module:<roadmap>:<module>`. A finished roadmap gives its badge, not more XP. Exercise solves give their normal solve XP on top.
-- **Badges (4):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
+- **Badges (4, then 10 with the six web development roadmaps on 28 Nov 2026):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
 - **Learning board:** learning XP (lessons and modules), all time and per calendar month in UTC, with Global, Country and Group scopes and ties to whoever got there first, like the Level board.
 - **Account deletion** removes the player's lesson and roadmap progress.
 

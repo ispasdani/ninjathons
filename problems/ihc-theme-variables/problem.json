@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-theme-variables",
+  "title": "Theme with Custom Properties",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "custom-properties"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

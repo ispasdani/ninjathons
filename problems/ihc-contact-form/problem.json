@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-contact-form",
+  "title": "Contact Form",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "forms"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

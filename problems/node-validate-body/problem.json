@@ -1,0 +1,40 @@
+{
+  "slug": "node-validate-body",
+  "title": "Sanitising and Validating Input",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "express",
+    "validation",
+    "security"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "validateBody",
+    "params": [
+      {
+        "name": "rulesJson",
+        "type": "string"
+      },
+      {
+        "name": "bodyJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

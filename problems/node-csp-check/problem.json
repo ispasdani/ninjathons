@@ -1,0 +1,43 @@
+{
+  "slug": "node-csp-check",
+  "title": "Content Security Policy",
+  "difficulty": "hard",
+  "tags": [
+    "node",
+    "security",
+    "headers"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkCsp",
+    "params": [
+      {
+        "name": "policy",
+        "type": "string"
+      },
+      {
+        "name": "pageOrigin",
+        "type": "string"
+      },
+      {
+        "name": "loads",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

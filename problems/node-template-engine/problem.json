@@ -1,0 +1,40 @@
+{
+  "slug": "node-template-engine",
+  "title": "A Tiny Template Engine",
+  "difficulty": "hard",
+  "tags": [
+    "node",
+    "views",
+    "strings",
+    "security"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "renderTemplate",
+    "params": [
+      {
+        "name": "template",
+        "type": "string"
+      },
+      {
+        "name": "dataJson",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

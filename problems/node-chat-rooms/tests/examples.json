@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "events": [
+        "ana join general",
+        "ben join general",
+        "ana say general hi all",
+        "ben inbox -",
+        "ben open general",
+        "ana dm ben psst",
+        "ana dm ben are you there?",
+        "ben inbox -",
+        "ben open @ana",
+        "ben inbox -",
+        "cho say general hello?",
+        "ana dm ana me"
+      ]
+    },
+    "output": [
+      "ana joined general",
+      "ben joined general",
+      "sent",
+      "general 1",
+      "ana: hi all",
+      "sent",
+      "sent",
+      "@ana 2",
+      "ana: psst | ana: are you there?",
+      "all caught up",
+      "error: not in general",
+      "error: cannot message yourself"
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "selector": "label",
+    "styles": [
+      "display",
+      "font-weight",
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": "input, select",
+    "styles": [
+      "border-top-color",
+      "border-top-left-radius",
+      "padding-left"
+    ],
+    "box": true
+  },
+  {
+    "selector": "select",
+    "styles": [
+      "appearance",
+      "background-color"
+    ]
+  },
+  {
+    "selector": ".hint",
+    "styles": [
+      "color",
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": "button",
+    "styles": [
+      "background-color",
+      "color",
+      "font-weight",
+      "border-top-style"
+    ],
+    "box": true
+  }
+]

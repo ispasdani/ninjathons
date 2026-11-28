@@ -1,0 +1,8 @@
+{
+  "title": "Deploying Node apps",
+  "summary": "Getting an app online: hosting options, environment variables and validated config, databases in production, logs, and the start-up checklist.",
+  "tutorial": false,
+  "exercises": [
+    "node-env-config"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "input": {
+      "balances": [
+        100,
+        50,
+        0
+      ],
+      "statements": [
+        "TRANSFER 0 2 30",
+        "BEGIN",
+        "TRANSFER 1 2 50",
+        "SHOW",
+        "ROLLBACK",
+        "BEGIN",
+        "TRANSFER 2 0 10",
+        "TRANSFER 1 0 80",
+        "TRANSFER 0 1 5",
+        "COMMIT",
+        "SHOW"
+      ]
+    },
+    "output": [
+      "TRANSFER 30",
+      "BEGIN",
+      "TRANSFER 50",
+      "70 0 80",
+      "ROLLBACK",
+      "BEGIN",
+      "TRANSFER 10",
+      "error: account 1 would go below 0",
+      "error: transaction aborted",
+      "ROLLBACK",
+      "70 50 30",
+      "final 70 50 30"
+    ]
+  }
+]

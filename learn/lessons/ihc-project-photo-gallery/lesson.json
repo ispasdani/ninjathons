@@ -1,0 +1,8 @@
+{
+  "title": "Project: Photo gallery",
+  "summary": "A mixed-size photo grid with spanning tiles, dense packing, cropped images and captions laid over them.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-photo-gallery"
+  ]
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "input": {
+      "max": 2,
+      "queries": [
+        [
+          0,
+          100
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          60,
+          10
+        ],
+        [
+          200,
+          5
+        ]
+      ]
+    },
+    "output": [
+      "client 1 at 0",
+      "client 2 at 10",
+      "client 2 at 60 (waited 40)",
+      "client 2 at 90 (waited 30)",
+      "client 1 at 200"
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "selector": ".features",
+    "styles": [
+      "display",
+      "flex-wrap",
+      "column-gap"
+    ]
+  },
+  {
+    "selector": ".feature",
+    "styles": [
+      "background-color",
+      "border-top-left-radius",
+      "flex-basis"
+    ],
+    "box": true
+  }
+]

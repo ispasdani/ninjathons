@@ -1,0 +1,31 @@
+{
+  "slug": "db-update-anomalies",
+  "title": "Spotting Update Anomalies",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "normalization"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "findAnomalies",
+    "params": [
+      {
+        "name": "rows",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Testing React components",
+  "summary": "Vitest and React Testing Library, rendering components, querying the way users do, simulating events, and what not to test.",
+  "tutorial": false,
+  "exercises": [
+    "react-testing-queries"
+  ]
+}

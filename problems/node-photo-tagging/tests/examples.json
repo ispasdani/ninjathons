@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "characters": [
+        "Wally 0.10 0.20 0.15 0.30",
+        "Wizard 0.80 0.50 0.84 0.58"
+      ],
+      "events": [
+        "0 start g1",
+        "5 guess g1 Wally 100 100 1000 500",
+        "9 guess g1 Wally 120 120 1000 500",
+        "12 guess g1 Wally 130 130 1000 500",
+        "30 guess g1 Wizard 1640 1080 2000 2000",
+        "31 guess g1 Wizard 1, 1 1 1",
+        "40 name g1   Ana   ",
+        "41 name g1 Ana again",
+        "50 name g2 x"
+      ]
+    },
+    "output": [
+      "g1 started",
+      "found Wally (1/2)",
+      "already found Wally",
+      "already found Wally",
+      "found Wizard, all found in 30s",
+      "409 game over",
+      "leaderboard: 1. Ana 30s",
+      "409 already named",
+      "404 no such game"
+    ]
+  }
+]

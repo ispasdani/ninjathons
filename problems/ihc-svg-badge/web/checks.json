@@ -1,0 +1,31 @@
+[
+  {
+    "selector": "svg",
+    "attributes": [
+      "width",
+      "height",
+      "viewBox",
+      "role",
+      "aria-label"
+    ],
+    "box": true
+  },
+  {
+    "selector": "svg circle",
+    "attributes": [
+      "cx",
+      "cy",
+      "r",
+      "fill"
+    ]
+  },
+  {
+    "selector": "svg polyline",
+    "attributes": [
+      "points",
+      "fill",
+      "stroke",
+      "stroke-width"
+    ]
+  }
+]

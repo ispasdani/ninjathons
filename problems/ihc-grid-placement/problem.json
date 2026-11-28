@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-grid-placement",
+  "title": "Placing Grid Items",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "grid"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

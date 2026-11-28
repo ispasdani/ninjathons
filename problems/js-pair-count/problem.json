@@ -1,0 +1,35 @@
+{
+  "slug": "js-pair-count",
+  "title": "Pairs Adding Up",
+  "difficulty": "medium",
+  "tags": [
+    "complexity",
+    "hash-maps"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "countPairs",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "long"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

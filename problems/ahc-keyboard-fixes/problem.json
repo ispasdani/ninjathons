@@ -1,0 +1,16 @@
+{
+  "slug": "ahc-keyboard-fixes",
+  "title": "Keyboard-Friendly Controls",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "accessibility",
+    "keyboard"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

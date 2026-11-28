@@ -1,0 +1,19 @@
+{
+  "slug": "ihc-photo-gallery",
+  "title": "Project: Photo Gallery",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "grid",
+    "project"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

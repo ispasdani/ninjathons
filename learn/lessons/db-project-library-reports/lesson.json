@@ -1,0 +1,8 @@
+{
+  "title": "Project: Library reports",
+  "summary": "Design a schema for a lending library, write the queries it needs, and produce an overdue-fines report with joins and aggregates.",
+  "tutorial": false,
+  "exercises": [
+    "db-library-report"
+  ]
+}

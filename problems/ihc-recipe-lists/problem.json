@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-recipe-lists",
+  "title": "Recipe Lists",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "lists"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

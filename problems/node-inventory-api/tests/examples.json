@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "requests": [
+        "POST /categories {\"name\":\"Tea\"}",
+        "POST /categories {\"name\":\" tea \"}",
+        "POST /items {\"name\":\"Sencha\",\"qty\":12,\"categoryId\":1}",
+        "POST /items {\"name\":\"Oolong\",\"qty\":-1,\"categoryId\":1}",
+        "PATCH /items/1 {\"qty\":10}",
+        "GET /categories/1/items",
+        "DELETE /categories/1",
+        "GET /categories",
+        "PUT /items/1"
+      ]
+    },
+    "output": [
+      "201 /categories/1",
+      "409 category exists",
+      "201 /items/1",
+      "400 qty must be a whole number from 0",
+      "200 Sencha x10",
+      "200 Sencha x10",
+      "409 category has items",
+      "200 Tea(1)",
+      "405 method not allowed"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "calls": [
+        "user.greet()",
+        "greet()",
+        "greet.call(admin)",
+        "greet.bind(admin).call(guest)",
+        "(0, user.greet)()",
+        "new Greeter()"
+      ]
+    },
+    "output": [
+      "user",
+      "undefined",
+      "admin",
+      "admin",
+      "undefined",
+      "new object"
+    ]
+  }
+]

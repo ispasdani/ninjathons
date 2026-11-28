@@ -1,0 +1,8 @@
+{
+  "title": "Components",
+  "summary": "Writing function components, composing them into trees, file organisation, and the rules components must follow.",
+  "tutorial": false,
+  "exercises": [
+    "react-render-tree"
+  ]
+}

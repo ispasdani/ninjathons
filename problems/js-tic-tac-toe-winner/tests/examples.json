@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "board": [
+        "XOX",
+        ".X.",
+        "O.X"
+      ]
+    },
+    "output": "X"
+  },
+  {
+    "input": {
+      "board": [
+        "XOX",
+        "XOO",
+        "OXX"
+      ]
+    },
+    "output": "draw"
+  }
+]

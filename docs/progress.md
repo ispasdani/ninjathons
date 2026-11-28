@@ -20,11 +20,26 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 88 of 150–200 problems (5 of them HTML and CSS), 20 of ~20 tutorials, 3 of 3 roadmaps, 6 of 6 weekly sets, 2 blog posts.
+Content track: 266 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts.
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 28 Nov 2026 · Web development roadmaps
+- **Six new roadmaps** (orders 4 to 9) on the full-stack JavaScript topics: Intermediate HTML and CSS, JavaScript, Advanced HTML and CSS, React, Databases, NodeJS. The topics and their order follow the usual full-stack path, but every lesson, example, exercise and project is written from scratch (the best-known free curriculum is CC BY-NC-SA, which a Pro product can't reuse). Each course has more lessons and projects than that path. Outline and conventions: [curriculum](notes/curriculum.md#web-development-roadmaps-28-nov-2026).
+- **Roadmap size limits raised** to 4 to 10 modules of 2 to 6 lessons (`scripts/lib/learn.ts`, decisions §17), and a badge per new roadmap in `ROADMAP_BADGES`.
+- **Intermediate HTML and CSS:** 7 modules, 33 lessons (5 of them projects), 33 new exercises in `problems/ihc-*`: 30 web challenges and 3 function problems (Selector Specificity, Browser Coverage, Flatten Nested CSS).
+- **JavaScript:** 10 modules, 49 lessons (13 of them projects: library, tic-tac-toe, restaurant page, todo list, form validator, weather app, testing practice, recursion, linked list, hash map, binary search tree, knight moves, Battleship), 52 new JavaScript/TypeScript exercises in `problems/js-*`. Big performance tests are made by `tests/generate.py`, so no `hidden.json` is over about 600 KB.
+- **Advanced HTML and CSS:** 5 modules, 20 lessons (3 projects: animated hero, accessible sign-up form, portfolio), 20 new exercises in `problems/ahc-*`: 18 web challenges and 2 function problems (Contrast Checker, Accessibility Audit).
+- **React:** 7 modules, 30 lessons (4 projects: CV builder, memory game, shopping cart, Kanban board), 30 new JavaScript/TypeScript exercises in `problems/react-*`, each modelling one React idea as a plain function (keyed reconciliation, state update queues, effect timing, memo re-renders, route ranking, reducers and so on).
+- **Databases:** 4 modules, 12 lessons (2 projects: a tiny SQL engine and a library's overdue report), 12 new exercises in `problems/db-*`, in any language: the judge has no SQL, so each one implements what a query does (WHERE and ORDER BY, GROUP BY and HAVING, the four joins, ON DELETE rules, index range lookups, transactions) with the matching SQL in the statement.
+- **NodeJS:** 7 modules, 31 lessons (9 projects: information site, message board, inventory app, file uploader, members only, blog API, photo tagging, messaging app, social network), 31 new JavaScript/TypeScript exercises in `problems/node-*` (path joining, Node's event-loop phases, `require` resolution, Express route matching and middleware, templates, sessions, lockouts, CSP, CORS, JWT claims and so on).
+- **Totals:** 175 lessons and 175 new problems (48 of them HTML and CSS challenges). Each was written from a compact spec in which the reference solution computes every expected output, with at least one wrong solution that must fail. Content badge test updated to 45 badges.
+- Checked: `problems:check` with no slugs passes for every new problem, all 216 lessons, all 9 roadmaps and all 6 weekly sets. The only failures are three existing problems (Add Two Integers, Sum of a List, Two Sum) whose C++ solutions need the Docker runner image, which isn't built on this machine. Vitest passes except three Python driver tests, which fail the same way on `main` (local Python). Typecheck and lint are clean.
+- CI: the 1v1 test "ends on the first full pass…" timed out at vitest's 5 s default on the PR. It judges two real Python submissions, each starting a runner container in CI, so it now has a 30 s timeout. No match code changed.
+- CI: `ihc-grid-tracks`' wrong answer without `grid-auto-rows` passed under Linux fonts, because a content-sized row (about 42px) was within the box tolerance of the required 40px. The required size is now 80px.
+- Open: seed the new content with `npm run problems:seed` (dev, then production) and look at the six roadmaps on `/learn`. Only the first module of each is free, as for the first three roadmaps.
 
 ### 28 Nov 2026 · Ninjathons hidden, new nav, blog
 - **Ninjathon events are hidden** until they open: `lib/features.ts` turns them on only when `NEXT_PUBLIC_NINJATHON_EVENTS=on`. While off, `/ninjathons` and every event page answer 404 (`app/(app)/ninjathons/layout.tsx`), and the Play tabs, footer, Ninjathons board, Ninjathons badges, home page section, mode card and copy leave them out. The admin pages and the Convex functions stay as they are (admins only; no events are published). Turning the variable on brings everything back.

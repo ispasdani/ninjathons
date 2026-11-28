@@ -1,0 +1,39 @@
+{
+  "slug": "js-merge-base",
+  "title": "Merge Base",
+  "difficulty": "medium",
+  "tags": [
+    "git",
+    "graphs"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "mergeBase",
+    "params": [
+      {
+        "name": "commits",
+        "type": "string[]"
+      },
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "name": "b",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

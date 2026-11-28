@@ -1,0 +1,56 @@
+[
+  {
+    "selector": ".plans",
+    "styles": [
+      "display",
+      "justify-content",
+      "align-items"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".plan",
+    "styles": [
+      "background-color",
+      "border-top-left-radius",
+      "border-top-width"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".price",
+    "styles": [
+      "font-size",
+      "font-weight"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".price span",
+    "styles": [
+      "font-size",
+      "color"
+    ]
+  },
+  {
+    "selector": ".plan li",
+    "box": true
+  },
+  {
+    "selector": ".plan a",
+    "styles": [
+      "background-color",
+      "color",
+      "text-decoration-line"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".badge",
+    "styles": [
+      "background-color",
+      "color"
+    ],
+    "box": true
+  }
+]

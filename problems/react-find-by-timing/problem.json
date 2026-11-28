@@ -1,0 +1,44 @@
+{
+  "slug": "react-find-by-timing",
+  "title": "Waiting for Elements",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "testing",
+    "async"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "findByTimes",
+    "params": [
+      {
+        "name": "appear",
+        "type": "int[][]"
+      },
+      {
+        "name": "queries",
+        "type": "int[]"
+      },
+      {
+        "name": "interval",
+        "type": "int"
+      },
+      {
+        "name": "timeout",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

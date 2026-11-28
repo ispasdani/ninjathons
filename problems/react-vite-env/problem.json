@@ -1,0 +1,39 @@
+{
+  "slug": "react-vite-env",
+  "title": "Environment Variables in Vite",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "tooling",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "viteEnv",
+    "params": [
+      {
+        "name": "files",
+        "type": "string[]"
+      },
+      {
+        "name": "mode",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

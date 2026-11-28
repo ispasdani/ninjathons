@@ -1,0 +1,60 @@
+[
+  {
+    "selector": ".intro",
+    "styles": [
+      "background-color",
+      "text-align",
+      "padding-left"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".intro img",
+    "styles": [
+      "border-top-left-radius",
+      "object-fit"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".intro h1",
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".work",
+    "styles": [
+      "padding-left"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".project",
+    "styles": [
+      "border-top-left-radius",
+      "overflow-x"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".project img",
+    "box": true
+  },
+  {
+    "selector": ".contact",
+    "styles": [
+      "background-color",
+      "color",
+      "text-align"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".contact a",
+    "styles": [
+      "color"
+    ]
+  }
+]

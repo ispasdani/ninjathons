@@ -1,0 +1,17 @@
+[
+  {
+    "input": {
+      "cart": [
+        "tea 3 450",
+        "mug 1 1200"
+      ],
+      "rules": [
+        "bogo tea",
+        "threshold 2000 500",
+        "percent 10"
+      ]
+    },
+    "output": 1440,
+    "explanation": "2550, minus one free tea is 2100, minus 500 is 1600, minus 10% is 1440."
+  }
+]

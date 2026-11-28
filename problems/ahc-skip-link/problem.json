@@ -1,0 +1,17 @@
+{
+  "slug": "ahc-skip-link",
+  "title": "Skip to Content",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "css",
+    "accessibility"
+  ],
+  "mode": "web",
+  "edit": [
+    "html",
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-pizza-order",
+  "title": "Pizza Order",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "forms"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

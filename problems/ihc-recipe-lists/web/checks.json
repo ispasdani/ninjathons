@@ -1,0 +1,24 @@
+[
+  {
+    "selector": "dl > dt",
+    "text": true
+  },
+  {
+    "selector": "dl > dd",
+    "text": true
+  },
+  {
+    "selector": "ul > li > ul > li",
+    "text": true
+  },
+  {
+    "selector": "ol",
+    "attributes": [
+      "start"
+    ]
+  },
+  {
+    "selector": "ol > li",
+    "text": true
+  }
+]

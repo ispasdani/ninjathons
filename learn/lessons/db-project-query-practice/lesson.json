@@ -1,0 +1,8 @@
+{
+  "title": "Project: A tiny SQL engine",
+  "summary": "Practise SQL by building the engine that runs it: parsing SELECT queries and executing WHERE, LIKE, NULL rules, ORDER BY and LIMIT.",
+  "tutorial": false,
+  "exercises": [
+    "db-mini-sql"
+  ]
+}

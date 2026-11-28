@@ -1,0 +1,44 @@
+[
+  {
+    "input": {
+      "minVersions": [
+        105,
+        110,
+        -1
+      ],
+      "usage": [
+        [
+          0,
+          120,
+          4500
+        ],
+        [
+          0,
+          100,
+          500
+        ],
+        [
+          1,
+          110,
+          2000
+        ],
+        [
+          2,
+          99,
+          300
+        ]
+      ]
+    },
+    "output": 6500,
+    "explanation": "4500 + 2000: the old version of browser 0 and every version of browser 2 miss out."
+  },
+  {
+    "input": {
+      "minVersions": [
+        1
+      ],
+      "usage": []
+    },
+    "output": 0
+  }
+]

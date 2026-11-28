@@ -1,0 +1,58 @@
+[
+  {
+    "selector": "fieldset > legend",
+    "text": true
+  },
+  {
+    "selector": "fieldset input",
+    "attributes": [
+      "type",
+      "name",
+      "value",
+      "id",
+      "checked"
+    ]
+  },
+  {
+    "selector": "fieldset label",
+    "text": true,
+    "attributes": [
+      "for"
+    ]
+  },
+  {
+    "selector": ".qty button",
+    "text": true,
+    "attributes": [
+      "type",
+      "aria-label"
+    ]
+  },
+  {
+    "selector": ".qty output",
+    "text": true,
+    "attributes": [
+      "id"
+    ]
+  },
+  {
+    "selector": "form > button",
+    "text": true,
+    "attributes": [
+      "type"
+    ]
+  },
+  {
+    "selector": "section.reviews",
+    "attributes": [
+      "tabindex",
+      "aria-label"
+    ]
+  },
+  {
+    "selector": "[tabindex]",
+    "attributes": [
+      "tabindex"
+    ]
+  }
+]

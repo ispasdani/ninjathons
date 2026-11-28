@@ -1,0 +1,8 @@
+{
+  "title": "Configuring the build",
+  "summary": "Dev servers, development and production modes, HTML and asset handling, source maps, path aliases and how imports are resolved.",
+  "tutorial": false,
+  "exercises": [
+    "js-resolve-import"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Form basics",
+  "summary": "How a form sends data: action, method, name and value, and labelled fields that work for everyone.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-contact-form"
+  ]
+}

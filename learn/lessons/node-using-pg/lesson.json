@@ -1,0 +1,8 @@
+{
+  "title": "Using pg well",
+  "summary": "Pools and clients, transactions on one connection, mapping rows to objects, handling errors, and closing the pool cleanly.",
+  "tutorial": false,
+  "exercises": [
+    "node-connection-pool"
+  ]
+}

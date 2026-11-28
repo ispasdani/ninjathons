@@ -1,0 +1,8 @@
+{
+  "title": "Classes",
+  "summary": "Class syntax for constructors and methods, inheritance with extends and super, and how classes relate to prototypes.",
+  "tutorial": false,
+  "exercises": [
+    "js-shape-classes"
+  ]
+}

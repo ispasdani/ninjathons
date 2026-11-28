@@ -1,0 +1,8 @@
+{
+  "title": "ARIA",
+  "summary": "Roles, states and properties for custom widgets, the rules of ARIA, live regions, and the tabs pattern.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-accessible-tabs"
+  ]
+}

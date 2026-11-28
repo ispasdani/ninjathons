@@ -1,0 +1,39 @@
+{
+  "slug": "node-env-config",
+  "title": "Validating Configuration",
+  "difficulty": "easy",
+  "tags": [
+    "node",
+    "deployment",
+    "config"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "loadConfig",
+    "params": [
+      {
+        "name": "schema",
+        "type": "string[]"
+      },
+      {
+        "name": "env",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

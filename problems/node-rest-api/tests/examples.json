@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "requests": [
+        "POST /notes {\"title\":\"Groceries\",\"body\":\"milk\"}",
+        "POST /notes {\"title\":\"  Groceries \"}",
+        "POST /notes {\"title\":\"Ideas\",\"tags\":[]}",
+        "PATCH /notes/1 {\"body\":\"milk, eggs\"}",
+        "PUT /notes/1 {\"title\":\"Shopping\"}",
+        "GET /notes/1",
+        "DELETE /notes",
+        "DELETE /notes/1",
+        "GET /notes/1",
+        "POST /notes {oops",
+        "GET /notes?sort=title"
+      ]
+    },
+    "output": [
+      "201 Location: /notes/1",
+      "409 title already used",
+      "422 unknown field tags",
+      "200 1:Groceries:milk, eggs",
+      "200 1:Shopping:",
+      "200 1:Shopping:",
+      "405 Allow: GET, POST",
+      "204",
+      "404",
+      "400 invalid JSON",
+      "200 []"
+    ]
+  }
+]

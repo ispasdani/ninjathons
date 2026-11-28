@@ -1,0 +1,8 @@
+{
+  "title": "Keys and relationships",
+  "summary": "Primary and foreign keys, one-to-many and many-to-many relationships, join tables, and what happens on delete.",
+  "tutorial": false,
+  "exercises": [
+    "db-foreign-keys"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "components": [
+        "App - plain -",
+        "Header App memo user",
+        "Search App plain query",
+        "Results App memo query,results",
+        "Row Results plain -",
+        "Footer App memo -"
+      ],
+      "events": [
+        "App query a",
+        "App query a",
+        "App user ana",
+        "Results results 3"
+      ]
+    },
+    "output": [
+      "App Search Results Row",
+      "-",
+      "App Header Search",
+      "Results Row"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "title": "Styling forms",
+  "summary": "Making fields consistent across browsers: sizing, borders, focus states, custom checkboxes with appearance, and keeping it accessible.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-styled-inputs"
+  ]
+}

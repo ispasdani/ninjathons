@@ -1,0 +1,8 @@
+{
+  "title": "Specificity and the cascade, in depth",
+  "summary": "How the browser decides which rule wins: origin, importance, specificity, order, and inheritance, with tools to keep it under control.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-specificity"
+  ]
+}

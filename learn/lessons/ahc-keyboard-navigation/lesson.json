@@ -1,0 +1,8 @@
+{
+  "title": "Keyboard navigation",
+  "summary": "Tab order, focus and focus styles, tabindex used correctly, keyboard patterns for common widgets, and avoiding keyboard traps.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-keyboard-fixes"
+  ]
+}

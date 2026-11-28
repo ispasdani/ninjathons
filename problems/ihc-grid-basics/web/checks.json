@@ -1,0 +1,15 @@
+[
+  {
+    "selector": ".grid",
+    "styles": [
+      "display",
+      "row-gap",
+      "column-gap"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".tile",
+    "box": true
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "title": "Advanced HTML and CSS",
+  "summary": "The polish that makes pages feel professional and work for everyone: animation, accessibility and responsive design, finished with three projects.",
+  "order": 6,
+  "modules": [
+    {
+      "slug": "animation",
+      "title": "Animation",
+      "summary": "Transforms, transitions, keyframe animations, and motion that stays smooth and considerate.",
+      "free": true,
+      "lessons": [
+        "ahc-transforms",
+        "ahc-transitions",
+        "ahc-keyframes",
+        "ahc-animation-performance"
+      ]
+    },
+    {
+      "slug": "accessibility-basics",
+      "title": "Accessibility basics",
+      "summary": "Who accessibility is for, the WCAG guidelines, semantic HTML and colour contrast.",
+      "free": false,
+      "lessons": [
+        "ahc-accessibility-intro",
+        "ahc-wcag",
+        "ahc-semantic-html",
+        "ahc-color-and-contrast"
+      ]
+    },
+    {
+      "slug": "accessibility-in-practice",
+      "title": "Accessibility in practice",
+      "summary": "Keyboard navigation, meaningful text, ARIA for custom widgets, and auditing a page.",
+      "free": false,
+      "lessons": [
+        "ahc-keyboard-navigation",
+        "ahc-meaningful-text",
+        "ahc-aria",
+        "ahc-accessibility-audits"
+      ]
+    },
+    {
+      "slug": "responsive-design",
+      "title": "Responsive design",
+      "summary": "Fluid layouts, natural responsiveness, responsive images, media queries and container queries.",
+      "free": false,
+      "lessons": [
+        "ahc-responsive-intro",
+        "ahc-natural-responsiveness",
+        "ahc-responsive-images",
+        "ahc-media-queries",
+        "ahc-container-queries"
+      ]
+    },
+    {
+      "slug": "projects",
+      "title": "Projects",
+      "summary": "An animated landing hero, an accessible sign-up form, and a responsive portfolio.",
+      "free": false,
+      "lessons": [
+        "ahc-project-animated-hero",
+        "ahc-project-accessible-signup",
+        "ahc-project-portfolio"
+      ]
+    }
+  ]
+}

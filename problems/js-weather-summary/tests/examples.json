@@ -1,0 +1,11 @@
+[
+  {
+    "input": {
+      "json": "{\"units\":\"C\",\"hours\":[{\"time\":\"2026-12-01T06:00\",\"tempC\":3.4,\"rainMm\":0,\"windKph\":12},{\"time\":\"2026-12-01T12:00\",\"tempC\":8.6,\"rainMm\":0.2,\"windKph\":20},{\"time\":\"2026-12-01T15:00\",\"tempC\":7.9,\"rainMm\":1.5,\"windKph\":55},{\"time\":\"2026-12-02T09:00\",\"tempC\":-1.5,\"rainMm\":0,\"windKph\":5}]}"
+    },
+    "output": [
+      "2026-12-01: 3°C to 9°C, rain from 15:00, windy",
+      "2026-12-02: -1°C to -1°C, dry"
+    ]
+  }
+]

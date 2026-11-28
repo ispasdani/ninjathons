@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "stack": [
+        "pass logger",
+        "pass auth /admin",
+        "send adminPage /admin",
+        "throw buggyRoute /buggy",
+        "hang forgotNext /slow",
+        "catch errorPage",
+        "send home /home"
+      ],
+      "requests": [
+        "/admin/users",
+        "/home",
+        "/buggy",
+        "/slow",
+        "/nope"
+      ]
+    },
+    "output": [
+      "logger > auth > adminPage | sent by adminPage",
+      "logger > home | sent by home",
+      "logger > buggyRoute > errorPage | sent by errorPage",
+      "logger > forgotNext | hangs",
+      "logger | 404 default handler"
+    ]
+  }
+]

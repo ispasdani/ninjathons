@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "columns": [
+        "todo",
+        "doing:2",
+        "done"
+      ],
+      "ops": [
+        "add a todo",
+        "add b todo",
+        "add c todo",
+        "move a doing",
+        "move b doing",
+        "move c doing",
+        "move b doing 0",
+        "move a done",
+        "delete z",
+        "show"
+      ]
+    },
+    "output": [
+      "error: doing is full",
+      "error: no card z",
+      "todo: c | doing(1/2): b | done: a"
+    ]
+  }
+]

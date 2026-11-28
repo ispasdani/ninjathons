@@ -1,0 +1,31 @@
+[
+  {
+    "selector": "table > caption",
+    "text": true
+  },
+  {
+    "selector": "thead th",
+    "text": true,
+    "attributes": [
+      "scope"
+    ]
+  },
+  {
+    "selector": "tbody th",
+    "text": true,
+    "attributes": [
+      "scope"
+    ]
+  },
+  {
+    "selector": "tbody td",
+    "text": true,
+    "attributes": [
+      "colspan"
+    ]
+  },
+  {
+    "selector": "table",
+    "box": true
+  }
+]

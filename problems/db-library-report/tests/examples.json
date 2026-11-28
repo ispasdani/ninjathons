@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "books": [
+        "b1|Dune",
+        "b2|Emma",
+        "b3|Kindred"
+      ],
+      "members": [
+        "m1|Ana",
+        "m2|Ben"
+      ],
+      "loans": [
+        "m1|b1|2026-11-01|2026-11-05",
+        "m1|b2|2026-11-20|",
+        "m2|b3|2026-10-01|",
+        "m2|b1|2026-11-25|2026-11-24",
+        "m9|b2|2026-01-01|"
+      ],
+      "today": "2026-11-28"
+    },
+    "output": [
+      "Ben: 10.00 for Kindred (58 days, not returned)",
+      "Ana: 3.00 for Dune (4 days), Emma (8 days, not returned)",
+      "total 13.00"
+    ]
+  }
+]

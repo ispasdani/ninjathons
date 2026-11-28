@@ -1,0 +1,8 @@
+{
+  "title": "ORMs and Prisma",
+  "summary": "What an ORM does, defining a schema, migrations, querying with Prisma Client, relations, and when to drop down to SQL.",
+  "tutorial": false,
+  "exercises": [
+    "node-orm-find-many"
+  ]
+}

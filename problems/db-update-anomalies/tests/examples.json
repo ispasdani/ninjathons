@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "rows": [
+        "1|Ana|ana@x.com|Mug|1200",
+        "2|Ben|ben@x.com|Mug|1200",
+        "3|Ana|ana@y.com|Tea|650",
+        "4|Ana|ana@x.com|Mug|1150"
+      ]
+    },
+    "output": [
+      "customer Ana: ana@x.com, ana@y.com",
+      "product Mug: 1150, 1200"
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "slug": "node-jwt-claims",
+  "title": "Checking JWT Claims",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "jwt",
+    "auth",
+    "security"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkTokens",
+    "params": [
+      {
+        "name": "tokens",
+        "type": "string[]"
+      },
+      {
+        "name": "now",
+        "type": "int"
+      },
+      {
+        "name": "issuer",
+        "type": "string"
+      },
+      {
+        "name": "audience",
+        "type": "string"
+      },
+      {
+        "name": "leeway",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

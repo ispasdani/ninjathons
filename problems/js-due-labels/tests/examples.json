@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "today": "2026-02-27",
+      "dates": [
+        "2026-02-25",
+        "2026-02-26",
+        "2026-02-27",
+        "2026-02-28",
+        "2026-03-01",
+        "2026-03-06",
+        "2026-03-20"
+      ]
+    },
+    "output": [
+      "overdue by 2 days",
+      "overdue by 1 day",
+      "today",
+      "tomorrow",
+      "in 2 days",
+      "in 1 week",
+      "in 3 weeks"
+    ],
+    "explanation": "2026 isn't a leap year, so 1 March is two days away."
+  }
+]

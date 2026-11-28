@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "columns": [
+        "id INTEGER NOT_NULL UNIQUE",
+        "email TEXT UNIQUE",
+        "active BOOLEAN",
+        "joined DATE NOT_NULL"
+      ],
+      "rows": [
+        "1, ana@example.com, true, 2026-01-15",
+        "2, ana@example.com, yes, 2026-02-30",
+        "1, NULL, false, NULL",
+        "x, b@example.com, true"
+      ]
+    },
+    "output": [
+      "row 2: duplicate email ana@example.com",
+      "row 2: active is not a valid BOOLEAN",
+      "row 2: joined is not a valid DATE",
+      "row 3: duplicate id 1",
+      "row 3: joined cannot be NULL",
+      "row 4: expected 4 values, got 3"
+    ]
+  }
+]

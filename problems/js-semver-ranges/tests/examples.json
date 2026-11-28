@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "version": "1.9.3",
+      "range": "^1.4.2"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "version": "1.10.0",
+      "range": "~1.9.0"
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "version": "0.5.0",
+      "range": "^0.4.2"
+    },
+    "output": false
+  }
+]

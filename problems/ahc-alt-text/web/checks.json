@@ -1,0 +1,39 @@
+[
+  {
+    "selector": "img",
+    "attributes": [
+      "src",
+      "alt"
+    ]
+  },
+  {
+    "selector": "img[alt=\"\"]"
+  },
+  {
+    "selector": "a > img",
+    "attributes": [
+      "alt"
+    ]
+  },
+  {
+    "selector": "figure > figcaption",
+    "text": true
+  },
+  {
+    "selector": "figure img",
+    "attributes": [
+      "src"
+    ]
+  },
+  {
+    "selector": "figure table th",
+    "text": true,
+    "attributes": [
+      "scope"
+    ]
+  },
+  {
+    "selector": "figure table td",
+    "text": true
+  }
+]

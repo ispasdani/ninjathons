@@ -1,0 +1,8 @@
+{
+  "title": "Styling text",
+  "summary": "Fonts and web fonts, weight, style, spacing, line height, transforms, shadows, and truncating with an ellipsis.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-article-typography"
+  ]
+}

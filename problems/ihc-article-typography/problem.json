@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-article-typography",
+  "title": "Article Typography",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "typography"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Project: Blog API",
+  "summary": "A REST API for a blog with authors and readers, token authentication, drafts and publishing, comments, and two front ends that use it.",
+  "tutorial": false,
+  "exercises": [
+    "node-blog-api"
+  ]
+}

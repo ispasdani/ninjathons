@@ -1,0 +1,34 @@
+{
+  "slug": "js-shape-classes",
+  "title": "Shape Classes",
+  "difficulty": "easy",
+  "tags": [
+    "classes",
+    "inheritance"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "describeShapes",
+    "params": [
+      {
+        "name": "specs",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

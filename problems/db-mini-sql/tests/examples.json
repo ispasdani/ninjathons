@@ -1,0 +1,45 @@
+[
+  {
+    "input": {
+      "header": "name,continent,population,area",
+      "rows": [
+        "Portugal,Europe,10300000,92212",
+        "Chile,South America,19600000,756102",
+        "Japan,Asia,124500000,377975",
+        "Peru,South America,34000000,1285216",
+        "Atlantis,,,"
+      ],
+      "query": "SELECT name, population FROM world WHERE continent = 'South America' OR name LIKE '%al' ORDER BY population DESC"
+    },
+    "output": [
+      "name|population",
+      "Peru|34000000",
+      "Chile|19600000",
+      "Portugal|10300000"
+    ]
+  },
+  {
+    "input": {
+      "header": "name,continent,population,area",
+      "rows": [
+        "Portugal,Europe,10300000,92212",
+        "Atlantis,,,"
+      ],
+      "query": "SELECT name FROM world WHERE continent IS NULL"
+    },
+    "output": [
+      "name",
+      "Atlantis"
+    ]
+  },
+  {
+    "input": {
+      "header": "name,continent",
+      "rows": [],
+      "query": "SELECT capital FROM world"
+    },
+    "output": [
+      "error: no column capital"
+    ]
+  }
+]

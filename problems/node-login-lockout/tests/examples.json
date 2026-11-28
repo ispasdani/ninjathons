@@ -1,0 +1,31 @@
+[
+  {
+    "input": {
+      "users": [
+        "Ana:correct-horse",
+        "ben:battery"
+      ],
+      "attempts": [
+        "0 ana nope",
+        "10 ANA nope",
+        "20 ana nope",
+        "25 ana correct-horse",
+        "100 ana correct-horse",
+        "200 zed x",
+        "201 ben battery"
+      ],
+      "maxFailures": 3,
+      "windowSec": 60,
+      "lockSec": 60
+    },
+    "output": [
+      "invalid username or password",
+      "invalid username or password",
+      "invalid username or password, account locked",
+      "locked",
+      "welcome ana",
+      "invalid username or password",
+      "welcome ben"
+    ]
+  }
+]

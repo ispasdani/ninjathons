@@ -1,0 +1,8 @@
+{
+  "title": "Testing asynchronous UI",
+  "summary": "Waiting for elements with findBy and waitFor, loading and error states, fake timers, and avoiding flaky tests.",
+  "tutorial": false,
+  "exercises": [
+    "react-find-by-timing"
+  ]
+}

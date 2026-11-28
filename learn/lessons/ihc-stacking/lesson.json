@@ -1,0 +1,8 @@
+{
+  "title": "Stacking and z-index",
+  "summary": "Which box draws on top: stacking order, z-index, and the stacking contexts that explain \"z-index: 9999 doesn't work\".",
+  "tutorial": false,
+  "exercises": [
+    "ihc-modal-overlay"
+  ]
+}

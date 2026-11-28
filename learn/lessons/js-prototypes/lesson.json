@@ -1,0 +1,8 @@
+{
+  "title": "Prototypes and inheritance",
+  "summary": "How JavaScript finds properties along the prototype chain, how methods are shared, and how one kind of object can inherit from another.",
+  "tutorial": false,
+  "exercises": [
+    "js-prototype-lookup"
+  ]
+}

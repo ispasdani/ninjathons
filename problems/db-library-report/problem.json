@@ -1,0 +1,46 @@
+{
+  "slug": "db-library-report",
+  "title": "Project: Overdue Loans Report",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "sql",
+    "joins",
+    "aggregates",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "libraryReport",
+    "params": [
+      {
+        "name": "books",
+        "type": "string[]"
+      },
+      {
+        "name": "members",
+        "type": "string[]"
+      },
+      {
+        "name": "loans",
+        "type": "string[]"
+      },
+      {
+        "name": "today",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

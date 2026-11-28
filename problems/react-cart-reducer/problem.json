@@ -1,0 +1,35 @@
+{
+  "slug": "react-cart-reducer",
+  "title": "Project: Shopping Cart Reducer",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "reducers",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runCart",
+    "params": [
+      {
+        "name": "actions",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

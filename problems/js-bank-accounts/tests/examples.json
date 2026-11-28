@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "ops": [
+        "open ana",
+        "deposit ana 100",
+        "withdraw ana 30",
+        "withdraw ana 500",
+        "balance ana",
+        "count ana"
+      ]
+    },
+    "output": [
+      "ok",
+      "declined",
+      "70",
+      "2"
+    ],
+    "explanation": "The second withdrawal is declined and doesn't count."
+  }
+]

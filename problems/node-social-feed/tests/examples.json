@@ -1,0 +1,36 @@
+[
+  {
+    "input": {
+      "events": [
+        "1 ana request ben",
+        "2 ben accept ana",
+        "3 ben post Hello from Ben",
+        "4 cho request ben",
+        "5 ben accept cho",
+        "6 ben request dee",
+        "7 dee accept ben",
+        "8 dee post Dee here",
+        "9 ana feed",
+        "10 ana like 1",
+        "11 ana like 2",
+        "12 ana suggest",
+        "13 ana feed"
+      ]
+    },
+    "output": [
+      "requested",
+      "ana now follows ben",
+      "posted #1",
+      "requested",
+      "cho now follows ben",
+      "requested",
+      "ben now follows dee",
+      "posted #2",
+      "#1 ben: Hello from Ben (0)",
+      "1 has 1 likes",
+      "error: no such post",
+      "dee (1)",
+      "#1 ben: Hello from Ben (1, liked)"
+    ]
+  }
+]

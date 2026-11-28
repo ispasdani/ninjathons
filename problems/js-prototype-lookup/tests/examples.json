@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "objects": [
+        "animal null legs=4,sound=...",
+        "dog animal sound=woof",
+        "rex dog name=Rex"
+      ],
+      "queries": [
+        "rex.name",
+        "rex.sound",
+        "rex.legs",
+        "rex.wings"
+      ]
+    },
+    "output": [
+      "Rex (own)",
+      "woof (from dog)",
+      "4 (from animal)",
+      "undefined"
+    ]
+  }
+]

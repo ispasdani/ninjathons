@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "elements": [
+        "h1||Shop",
+        "img|src=hero.jpg|",
+        "h3||Deals",
+        "a|href=/cart|",
+        "button|aria-label=Close|×",
+        "label|for=email|Email",
+        "input|id=email;type=email|",
+        "input|id=q;type=search|",
+        "input|type=submit|",
+        "div|id=x;tabindex=2|",
+        "p|id=x|Hi"
+      ]
+    },
+    "output": [
+      "2 img-alt",
+      "3 heading-order",
+      "4 name",
+      "8 label",
+      "10 duplicate-id",
+      "10 tabindex",
+      "11 duplicate-id"
+    ]
+  }
+]

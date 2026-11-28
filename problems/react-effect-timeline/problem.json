@@ -1,0 +1,38 @@
+{
+  "slug": "react-effect-timeline",
+  "title": "When Effects Run",
+  "difficulty": "medium",
+  "tags": [
+    "react",
+    "effects"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "effectLog",
+    "params": [
+      {
+        "name": "effects",
+        "type": "string[]"
+      },
+      {
+        "name": "renders",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

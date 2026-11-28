@@ -1,0 +1,54 @@
+[
+  {
+    "input": {
+      "outcomes": [
+        "retry",
+        "retry",
+        "ok"
+      ],
+      "maxAttempts": 5,
+      "baseDelay": 100,
+      "maxDelay": 1000
+    },
+    "output": [
+      3,
+      300,
+      1
+    ],
+    "explanation": "Waits 100 then 200, and the third attempt works."
+  },
+  {
+    "input": {
+      "outcomes": [
+        "retry",
+        "fatal"
+      ],
+      "maxAttempts": 5,
+      "baseDelay": 100,
+      "maxDelay": 1000
+    },
+    "output": [
+      2,
+      100,
+      0
+    ]
+  },
+  {
+    "input": {
+      "outcomes": [
+        "retry",
+        "retry",
+        "retry",
+        "retry"
+      ],
+      "maxAttempts": 4,
+      "baseDelay": 300,
+      "maxDelay": 1000
+    },
+    "output": [
+      4,
+      1900,
+      0
+    ]
+  }
+]

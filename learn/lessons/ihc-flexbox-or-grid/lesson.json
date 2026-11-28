@@ -1,0 +1,8 @@
+{
+  "title": "Flexbox or grid?",
+  "summary": "Choosing between the two layout systems, and nesting them: grid for the structure, flexbox for the pieces.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-flex-in-grid"
+  ]
+}

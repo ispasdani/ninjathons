@@ -1,0 +1,32 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  width: 320px;
+}
+.board {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.board li {
+  padding: 10px 14px;
+}
+.board li:nth-child(odd) {
+  background: #f3f4f6;
+}
+.board li:first-child {
+  font-weight: 700;
+  background: #fef3c7;
+}
+.board li:last-child {
+  opacity: 0.6;
+}
+.board li::before {
+  content: "#";
+  color: #9ca3af;
+  margin-right: 6px;
+}
+.board .you::after {
+  content: " (you)";
+  color: #2563eb;
+}

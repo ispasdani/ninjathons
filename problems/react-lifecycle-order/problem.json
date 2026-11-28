@@ -1,0 +1,39 @@
+{
+  "slug": "react-lifecycle-order",
+  "title": "Class Component Lifecycles",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "class-components",
+    "trees"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "lifecycleLog",
+    "params": [
+      {
+        "name": "tree",
+        "type": "string[]"
+      },
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "js-linked-list",
+  "title": "Project: Linked List",
+  "difficulty": "medium",
+  "tags": [
+    "linked-lists",
+    "classes",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runLinkedList",
+    "params": [
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

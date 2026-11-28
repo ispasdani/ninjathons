@@ -1,0 +1,8 @@
+{
+  "title": "Project: Todo list",
+  "summary": "A todo app with projects, priorities and due dates: separating application logic from the DOM, and saving to localStorage.",
+  "tutorial": false,
+  "exercises": [
+    "js-todo-app"
+  ]
+}

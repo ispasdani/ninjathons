@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-nav-list",
+  "title": "Site Navigation",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "emmet"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

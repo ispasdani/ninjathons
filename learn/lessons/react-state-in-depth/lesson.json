@@ -1,0 +1,8 @@
+{
+  "title": "Objects and arrays in state",
+  "summary": "Updating objects and arrays immutably, why mutation breaks re-rendering, structural sharing, and keeping state flat.",
+  "tutorial": false,
+  "exercises": [
+    "react-immutable-updates"
+  ]
+}

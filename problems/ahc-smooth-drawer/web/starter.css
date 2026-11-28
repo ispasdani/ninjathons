@@ -1,0 +1,29 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  color: #1f2937;
+}
+.drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: -330px;
+  width: 0;
+  background: white;
+  padding: 24px;
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.15);
+  transition: left 250ms, width 250ms;
+}
+.drawer.open {
+  left: 0;
+  width: 280px;
+}
+.scrim {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: none;
+}
+.scrim.open {
+  display: block;
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "selector": "nav"
+  },
+  {
+    "selector": "nav ul.menu"
+  },
+  {
+    "selector": "nav ul.menu > li"
+  },
+  {
+    "selector": "nav li > a",
+    "text": true,
+    "attributes": [
+      "href"
+    ]
+  }
+]

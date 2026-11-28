@@ -1,0 +1,32 @@
+{
+  "slug": "ahc-audit-report",
+  "title": "Accessibility Audit",
+  "difficulty": "medium",
+  "tags": [
+    "accessibility",
+    "strings",
+    "parsing"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "auditPage",
+    "params": [
+      {
+        "name": "elements",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

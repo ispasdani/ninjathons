@@ -1,0 +1,35 @@
+{
+  "slug": "js-tic-tac-toe-game",
+  "title": "Tic-Tac-Toe: Play a Game",
+  "difficulty": "easy",
+  "tags": [
+    "arrays",
+    "games",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "playTicTacToe",
+    "params": [
+      {
+        "name": "moves",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

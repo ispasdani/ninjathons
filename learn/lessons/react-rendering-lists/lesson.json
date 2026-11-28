@@ -1,0 +1,8 @@
+{
+  "title": "Rendering lists",
+  "summary": "Turning arrays into elements with map, filtering and sorting data before rendering, and keeping derived data out of state.",
+  "tutorial": false,
+  "exercises": [
+    "react-product-list"
+  ]
+}

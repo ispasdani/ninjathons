@@ -1,0 +1,39 @@
+{
+  "slug": "react-render-tree",
+  "title": "Component Trees",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "components",
+    "recursion"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "renderTree",
+    "params": [
+      {
+        "name": "components",
+        "type": "string[]"
+      },
+      {
+        "name": "root",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

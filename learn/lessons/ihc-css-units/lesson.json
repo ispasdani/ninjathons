@@ -1,0 +1,8 @@
+{
+  "title": "CSS units",
+  "summary": "Absolute and relative units: px, em, rem, percentages, viewport units and ch, and how to choose between them.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-type-scale"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "js-knight-moves",
+  "title": "Project: Knight Moves",
+  "difficulty": "medium",
+  "tags": [
+    "graphs",
+    "bfs",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "knightMoves",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "start",
+        "type": "int[]"
+      },
+      {
+        "name": "end",
+        "type": "int[]"
+      },
+      {
+        "name": "blocked",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

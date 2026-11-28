@@ -1,0 +1,44 @@
+{
+  "slug": "node-upload-check",
+  "title": "Project: Safe File Uploads",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "uploads",
+    "security",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "checkUploads",
+    "params": [
+      {
+        "name": "uploads",
+        "type": "string[]"
+      },
+      {
+        "name": "maxBytes",
+        "type": "int"
+      },
+      {
+        "name": "quotaBytes",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

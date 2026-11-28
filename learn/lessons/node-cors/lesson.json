@@ -1,0 +1,8 @@
+{
+  "title": "CORS",
+  "summary": "Why browsers block cross-origin requests, how CORS headers relax the rule, preflight requests, credentials, and configuring the cors middleware.",
+  "tutorial": false,
+  "exercises": [
+    "node-cors-check"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "node-tick-order",
+  "title": "Node's Event Loop",
+  "difficulty": "hard",
+  "tags": [
+    "node",
+    "event-loop",
+    "async"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "nodeOrder",
+    "params": [
+      {
+        "name": "program",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

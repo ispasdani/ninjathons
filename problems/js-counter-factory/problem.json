@@ -1,0 +1,34 @@
+{
+  "slug": "js-counter-factory",
+  "title": "Counter Factory",
+  "difficulty": "easy",
+  "tags": [
+    "closures",
+    "factory-functions"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runCounters",
+    "params": [
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

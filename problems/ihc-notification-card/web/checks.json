@@ -1,0 +1,31 @@
+[
+  {
+    "selector": ".toast",
+    "styles": [
+      "background-color",
+      "border-left-width",
+      "border-left-color",
+      "border-top-left-radius",
+      "box-shadow",
+      "display",
+      "align-items"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".toast .body",
+    "styles": [
+      "overflow-y"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".toast .dismiss",
+    "styles": [
+      "opacity",
+      "border-top-style",
+      "cursor"
+    ],
+    "box": true
+  }
+]

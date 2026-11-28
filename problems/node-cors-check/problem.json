@@ -1,0 +1,52 @@
+{
+  "slug": "node-cors-check",
+  "title": "CORS Decisions",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "cors",
+    "security",
+    "http"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "corsCheck",
+    "params": [
+      {
+        "name": "allowedOrigins",
+        "type": "string[]"
+      },
+      {
+        "name": "allowedMethods",
+        "type": "string[]"
+      },
+      {
+        "name": "allowedHeaders",
+        "type": "string[]"
+      },
+      {
+        "name": "credentials",
+        "type": "bool"
+      },
+      {
+        "name": "requests",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

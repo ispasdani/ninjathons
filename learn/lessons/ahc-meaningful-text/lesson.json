@@ -1,0 +1,8 @@
+{
+  "title": "Meaningful text",
+  "summary": "Link text, button names, headings, labels and error messages that make sense on their own, plain language, and text for screen readers only.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-meaningful-links"
+  ]
+}

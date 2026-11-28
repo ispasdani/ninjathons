@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "effects": [
+        "title none",
+        "subscribe userId",
+        "analytics []"
+      ],
+      "renders": [
+        "userId=1 theme=dark",
+        "userId=1 theme=light",
+        "userId=2 theme=light",
+        "unmount",
+        "userId=2"
+      ]
+    },
+    "output": [
+      "render",
+      "run title",
+      "run subscribe",
+      "run analytics",
+      "render",
+      "cleanup title",
+      "run title",
+      "render",
+      "cleanup title",
+      "cleanup subscribe",
+      "run title",
+      "run subscribe",
+      "cleanup title",
+      "cleanup subscribe",
+      "cleanup analytics",
+      "render",
+      "run title",
+      "run subscribe",
+      "run analytics"
+    ]
+  }
+]

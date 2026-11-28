@@ -1,0 +1,8 @@
+{
+  "title": "Working with dates",
+  "summary": "Date objects, time zones and UTC, formatting with Intl, date arithmetic without daylight-saving bugs, and when to reach for a library.",
+  "tutorial": false,
+  "exercises": [
+    "js-due-labels"
+  ]
+}

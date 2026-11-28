@@ -1,0 +1,16 @@
+{
+  "slug": "ahc-alt-text",
+  "title": "Writing Alt Text",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "accessibility",
+    "images"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

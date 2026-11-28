@@ -1,0 +1,8 @@
+{
+  "title": "Project: File uploader",
+  "summary": "A personal cloud drive: authentication, folders, uploading files safely with multer, storing them in cloud storage, and sharing links.",
+  "tutorial": false,
+  "exercises": [
+    "node-upload-check"
+  ]
+}

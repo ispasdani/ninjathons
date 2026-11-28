@@ -1,0 +1,34 @@
+{
+  "slug": "js-what-is-this",
+  "title": "What Is this?",
+  "difficulty": "medium",
+  "tags": [
+    "this",
+    "functions"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "whatIsThis",
+    "params": [
+      {
+        "name": "calls",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

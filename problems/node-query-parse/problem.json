@@ -1,0 +1,35 @@
+{
+  "slug": "node-query-parse",
+  "title": "Parsing Query Strings",
+  "difficulty": "medium",
+  "tags": [
+    "node",
+    "express",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "parseQuery",
+    "params": [
+      {
+        "name": "query",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

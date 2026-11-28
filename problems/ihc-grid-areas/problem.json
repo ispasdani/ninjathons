@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-grid-areas",
+  "title": "Page Layout with Named Areas",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "grid"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

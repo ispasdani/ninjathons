@@ -1,0 +1,37 @@
+[
+  {
+    "input": {
+      "modules": [
+        "main: ui api",
+        "ui: dom utils",
+        "api: utils",
+        "dom:",
+        "utils:"
+      ],
+      "entry": "main"
+    },
+    "output": [
+      "dom",
+      "utils",
+      "ui",
+      "api",
+      "main"
+    ]
+  },
+  {
+    "input": {
+      "modules": [
+        "a: b",
+        "b: c",
+        "c: a"
+      ],
+      "entry": "a"
+    },
+    "output": [
+      "c",
+      "b",
+      "a"
+    ],
+    "explanation": "c imports a, which has started, so c runs first."
+  }
+]

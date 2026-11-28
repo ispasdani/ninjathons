@@ -1,0 +1,8 @@
+{
+  "title": "ES modules",
+  "summary": "Splitting code into files with import and export, named and default exports, and how the browser loads a module graph.",
+  "tutorial": false,
+  "exercises": [
+    "js-module-order"
+  ]
+}

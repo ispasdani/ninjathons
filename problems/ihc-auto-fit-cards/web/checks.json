@@ -1,0 +1,25 @@
+[
+  {
+    "selector": ".cards",
+    "styles": [
+      "display",
+      "column-gap"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card",
+    "styles": [
+      "background-color",
+      "border-top-left-radius"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card img",
+    "styles": [
+      "object-fit"
+    ],
+    "box": true
+  }
+]

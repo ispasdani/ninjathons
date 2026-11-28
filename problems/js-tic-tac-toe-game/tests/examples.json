@@ -1,0 +1,33 @@
+[
+  {
+    "input": {
+      "moves": [
+        4,
+        4,
+        0,
+        8,
+        2,
+        6,
+        1
+      ]
+    },
+    "output": "O wins (1 ignored)",
+    "explanation": "O's try at 4 is ignored, so O is still on turn and takes 0; O later completes the top row with 1."
+  },
+  {
+    "input": {
+      "moves": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5,
+        7,
+        6,
+        8
+      ]
+    },
+    "output": "draw (0 ignored)"
+  }
+]

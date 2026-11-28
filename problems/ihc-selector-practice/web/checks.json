@@ -1,0 +1,40 @@
+[
+  {
+    "selector": "section p",
+    "styles": [
+      "color",
+      "margin-top"
+    ]
+  },
+  {
+    "selector": "input",
+    "styles": [
+      "border-top-width",
+      "border-top-color",
+      "padding-left"
+    ]
+  },
+  {
+    "selector": "input[type=\"checkbox\"]",
+    "styles": [
+      "padding-left",
+      "border-top-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": "a",
+    "styles": [
+      "color",
+      "font-weight"
+    ]
+  },
+  {
+    "selector": "label",
+    "styles": [
+      "display",
+      "margin-bottom"
+    ],
+    "box": true
+  }
+]

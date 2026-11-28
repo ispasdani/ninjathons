@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "nodes": [
+        "- - default theme light",
+        "app - provider theme dark",
+        "page app plain",
+        "sidebar page provider theme light",
+        "button sidebar consumer theme",
+        "header page consumer theme",
+        "lang header consumer locale"
+      ]
+    },
+    "output": [
+      "button=light",
+      "header=dark",
+      "lang=undefined"
+    ]
+  }
+]

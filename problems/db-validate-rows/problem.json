@@ -1,0 +1,36 @@
+{
+  "slug": "db-validate-rows",
+  "title": "Column Types and Constraints",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "strings",
+    "validation"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "validateRows",
+    "params": [
+      {
+        "name": "columns",
+        "type": "string[]"
+      },
+      {
+        "name": "rows",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

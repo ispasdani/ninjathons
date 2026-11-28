@@ -1,0 +1,34 @@
+[
+  {
+    "selector": ".board",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".task",
+    "styles": [
+      "display",
+      "flex-direction",
+      "background-color"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".task .meta",
+    "box": true
+  },
+  {
+    "selector": ".task .meta span",
+    "box": true
+  },
+  {
+    "selector": ".tag",
+    "styles": [
+      "background-color",
+      "font-size"
+    ],
+    "box": true
+  }
+]

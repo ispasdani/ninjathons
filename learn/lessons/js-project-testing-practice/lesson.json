@@ -1,0 +1,9 @@
+{
+  "title": "Project: Testing practice",
+  "summary": "Writing small functions test-first, choosing good test cases, and using tests to guide the code.",
+  "tutorial": false,
+  "exercises": [
+    "js-title-case",
+    "js-roman-numerals"
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "template": "<h1>{{title}}</h1>{{#user}}<p>Hi {{ name }}!</p>{{/user}}<ul>{{#messages}}<li>{{author}}: {{text}} ({{title}})</li>{{/messages}}</ul>{{^messages}}<p>No messages</p>{{/messages}}{{{footer}}}",
+      "dataJson": "{\"title\":\"Board\",\"user\":{\"name\":\"Ana\"},\"messages\":[{\"author\":\"Ben\",\"text\":\"<b>hi</b>\"},{\"author\":\"Cho\",\"text\":\"Tom & Jerry\"}],\"footer\":\"<hr>\"}"
+    },
+    "output": "<h1>Board</h1><p>Hi Ana!</p><ul><li>Ben: &lt;b&gt;hi&lt;/b&gt; (Board)</li><li>Cho: Tom &amp; Jerry (Board)</li></ul><hr>"
+  },
+  {
+    "input": {
+      "template": "{{#tags}}[{{.}}]{{/tags}}{{^tags}}none{{/tags}}",
+      "dataJson": "{\"tags\":[]}"
+    },
+    "output": "none"
+  }
+]

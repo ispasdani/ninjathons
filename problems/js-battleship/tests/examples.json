@@ -1,0 +1,37 @@
+[
+  {
+    "input": {
+      "size": 5,
+      "ships": [
+        "destroyer 2 0 0 h",
+        "sub 3 1 0 v",
+        "boat 2 0 1 v"
+      ],
+      "attacks": [
+        "0 0",
+        "0 0",
+        "4 4",
+        "0 1",
+        "1 0",
+        "2 0",
+        "3 0",
+        "9 9",
+        "1 1"
+      ]
+    },
+    "output": [
+      "placed destroyer",
+      "placed sub",
+      "cannot place boat",
+      "hit",
+      "already",
+      "miss",
+      "sunk destroyer",
+      "hit",
+      "hit",
+      "sunk sub, all sunk",
+      "game over",
+      "game over"
+    ]
+  }
+]

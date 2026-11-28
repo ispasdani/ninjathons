@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "schemaJson": "{\"name\":{\"required\":true,\"minLength\":2},\"age\":{\"min\":13,\"max\":120},\"zip\":{\"pattern\":\"\\\\d{5}\"},\"password\":{\"required\":true,\"minLength\":8},\"confirm\":{\"equals\":\"password\"}}",
+      "valuesJson": "{\"name\":\"A\",\"age\":\"twelve\",\"zip\":\"1234a\",\"password\":\"hunter22\",\"confirm\":\"hunter2\"}"
+    },
+    "output": "{\"name\":[\"must be at least 2 characters\"],\"age\":[\"must be a number\"],\"zip\":[\"has the wrong format\"],\"confirm\":[\"must match password\"]}"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "slug": "react-mock-function",
+  "title": "Mock Functions",
+  "difficulty": "easy",
+  "tags": [
+    "react",
+    "testing",
+    "mocks"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "runMock",
+    "params": [
+      {
+        "name": "ops",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

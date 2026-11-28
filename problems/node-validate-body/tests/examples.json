@@ -1,0 +1,24 @@
+[
+  {
+    "input": {
+      "rulesJson": "{\"name\":[\"trim\",\"notEmpty\",\"isLength:2-30\",\"escape\"],\"email\":[\"trim\",\"lowercase\",\"isEmail\"],\"age\":[\"optional\",\"isInt:13-120\",\"toInt\"]}",
+      "bodyJson": "{\"name\":\"  <Ana> \",\"email\":\" ANA@Example.com \",\"age\":\"34\"}"
+    },
+    "output": [
+      "ok",
+      "{\"name\":\"&lt;Ana&gt;\",\"email\":\"ana@example.com\",\"age\":34}"
+    ]
+  },
+  {
+    "input": {
+      "rulesJson": "{\"name\":[\"trim\",\"notEmpty\"],\"email\":[\"isEmail\"],\"age\":[\"optional\",\"isInt:13-120\"]}",
+      "bodyJson": "{\"name\":\"   \",\"email\":\"ana@\",\"age\":\"9\"}"
+    },
+    "output": [
+      "errors",
+      "name: must not be empty",
+      "email: must be an email address",
+      "age: must be a whole number from 13 to 120"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+body {
+  margin: 16px;
+  font-family: system-ui, sans-serif;
+}
+.features {
+  display: flex;
+  gap: 16px;
+}
+.feature {
+  flex: 1 1 240px;
+  padding: 20px;
+  background: #ecfeff;
+  border-radius: 10px;
+}
+.feature h3 {
+  margin-top: 0;
+}

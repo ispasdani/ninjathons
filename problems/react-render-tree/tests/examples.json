@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "components": [
+        "App: Header Main Footer",
+        "Header: Logo Nav",
+        "Main: Card Card Card",
+        "Card: Button"
+      ],
+      "root": "App"
+    },
+    "output": [
+      "<App>",
+      "  <Header>",
+      "    <Logo>",
+      "    <Nav>",
+      "  <Main>",
+      "    <Card>",
+      "      <Button>",
+      "    <Card>",
+      "      <Button>",
+      "    <Card>",
+      "      <Button>",
+      "  <Footer>",
+      "Appx1 Buttonx3 Cardx3 Footerx1 Headerx1 Logox1 Mainx1 Navx1"
+    ]
+  }
+]

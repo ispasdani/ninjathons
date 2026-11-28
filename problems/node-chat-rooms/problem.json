@@ -1,0 +1,35 @@
+{
+  "slug": "node-chat-rooms",
+  "title": "Project: Messaging App",
+  "difficulty": "hard",
+  "tags": [
+    "node",
+    "realtime",
+    "project"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "chatServer",
+    "params": [
+      {
+        "name": "events",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Introduction to accessibility",
+  "summary": "Who accessibility is for, how people with disabilities use the web, assistive technology, and images with good alt text.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-alt-text"
+  ]
+}

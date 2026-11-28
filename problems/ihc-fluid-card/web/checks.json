@@ -1,0 +1,24 @@
+[
+  {
+    "selector": ".card",
+    "styles": [
+      "padding-top"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card h2",
+    "styles": [
+      "font-size"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".card .sidebar",
+    "box": true
+  },
+  {
+    "selector": ".card .stat",
+    "box": true
+  }
+]

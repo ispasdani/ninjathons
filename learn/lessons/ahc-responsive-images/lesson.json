@@ -1,0 +1,8 @@
+{
+  "title": "Responsive images",
+  "summary": "srcset and sizes for resolution switching, picture for art direction and formats, lazy loading, and preventing layout shift.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-responsive-images"
+  ]
+}

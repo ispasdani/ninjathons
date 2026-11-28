@@ -1,0 +1,8 @@
+{
+  "title": "A very brief introduction to computer science",
+  "summary": "What algorithms and data structures are, why efficiency matters, and how to compare two solutions by counting steps.",
+  "tutorial": false,
+  "exercises": [
+    "js-search-steps"
+  ]
+}

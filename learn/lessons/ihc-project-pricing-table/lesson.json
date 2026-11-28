@@ -1,0 +1,8 @@
+{
+  "title": "Project: Pricing plans",
+  "summary": "A three-tier pricing section with a highlighted plan, using flexbox alignment, generated content and careful spacing.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-pricing-table"
+  ]
+}

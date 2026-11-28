@@ -1,0 +1,34 @@
+{
+  "slug": "js-all-subsets",
+  "title": "Every Subset",
+  "difficulty": "easy",
+  "tags": [
+    "recursion",
+    "backtracking"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "allSubsets",
+    "params": [
+      {
+        "name": "items",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": [
+    "javascript",
+    "typescript"
+  ],
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

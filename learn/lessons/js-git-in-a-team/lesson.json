@@ -1,0 +1,8 @@
+{
+  "title": "Git in a team",
+  "summary": "Feature branches, pull requests, code review, resolving merge conflicts, merge bases, and choosing between merge and rebase.",
+  "tutorial": false,
+  "exercises": [
+    "js-merge-base"
+  ]
+}

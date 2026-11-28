@@ -1,0 +1,21 @@
+{
+  "slug": "ihc-signup-page",
+  "title": "Project: Sign-up Page",
+  "difficulty": "medium",
+  "tags": [
+    "html",
+    "css",
+    "forms",
+    "project"
+  ],
+  "mode": "web",
+  "edit": [
+    "html",
+    "css"
+  ],
+  "viewports": [
+    1000
+  ],
+  "status": "beta",
+  "version": 1
+}

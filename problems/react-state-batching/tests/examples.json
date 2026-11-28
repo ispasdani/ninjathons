@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "start": 0,
+      "clicks": [
+        "set 1; set 1; set 1",
+        "update 1; update 1; update 1",
+        "set 5; update 1",
+        "update 1; set 5",
+        "setTo 2; double"
+      ]
+    },
+    "output": [
+      1,
+      4,
+      10,
+      15,
+      4
+    ]
+  }
+]

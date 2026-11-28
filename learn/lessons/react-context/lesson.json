@@ -1,0 +1,8 @@
+{
+  "title": "Context",
+  "summary": "Passing data deeply without prop drilling: creating a context, providing and reading values, overriding them, and when context is the wrong tool.",
+  "tutorial": false,
+  "exercises": [
+    "react-context-values"
+  ]
+}

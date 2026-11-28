@@ -1,0 +1,12 @@
+[
+  {
+    "input": {
+      "items": [
+        "Starters|Soup of the day|650|vegan",
+        "Mains|Fish & chips|1450|",
+        "Starters|Bread <warm>|300|vegan,gf"
+      ]
+    },
+    "output": "<section><h2>Starters</h2><ul><li><span class=\"name\">Soup of the day</span><span class=\"tag\">vegan</span><span class=\"price\">6.50</span></li><li><span class=\"name\">Bread &lt;warm&gt;</span><span class=\"tag\">vegan</span><span class=\"tag\">gf</span><span class=\"price\">3.00</span></li></ul></section><section><h2>Mains</h2><ul><li><span class=\"name\">Fish &amp; chips</span><span class=\"price\">14.50</span></li></ul></section>"
+  }
+]

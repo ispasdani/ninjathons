@@ -1,0 +1,25 @@
+[
+  {
+    "input": {
+      "times": [
+        0,
+        100,
+        200,
+        999,
+        1000,
+        1100
+      ],
+      "limit": 2,
+      "windowMs": 1000
+    },
+    "output": [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    "explanation": "At 1000 the request at 0 has left the window; at 1100 the one at 100 has too."
+  }
+]

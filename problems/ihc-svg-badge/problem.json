@@ -1,0 +1,15 @@
+{
+  "slug": "ihc-svg-badge",
+  "title": "SVG Badge",
+  "difficulty": "easy",
+  "tags": [
+    "html",
+    "svg"
+  ],
+  "mode": "web",
+  "edit": [
+    "html"
+  ],
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Pseudo-classes and pseudo-elements",
+  "summary": "Styling by state and position with pseudo-classes, and adding generated content with ::before and ::after.",
+  "tutorial": false,
+  "exercises": [
+    "ihc-striped-list"
+  ]
+}

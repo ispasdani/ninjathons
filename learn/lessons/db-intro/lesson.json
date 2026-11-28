@@ -1,0 +1,8 @@
+{
+  "title": "What a database is",
+  "summary": "Why apps use databases, relational tables, rows and columns, data types and constraints, and how SQL talks to them.",
+  "tutorial": false,
+  "exercises": [
+    "db-validate-rows"
+  ]
+}

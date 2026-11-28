@@ -1,0 +1,8 @@
+{
+  "title": "Smooth, considerate animation",
+  "summary": "Why some properties animate smoothly and others stutter, the rendering pipeline, will-change, and respecting reduced-motion preferences.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-smooth-drawer"
+  ]
+}

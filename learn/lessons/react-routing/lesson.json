@@ -1,0 +1,8 @@
+{
+  "title": "Client-side routing",
+  "summary": "Pages and URLs in a single-page app with React Router: routes, links, dynamic segments, nested layouts and not-found pages.",
+  "tutorial": false,
+  "exercises": [
+    "react-route-matching"
+  ]
+}

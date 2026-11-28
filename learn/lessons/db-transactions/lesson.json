@@ -1,0 +1,8 @@
+{
+  "title": "Transactions",
+  "summary": "Grouping statements so they succeed or fail together, ACID, BEGIN, COMMIT and ROLLBACK, constraints inside transactions, and concurrency.",
+  "tutorial": false,
+  "exercises": [
+    "db-transactions"
+  ]
+}

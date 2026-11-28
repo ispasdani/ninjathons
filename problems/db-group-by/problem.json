@@ -1,0 +1,36 @@
+{
+  "slug": "db-group-by",
+  "title": "GROUP BY and HAVING",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "sql",
+    "aggregates"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "groupTotals",
+    "params": [
+      {
+        "name": "rows",
+        "type": "int[][]"
+      },
+      {
+        "name": "minCount",
+        "type": "int"
+      }
+    ],
+    "returns": "int[][]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

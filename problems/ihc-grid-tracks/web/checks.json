@@ -1,0 +1,13 @@
+[
+  {
+    "selector": ".layout",
+    "styles": [
+      "display"
+    ],
+    "box": true
+  },
+  {
+    "selector": ".tile",
+    "box": true
+  }
+]

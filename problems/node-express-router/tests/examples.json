@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "routes": [
+        "GET /users/:id user-show",
+        "GET /users/new user-new",
+        "POST /users user-create",
+        "GET /files/* file",
+        "GET /posts/:year/:slug? posts",
+        "ALL /health health"
+      ],
+      "requests": [
+        "GET /users/new",
+        "GET /Users/42/",
+        "POST /users",
+        "DELETE /users/42",
+        "HEAD /files/a/b%20c.txt",
+        "GET /posts/2026",
+        "PUT /health?x=1"
+      ]
+    },
+    "output": [
+      "user-show {\"id\":\"new\"}",
+      "user-show {\"id\":\"42\"}",
+      "user-create {}",
+      "404 Cannot DELETE /users/42",
+      "file {\"0\":\"a/b c.txt\"}",
+      "posts {\"year\":\"2026\"}",
+      "health {}"
+    ]
+  }
+]

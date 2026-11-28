@@ -1,0 +1,8 @@
+{
+  "title": "Natural responsiveness",
+  "summary": "Layouts that adapt without breakpoints: flex-wrap, auto-fitting grids, intrinsic sizing, and fluid type and spacing with clamp.",
+  "tutorial": false,
+  "exercises": [
+    "ahc-wrapping-cards"
+  ]
+}

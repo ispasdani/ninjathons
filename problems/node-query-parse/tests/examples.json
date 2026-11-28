@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "query": "?tag=a&tag=b&q=caf%C3%A9+au+lait&filter[price][max]=50&ids[]=3&ids[]=4&flag"
+    },
+    "output": "{\"tag\":[\"a\",\"b\"],\"q\":\"café au lait\",\"filter\":{\"price\":{\"max\":\"50\"}},\"ids\":[\"3\",\"4\"],\"flag\":\"\"}"
+  },
+  {
+    "input": {
+      "query": ""
+    },
+    "output": "{}"
+  }
+]

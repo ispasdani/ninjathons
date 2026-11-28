@@ -1,0 +1,16 @@
+{
+  "slug": "ihc-striped-list",
+  "title": "Striped Leaderboard",
+  "difficulty": "easy",
+  "tags": [
+    "css",
+    "pseudo-classes",
+    "pseudo-elements"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "status": "beta",
+  "version": 1
+}

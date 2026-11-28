@@ -1,0 +1,8 @@
+{
+  "title": "How hash maps work",
+  "summary": "Hash functions, buckets, collisions, load factor and growing, and why lookups are O(1) on average.",
+  "tutorial": false,
+  "exercises": [
+    "js-hash-buckets"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Project: Photo tagging game",
+  "summary": "A \"find the characters\" game: the server holds the answers, validates clicks, times each game and keeps a leaderboard.",
+  "tutorial": false,
+  "exercises": [
+    "node-photo-tagging"
+  ]
+}

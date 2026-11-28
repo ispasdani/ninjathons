@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+}
+.toast {
+  width: 360px;
+  padding: 16px;
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.toast .body {
+  max-height: 48px;
+  overflow: hidden;
+}
+.toast .dismiss {
+  opacity: 0.6;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}

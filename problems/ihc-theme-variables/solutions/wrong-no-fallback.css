@@ -1,0 +1,32 @@
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --accent: #7c3aed;
+  --radius: 10px;
+}
+.theme-dark {
+  --bg: #111827;
+  --text: #f9fafb;
+  --accent: #a78bfa;
+}
+body {
+  font-family: system-ui, sans-serif;
+  margin: 32px;
+  width: 360px;
+}
+.card {
+  background: var(--bg);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 20px;
+  border: 2px solid var(--accent);
+  margin-bottom: 16px;
+}
+.card a {
+  color: var(--accent);
+}
+.card .tag {
+  background: var(--tag-bg);
+  color: #111827;
+  padding: 2px 8px;
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "input": {
+      "initial": "a",
+      "limit": 3,
+      "actions": [
+        "set b",
+        "set c",
+        "set c",
+        "undo",
+        "undo",
+        "redo",
+        "set d",
+        "redo",
+        "set e",
+        "set f",
+        "set g",
+        "undo"
+      ]
+    },
+    "output": [
+      "b (1 back, 0 forward)",
+      "c (2 back, 0 forward)",
+      "c (2 back, 0 forward)",
+      "b (1 back, 1 forward)",
+      "a (0 back, 2 forward)",
+      "b (1 back, 1 forward)",
+      "d (2 back, 0 forward)",
+      "d (2 back, 0 forward)",
+      "e (3 back, 0 forward)",
+      "f (3 back, 0 forward)",
+      "g (3 back, 0 forward)",
+      "f (2 back, 1 forward)"
+    ]
+  }
+]

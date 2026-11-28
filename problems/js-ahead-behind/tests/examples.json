@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "commits": [
+        "a",
+        "b a",
+        "c b",
+        "d c",
+        "e c",
+        "f e"
+      ],
+      "local": "d",
+      "remote": "f"
+    },
+    "output": [
+      1,
+      2
+    ],
+    "explanation": "Local has d that remote lacks; remote has e and f."
+  }
+]

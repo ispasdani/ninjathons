@@ -1,0 +1,21 @@
+{
+  "slug": "ahc-media-query-layout",
+  "title": "Mobile-First Media Queries",
+  "difficulty": "medium",
+  "tags": [
+    "css",
+    "media-queries",
+    "responsive"
+  ],
+  "mode": "web",
+  "edit": [
+    "css"
+  ],
+  "viewports": [
+    400,
+    800,
+    1200
+  ],
+  "status": "beta",
+  "version": 1
+}
