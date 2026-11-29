@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "tiles": "AAB"
+    },
+    "output": 8
+  },
+  {
+    "input": {
+      "tiles": "AAABBC"
+    },
+    "output": 188
+  }
+]

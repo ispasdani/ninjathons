@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "xor-subset-totals",
+  "title": "XOR Subset Totals",
+  "difficulty": "medium",
+  "tags": [
+    "bit-manipulation",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "subsetXORSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "matchstick-square",
+  "title": "Matchstick Square",
+  "difficulty": "medium",
+  "tags": [
+    "backtracking",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "makesquare",
+    "params": [
+      {
+        "name": "matchsticks",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

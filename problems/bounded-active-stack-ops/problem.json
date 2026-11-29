@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "bounded-active-stack-ops",
+  "title": "Bounded Stack Ops",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "stack"
+  ],
+  "signature": {
+    "functionName": "boundedStack",
+    "params": [
+      {
+        "name": "k",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

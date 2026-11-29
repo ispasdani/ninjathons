@@ -1,0 +1,30 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "single-number-appears-thrice",
+  "title": "Single Number Appears Thrice",
+  "difficulty": "medium",
+  "tags": [
+    "bit-manipulation"
+  ],
+  "signature": {
+    "functionName": "singleNumberThree",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

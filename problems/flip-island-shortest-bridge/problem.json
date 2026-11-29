@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "flip-island-shortest-bridge",
+  "title": "Flip Island Shortest Bridge",
+  "difficulty": "hard",
+  "tags": [
+    "bfs",
+    "matrix"
+  ],
+  "signature": {
+    "functionName": "shortestBridge",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

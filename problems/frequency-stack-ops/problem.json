@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "frequency-stack-ops",
+  "title": "Frequency Stack Ops",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "stack"
+  ],
+  "signature": {
+    "functionName": "freqStack",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "binary-strings-no-adjacent",
+  "title": "Binary Without Adjacent Ones",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "dynamic-programming"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "binaryNoAdj",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

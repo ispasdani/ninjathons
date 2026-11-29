@@ -1,0 +1,31 @@
+{
+  "slug": "letter-tile-choices",
+  "title": "Letter Tile Sequences",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "tilePossibilities",
+    "params": [
+      {
+        "name": "tiles",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

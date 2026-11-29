@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "meeting-longest-free-gap",
+  "title": "Meeting Longest Free Gap",
+  "difficulty": "easy",
+  "tags": [
+    "sorting",
+    "intervals"
+  ],
+  "signature": {
+    "functionName": "longestFreeGap",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

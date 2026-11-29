@@ -1,0 +1,30 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "swap-even-odd-bits",
+  "title": "Swap Even and Odd Bits",
+  "difficulty": "easy",
+  "tags": [
+    "bit-manipulation"
+  ],
+  "signature": {
+    "functionName": "swapOddEvenBits",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

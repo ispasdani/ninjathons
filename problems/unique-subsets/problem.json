@@ -1,0 +1,31 @@
+{
+  "slug": "unique-subsets",
+  "title": "Unique Subsets",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "uniqueSubsets",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

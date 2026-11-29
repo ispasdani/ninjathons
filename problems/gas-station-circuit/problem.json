@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "gas-station-circuit",
+  "title": "Gas Station Circuit",
+  "difficulty": "hard",
+  "tags": [
+    "arrays",
+    "greedy"
+  ],
+  "signature": {
+    "functionName": "canCompleteCircuit",
+    "params": [
+      {
+        "name": "gas",
+        "type": "int[]"
+      },
+      {
+        "name": "cost",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

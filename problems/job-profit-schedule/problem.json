@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "job-profit-schedule",
+  "title": "Job Profit Schedule",
+  "difficulty": "hard",
+  "tags": [
+    "dynamic-programming",
+    "binary-search"
+  ],
+  "signature": {
+    "functionName": "jobScheduling",
+    "params": [
+      {
+        "name": "startTime",
+        "type": "int[]"
+      },
+      {
+        "name": "endTime",
+        "type": "int[]"
+      },
+      {
+        "name": "profit",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

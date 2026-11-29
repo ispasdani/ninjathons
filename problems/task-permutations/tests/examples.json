@@ -1,0 +1,31 @@
+[
+  {
+    "input": {
+      "tasks": [
+        "a",
+        "b"
+      ]
+    },
+    "output": [
+      "a,b",
+      "b,a"
+    ]
+  },
+  {
+    "input": {
+      "tasks": [
+        "do",
+        "re",
+        "mi"
+      ]
+    },
+    "output": [
+      "do,mi,re",
+      "do,re,mi",
+      "mi,do,re",
+      "mi,re,do",
+      "re,do,mi",
+      "re,mi,do"
+    ]
+  }
+]

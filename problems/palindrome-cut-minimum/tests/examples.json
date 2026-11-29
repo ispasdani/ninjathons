@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "s": "aab"
+    },
+    "output": 1
+  },
+  {
+    "input": {
+      "s": "a"
+    },
+    "output": 0
+  }
+]

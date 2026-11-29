@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "missing-two-xor",
+  "title": "Missing Two (XOR)",
+  "difficulty": "medium",
+  "tags": [
+    "bit-manipulation",
+    "math"
+  ],
+  "signature": {
+    "functionName": "missingTwo",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

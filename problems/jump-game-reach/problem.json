@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "jump-game-reach",
+  "title": "Jump Game Reach",
+  "difficulty": "medium",
+  "tags": [
+    "greedy",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "canJump",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

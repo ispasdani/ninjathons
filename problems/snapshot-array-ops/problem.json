@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "snapshot-array-ops",
+  "title": "Snapshot Array Ops",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "snapshotArray",
+    "params": [
+      {
+        "name": "length",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "index",
+        "type": "int[]"
+      },
+      {
+        "name": "value",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

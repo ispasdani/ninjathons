@@ -1,0 +1,35 @@
+[
+  {
+    "input": {
+      "s": "catsanddog",
+      "wordDict": [
+        "cat",
+        "cats",
+        "and",
+        "sand",
+        "dog"
+      ]
+    },
+    "output": [
+      "cat sand dog",
+      "cats and dog"
+    ]
+  },
+  {
+    "input": {
+      "s": "pineapplepenapple",
+      "wordDict": [
+        "apple",
+        "pen",
+        "applepen",
+        "pine",
+        "pineapple"
+      ]
+    },
+    "output": [
+      "pine apple pen apple",
+      "pine applepen apple",
+      "pineapple pen apple"
+    ]
+  }
+]

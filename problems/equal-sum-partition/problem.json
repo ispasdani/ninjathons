@@ -1,0 +1,31 @@
+{
+  "slug": "equal-sum-partition",
+  "title": "Equal Sum Partition",
+  "difficulty": "medium",
+  "tags": [
+    "dynamic-programming",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "canPartition",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

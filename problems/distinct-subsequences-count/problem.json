@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "distinct-subsequences-count",
+  "title": "Distinct Subsequences Count",
+  "difficulty": "hard",
+  "tags": [
+    "dynamic-programming",
+    "strings"
+  ],
+  "signature": {
+    "functionName": "numDistinct",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

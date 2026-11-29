@@ -1,0 +1,30 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "find-all-duplicates",
+  "title": "Find All Duplicates",
+  "difficulty": "easy",
+  "tags": [
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "findDuplicates",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

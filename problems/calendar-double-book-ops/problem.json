@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "calendar-double-book-ops",
+  "title": "Calendar Double Book",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "intervals"
+  ],
+  "signature": {
+    "functionName": "myCalendar",
+    "params": [
+      {
+        "name": "starts",
+        "type": "int[]"
+      },
+      {
+        "name": "ends",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

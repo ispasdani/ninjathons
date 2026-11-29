@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "board": [
+        "ABCE",
+        "SFCS",
+        "ADEE"
+      ],
+      "word": "ABCCED"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "board": [
+        "AB"
+      ],
+      "word": "BA"
+    },
+    "output": true
+  }
+]

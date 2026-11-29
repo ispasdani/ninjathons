@@ -1,0 +1,31 @@
+{
+  "slug": "task-permutations",
+  "title": "Task Permutations",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "recursion"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "permuteTasks",
+    "params": [
+      {
+        "name": "tasks",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

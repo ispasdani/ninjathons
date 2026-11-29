@@ -1,0 +1,168 @@
+# Exercise growth plan: 266 → 500
+
+Agreed approach: keep the existing problem model (no redesign). Grow the library with **original** statements, tests and references. External sites (doocs/leetcode, [Index 0](https://www.index-0.in/)) are **topic inspiration only** — never copy text, tests or solutions.
+
+**Baseline:** 266 problems (88 classic + web-dev roadmap packs).  
+**Target:** 500 total → **+234** new exercises.  
+**Light tagging only:** optional track-ish tags (`algorithms`, `ml`, `system-design`, …) on top of existing `tags`; no schema redesign required.
+
+## Batches
+
+| Batch | Area | Count | Notes |
+|---|---|---:|---|
+| **1** | DSA gaps | **90** | Backtracking, bits, design-ops, hard fillers, medium polish |
+| **2** | System design as code | 45 | Load balance, cache, rate limit, hashing, queues as functions |
+| **3** | ML/AI as code | 40 | Metrics, GD step, softmax, splits — `float` checker where needed |
+| **4** | Security basics as code | 25 | Compare, claims, CORS, sanitize, password rules |
+| **5** | Electronics-lite | 15 | Ohm, divider, logic — small math/`function` set |
+| **6** | Web/JS polish | 19 | Extra practice, not full new roadmaps |
+| | **Total new** | **234** | → **500** |
+
+Difficulty aim for the new set overall: roughly 90 easy / 100 medium / 44 hard.
+
+## Rules
+
+1. Same folders: `problem.json`, `statement.md`, `hints.md`, `tests/`, `solutions/`.
+2. Prefer `function` mode and current types (`int` / `long` / `double` / `bool` / `string` and arrays). No `ListNode` / `TreeNode` until those land.
+3. At least one `wrong-*` solution; `slow-*` when the time limit is the point.
+4. `problems:check` each wave before seeding.
+5. Inspiration checklists only — every statement rewritten with our own stories and examples.
+
+## Out of scope for this push
+
+Copying Index 0 or LeetCode content; new judge modes; electronics simulators; full ML training infra; linked-list/tree packs (can still hit 500 without them; unlock later).
+
+---
+
+## Batch 1 — DSA gaps (90)
+
+Status: **in progress**. Classic library problems (no `js-` / `ihc-` / … prefixes). Mix: **30 easy / 40 medium / 20 hard**.
+
+### Backtracking (1–20)
+
+| # | slug | title | difficulty | tags |
+|---|---|---|---|---|
+| 1 | `task-permutations` | Task Permutations | easy | backtracking |
+| 2 | `unique-subsets` | Unique Subsets | easy | backtracking |
+| 3 | `generate-balanced-parens` | Generate Balanced Parens | easy | backtracking |
+| 4 | `letter-tile-choices` | Letter Tile Choices | easy | backtracking |
+| 5 | `pick-k-from-n` | Pick K From N | easy | backtracking |
+| 6 | `binary-strings-no-adjacent` | Binary Strings No Adjacent Ones | easy | backtracking |
+| 7 | `beautiful-arrangement-count` | Beautiful Arrangement Count | easy | backtracking |
+| 8 | `fence-post-colors` | Fence Post Colors | easy | backtracking, dynamic-programming |
+| 9 | `combo-sum-unlimited` | Combo Sum Unlimited | medium | backtracking |
+| 10 | `combo-sum-use-once` | Combo Sum Use Once | medium | backtracking |
+| 11 | `phone-keypad-words` | Phone Keypad Words | medium | backtracking |
+| 12 | `n-queens-placement-count` | N-Queens Placement Count | medium | backtracking |
+| 13 | `grid-word-search` | Grid Word Search | medium | backtracking, matrix |
+| 14 | `palindrome-partition-strings` | Palindrome Partition Strings | medium | backtracking |
+| 15 | `subset-sum-reachable` | Subset Sum Reachable | medium | backtracking, dynamic-programming |
+| 16 | `equal-sum-partition` | Equal Sum Partition | medium | backtracking, dynamic-programming |
+| 17 | `restore-ipv4-addresses` | Restore IPv4 Addresses | medium | backtracking, strings |
+| 18 | `matchstick-square` | Matchstick Square | medium | backtracking |
+| 19 | `maze-unique-paths-with-blocks` | Maze Unique Paths With Blocks | medium | backtracking, matrix |
+| 20 | `additive-number-splits` | Additive Number Splits | medium | backtracking, strings |
+
+### Bit manipulation (21–35)
+
+| # | slug | title | difficulty | tags |
+|---|---|---|---|---|
+| 21 | `single-bit-isolated` | Single Bit Isolated | easy | bit-manipulation |
+| 22 | `count-one-bits` | Count One Bits | easy | bit-manipulation |
+| 23 | `power-of-two-spot` | Power of Two Spot | easy | bit-manipulation |
+| 24 | `reverse-bits-fixed` | Reverse Bits Fixed | easy | bit-manipulation |
+| 25 | `hamming-gap` | Hamming Gap | easy | bit-manipulation |
+| 26 | `swap-even-odd-bits` | Swap Even Odd Bits | easy | bit-manipulation |
+| 27 | `rightmost-set-bit` | Rightmost Set Bit | easy | bit-manipulation |
+| 28 | `ones-complement-mask` | Ones Complement Mask | easy | bit-manipulation |
+| 29 | `missing-two-xor` | Missing Two XOR | medium | bit-manipulation |
+| 30 | `divide-integers-bitwise` | Divide Integers Bitwise | medium | bit-manipulation |
+| 31 | `gray-code-sequence` | Gray Code Sequence | medium | bit-manipulation |
+| 32 | `xor-subset-totals` | XOR Subset Totals | medium | bit-manipulation |
+| 33 | `max-xor-pair` | Max XOR Pair | medium | bit-manipulation |
+| 34 | `bitwise-and-range` | Bitwise AND Range | medium | bit-manipulation |
+| 35 | `single-number-appears-thrice` | Single Number Appears Thrice | medium | bit-manipulation |
+
+### Design-as-ops (36–50)
+
+Ops encoded as string/int arrays; function returns results of queries.
+
+| # | slug | title | difficulty | tags |
+|---|---|---|---|---|
+| 36 | `min-stack-ops` | Min Stack Ops | easy | design, stack |
+| 37 | `two-stack-queue-ops` | Two Stack Queue Ops | easy | design, queues |
+| 38 | `hit-counter-ops` | Hit Counter Ops | easy | design |
+| 39 | `moving-average-ops` | Moving Average Ops | easy | design |
+| 40 | `delete-middle-stack-ops` | Delete Middle Stack Ops | easy | design, stack |
+| 41 | `browser-history-ops` | Browser History Ops | easy | design |
+| 42 | `max-stack-ops` | Max Stack Ops | medium | design, stack |
+| 43 | `recent-request-ring-ops` | Recent Request Ring Ops | medium | design, deque |
+| 44 | `lru-cache-sim-ops` | LRU Cache Sim Ops | medium | design, hash-map |
+| 45 | `frequency-stack-ops` | Frequency Stack Ops | medium | design, stack |
+| 46 | `snapshot-array-ops` | Snapshot Array Ops | medium | design |
+| 47 | `randomized-set-ops` | Randomized Set Ops | medium | design, hash-map |
+| 48 | `monotonic-deque-window-ops` | Monotonic Deque Window Ops | medium | design, deque |
+| 49 | `bounded-active-stack-ops` | Bounded Active Stack Ops | medium | design |
+| 50 | `calendar-double-book-ops` | Calendar Double Book Ops | medium | design, intervals |
+
+### Hard fillers (51–70)
+
+| # | slug | title | difficulty | tags |
+|---|---|---|---|---|
+| 51 | `burst-balloons-max-coins` | Burst Balloons Max Coins | hard | dynamic-programming |
+| 52 | `nested-envelopes-chain` | Nested Envelopes Chain | hard | dynamic-programming, binary-search |
+| 53 | `collinear-points-most` | Collinear Points Most | hard | math, hash-map |
+| 54 | `grid-trapped-water-volume` | Grid Trapped Water Volume | hard | heap, bfs |
+| 55 | `merge-k-ordered-lists` | Merge K Ordered Lists | hard | heap |
+| 56 | `flip-island-shortest-bridge` | Flip Island Shortest Bridge | hard | bfs |
+| 57 | `palindrome-cut-minimum` | Palindrome Cut Minimum | hard | dynamic-programming |
+| 58 | `word-break-all-sentences` | Word Break All Sentences | hard | backtracking, dynamic-programming |
+| 59 | `wildcard-pattern-match` | Wildcard Pattern Match | hard | dynamic-programming |
+| 60 | `distinct-subsequences-count` | Distinct Subsequences Count | hard | dynamic-programming |
+| 61 | `largest-rectangle-histogram` | Largest Rectangle Histogram | hard | stack, monotonic-stack |
+| 62 | `sliding-window-median-stream` | Sliding Window Median Stream | hard | heap |
+| 63 | `concatenated-words-indices` | Concatenated Words Indices | hard | strings, hash-map |
+| 64 | `smaller-elements-after` | Smaller Elements After | hard | sorting, divide-conquer |
+| 65 | `job-profit-schedule` | Job Profit Schedule | hard | dynamic-programming, binary-search |
+| 66 | `split-array-minimize-max-sum` | Split Array Minimize Max Sum | hard | binary-search, greedy |
+| 67 | `two-way-cherry-path` | Two Way Cherry Path | hard | dynamic-programming, matrix |
+| 68 | `stick-cut-minimum-cost` | Stick Cut Minimum Cost | hard | dynamic-programming |
+| 69 | `regex-match-with-dot-star` | Regex Match With Dot Star | hard | dynamic-programming |
+| 70 | `gas-station-circuit` | Gas Station Circuit | hard | greedy, arrays |
+
+### Medium pattern polish (71–90)
+
+| # | slug | title | difficulty | tags |
+|---|---|---|---|---|
+| 71 | `three-sum-target-zero` | Three Sum Target Zero | medium | two-pointers, sorting |
+| 72 | `four-sum-tuple-count` | Four Sum Tuple Count | medium | hash-map |
+| 73 | `stock-span-widths` | Stock Span Widths | easy | stack, monotonic-stack |
+| 74 | `next-greater-to-right` | Next Greater To Right | easy | stack, monotonic-stack |
+| 75 | `asteroid-collision-outcome` | Asteroid Collision Outcome | medium | stack, simulation |
+| 76 | `dutch-flag-sort-colors` | Dutch Flag Sort Colors | easy | two-pointers |
+| 77 | `subarray-product-under-k` | Subarray Product Under K | medium | sliding-window |
+| 78 | `peak-index-mountain` | Peak Index Mountain | medium | binary-search |
+| 79 | `search-shifted-sorted` | Search Shifted Sorted | medium | binary-search |
+| 80 | `eating-speed-minimum` | Eating Speed Minimum | medium | binary-search, greedy |
+| 81 | `partition-labels-max-spans` | Partition Labels Max Spans | medium | greedy, hash-map |
+| 82 | `interval-overlap-merge` | Interval Overlap Merge | easy | two-pointers, intervals |
+| 83 | `longest-mountain-length` | Longest Mountain Length | medium | arrays, two-pointers |
+| 84 | `find-all-duplicates` | Find All Duplicates | easy | arrays |
+| 85 | `max-ones-flip-window` | Max Ones Flip Window | medium | sliding-window |
+| 86 | `reorder-by-sign` | Reorder By Sign | easy | two-pointers |
+| 87 | `remove-dupes-sorted-twice` | Remove Dupes Sorted Twice | easy | two-pointers |
+| 88 | `closest-sum-triplet` | Closest Sum Triplet | medium | two-pointers, sorting |
+| 89 | `meeting-longest-free-gap` | Meeting Longest Free Gap | easy | sorting, intervals |
+| 90 | `jump-game-reach` | Jump Game Reach | medium | greedy, arrays |
+
+### Batch 1 progress
+
+| Wave | Slugs | Status |
+|---|---|---|
+| 1a | 1–20 backtracking | done |
+| 1b | 21–35 bits | done |
+| 1c | 36–50 design-ops | done |
+| 1d | 51–70 hard | done |
+| 1e | 71–90 polish | done |
+
+Batch 1 complete: **+90** classic DSA problems. Library ≈ **356**. Next: Batches 2–6 to reach **500**.

@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "two-way-cherry-path",
+  "title": "Two-Way Cherry Path",
+  "difficulty": "hard",
+  "tags": [
+    "dynamic-programming",
+    "matrix"
+  ],
+  "signature": {
+    "functionName": "cherryPickup",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

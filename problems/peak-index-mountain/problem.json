@@ -1,0 +1,30 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "peak-index-mountain",
+  "title": "Peak Index Mountain",
+  "difficulty": "medium",
+  "tags": [
+    "binary-search"
+  ],
+  "signature": {
+    "functionName": "peakIndexInMountainArray",
+    "params": [
+      {
+        "name": "arr",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

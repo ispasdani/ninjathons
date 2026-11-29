@@ -20,11 +20,17 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 266 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts.
+Content track: 356 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batch 1 done; next Batches 2–6 toward 500).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 29 Nov 2026 · Exercise growth plan + Batch 1 DSA (90)
+- Plan written: [exercise-growth-to-500](notes/exercise-growth-to-500.md) — 266 → 500 (+234) across six batches (DSA, system design as code, ML/AI as code, security, electronics-lite, web/JS polish). Inspiration only from Index 0 / classic catalogs; original text. No platform redesign.
+- **Batch 1 complete (+90 classic DSA):** backtracking, bit manipulation, design-as-ops, hard fillers, medium polish. Library now **356**. Each problem has `problem.json`, statement, hints, examples, `generate.py` (≥10 hidden inputs), Python/JS references, and a failing wrong solution. `problems:check` passes for all 90 Batch 1 slugs.
+- Seeded all 90 Batch 1 slugs to the **dev** Convex deployment (`npm run problems:seed` with those slugs). Production seed (`--prod`) not run yet.
+- Open: seed production when ready; then Batch 2 (system design as code).
 
 ### 28 Nov 2026 · Web development roadmaps
 - **Six new roadmaps** (orders 4 to 9) on the full-stack JavaScript topics: Intermediate HTML and CSS, JavaScript, Advanced HTML and CSS, React, Databases, NodeJS. The topics and their order follow the usual full-stack path, but every lesson, example, exercise and project is written from scratch (the best-known free curriculum is CC BY-NC-SA, which a Pro product can't reuse). Each course has more lessons and projects than that path. Outline and conventions: [curriculum](notes/curriculum.md#web-development-roadmaps-28-nov-2026).

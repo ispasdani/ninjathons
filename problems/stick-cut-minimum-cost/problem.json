@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "stick-cut-minimum-cost",
+  "title": "Stick Cut Minimum Cost",
+  "difficulty": "hard",
+  "tags": [
+    "dynamic-programming",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "minCost",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "cuts",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

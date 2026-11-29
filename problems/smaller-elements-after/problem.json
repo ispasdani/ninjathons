@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "smaller-elements-after",
+  "title": "Smaller Elements After",
+  "difficulty": "hard",
+  "tags": [
+    "binary-indexed-tree",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "countSmaller",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "four-sum-tuple-count",
+  "title": "Four Sum Tuple Count",
+  "difficulty": "medium",
+  "tags": [
+    "hash-map"
+  ],
+  "signature": {
+    "functionName": "fourSumCount",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      },
+      {
+        "name": "c",
+        "type": "int[]"
+      },
+      {
+        "name": "d",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

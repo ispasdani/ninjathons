@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "candidates": [
+        2,
+        3,
+        5
+      ],
+      "target": 8
+    },
+    "output": [
+      "2,2,2,2",
+      "2,3,3",
+      "3,5"
+    ]
+  },
+  {
+    "input": {
+      "candidates": [
+        2
+      ],
+      "target": 1
+    },
+    "output": []
+  }
+]

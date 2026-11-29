@@ -1,0 +1,35 @@
+{
+  "slug": "pick-k-from-n",
+  "title": "Pick K From N",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "combinatorics"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "combine",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

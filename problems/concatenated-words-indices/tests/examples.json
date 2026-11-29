@@ -1,0 +1,27 @@
+[
+  {
+    "input": {
+      "s": "barfoothefoobarman",
+      "words": [
+        "foo",
+        "bar"
+      ]
+    },
+    "output": [
+      0,
+      9
+    ]
+  },
+  {
+    "input": {
+      "s": "wordgoodgoodgoodbestword",
+      "words": [
+        "word",
+        "good",
+        "best",
+        "word"
+      ]
+    },
+    "output": []
+  }
+]

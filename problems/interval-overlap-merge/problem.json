@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "interval-overlap-merge",
+  "title": "Interval Overlap Merge",
+  "difficulty": "easy",
+  "tags": [
+    "two-pointers",
+    "intervals"
+  ],
+  "signature": {
+    "functionName": "intervalIntersection",
+    "params": [
+      {
+        "name": "firstList",
+        "type": "int[][]"
+      },
+      {
+        "name": "secondList",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

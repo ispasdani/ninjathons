@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "n": 6,
+      "width": 3
+    },
+    "output": 3
+  },
+  {
+    "input": {
+      "n": 1,
+      "width": 2
+    },
+    "output": 2
+  },
+  {
+    "input": {
+      "n": 13,
+      "width": 4
+    },
+    "output": 11
+  }
+]

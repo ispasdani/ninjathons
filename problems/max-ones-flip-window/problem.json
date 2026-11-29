@@ -1,0 +1,34 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "max-ones-flip-window",
+  "title": "Max Ones Flip Window",
+  "difficulty": "medium",
+  "tags": [
+    "sliding-window"
+  ],
+  "signature": {
+    "functionName": "longestOnes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

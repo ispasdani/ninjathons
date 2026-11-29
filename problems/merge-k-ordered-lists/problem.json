@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "merge-k-ordered-lists",
+  "title": "Merge K Ordered Lists",
+  "difficulty": "hard",
+  "tags": [
+    "heap",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "mergeKLists",
+    "params": [
+      {
+        "name": "lists",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

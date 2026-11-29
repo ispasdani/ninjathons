@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "two-stack-queue-ops",
+  "title": "Two Stack Queue Ops",
+  "difficulty": "easy",
+  "tags": [
+    "design",
+    "queues"
+  ],
+  "signature": {
+    "functionName": "runQueue",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

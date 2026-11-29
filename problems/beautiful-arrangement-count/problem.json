@@ -1,0 +1,31 @@
+{
+  "slug": "beautiful-arrangement-count",
+  "title": "Beautiful Arrangement Count",
+  "difficulty": "easy",
+  "tags": [
+    "backtracking",
+    "math"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "beautifulCount",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

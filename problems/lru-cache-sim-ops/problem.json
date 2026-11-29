@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "lru-cache-sim-ops",
+  "title": "LRU Cache Sim Ops",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "hash-map"
+  ],
+  "signature": {
+    "functionName": "lruCache",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "keys",
+        "type": "int[]"
+      },
+      {
+        "name": "values",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

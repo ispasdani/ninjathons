@@ -1,0 +1,30 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "dutch-flag-sort-colors",
+  "title": "Dutch Flag Sort Colors",
+  "difficulty": "easy",
+  "tags": [
+    "two-pointers"
+  ],
+  "signature": {
+    "functionName": "sortColors",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

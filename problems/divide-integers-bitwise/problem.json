@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "divide-integers-bitwise",
+  "title": "Divide Integers (Bitwise)",
+  "difficulty": "medium",
+  "tags": [
+    "bit-manipulation",
+    "math"
+  ],
+  "signature": {
+    "functionName": "divide",
+    "params": [
+      {
+        "name": "dividend",
+        "type": "int"
+      },
+      {
+        "name": "divisor",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

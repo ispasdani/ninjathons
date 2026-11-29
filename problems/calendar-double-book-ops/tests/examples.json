@@ -1,0 +1,40 @@
+[
+  {
+    "input": {
+      "starts": [
+        10,
+        20,
+        30
+      ],
+      "ends": [
+        20,
+        30,
+        40
+      ]
+    },
+    "output": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "input": {
+      "starts": [
+        10,
+        20,
+        15
+      ],
+      "ends": [
+        20,
+        30,
+        25
+      ]
+    },
+    "output": [
+      true,
+      true,
+      false
+    ]
+  }
+]

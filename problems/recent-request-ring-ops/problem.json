@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "recent-request-ring-ops",
+  "title": "Recent Request Ring Ops",
+  "difficulty": "medium",
+  "tags": [
+    "design",
+    "deque"
+  ],
+  "signature": {
+    "functionName": "recentCounter",
+    "params": [
+      {
+        "name": "times",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "collinear-points-most",
+  "title": "Collinear Points Most",
+  "difficulty": "hard",
+  "tags": [
+    "geometry",
+    "hash-map"
+  ],
+  "signature": {
+    "functionName": "maxPoints",
+    "params": [
+      {
+        "name": "points",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "combo-sum-use-once",
+  "title": "Combination Sum (Use Once)",
+  "difficulty": "medium",
+  "tags": [
+    "backtracking",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "combinationSum2",
+    "params": [
+      {
+        "name": "candidates",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

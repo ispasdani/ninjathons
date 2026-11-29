@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "matchsticks": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "matchsticks": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ]
+    },
+    "output": false
+  }
+]

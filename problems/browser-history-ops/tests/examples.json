@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "ops": [
+        "home",
+        "visit",
+        "visit",
+        "back",
+        "back",
+        "forward"
+      ],
+      "args": [
+        "leetcode.com",
+        "google.com",
+        "facebook.com",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "output": [
+      "leetcode.com",
+      "google.com",
+      "facebook.com",
+      "google.com",
+      "leetcode.com",
+      "google.com"
+    ]
+  }
+]

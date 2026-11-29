@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "min-stack-ops",
+  "title": "Min Stack Ops",
+  "difficulty": "easy",
+  "tags": [
+    "design",
+    "stack"
+  ],
+  "signature": {
+    "functionName": "minStack",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

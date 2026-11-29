@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "n": 1
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "n": 16
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "n": 3
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "n": 0
+    },
+    "output": false
+  }
+]

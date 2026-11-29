@@ -1,0 +1,31 @@
+{
+  "slug": "maze-unique-paths-with-blocks",
+  "title": "Grid Paths With Blocks",
+  "difficulty": "medium",
+  "tags": [
+    "dynamic-programming",
+    "matrix"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "uniquePaths",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "subset-sum-reachable",
+  "title": "Subset Sum Reachable",
+  "difficulty": "medium",
+  "tags": [
+    "dynamic-programming",
+    "arrays"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "canSubsetSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

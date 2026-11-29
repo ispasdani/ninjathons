@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "stock-span-widths",
+  "title": "Stock Span Widths",
+  "difficulty": "easy",
+  "tags": [
+    "stack",
+    "monotonic-stack"
+  ],
+  "signature": {
+    "functionName": "stockSpan",
+    "params": [
+      {
+        "name": "prices",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

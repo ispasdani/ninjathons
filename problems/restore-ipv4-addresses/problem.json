@@ -1,0 +1,31 @@
+{
+  "slug": "restore-ipv4-addresses",
+  "title": "Restore IPv4 Addresses",
+  "difficulty": "medium",
+  "tags": [
+    "backtracking",
+    "strings"
+  ],
+  "mode": "function",
+  "signature": {
+    "functionName": "restoreIp",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  },
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1
+}

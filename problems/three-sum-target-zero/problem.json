@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "three-sum-target-zero",
+  "title": "Three Sum Target Zero",
+  "difficulty": "medium",
+  "tags": [
+    "two-pointers",
+    "sorting"
+  ],
+  "signature": {
+    "functionName": "threeSum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}
