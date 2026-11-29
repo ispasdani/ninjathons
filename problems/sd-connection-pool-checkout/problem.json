@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-connection-pool-checkout",
+  "title": "Connection Pool Checkout",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "pooling",
+    "connections"
+  ],
+  "signature": {
+    "functionName": "connectionPool",
+    "params": [
+      {
+        "name": "size",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "ids",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

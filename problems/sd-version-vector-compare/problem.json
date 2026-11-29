@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-version-vector-compare",
+  "title": "Version Vector Compare",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "versioning",
+    "causality"
+  ],
+  "signature": {
+    "functionName": "compareVersions",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string"
+  }
+}

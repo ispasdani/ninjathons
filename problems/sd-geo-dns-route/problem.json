@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-geo-dns-route",
+  "title": "Geo Dns Route",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "dns",
+    "routing"
+  ],
+  "signature": {
+    "functionName": "geoRoute",
+    "params": [
+      {
+        "name": "userRegions",
+        "type": "string[]"
+      },
+      {
+        "name": "userRegion",
+        "type": "string"
+      },
+      {
+        "name": "latency",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string"
+  }
+}

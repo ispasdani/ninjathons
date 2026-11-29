@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-service-discovery-map",
+  "title": "Service Discovery Map",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "discovery",
+    "registry"
+  ],
+  "signature": {
+    "functionName": "serviceDiscover",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "names",
+        "type": "string[]"
+      },
+      {
+        "name": "addrs",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-write-through-cache",
+  "title": "Write Through Cache",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "caching"
+  ],
+  "signature": {
+    "functionName": "writeThrough",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "keys",
+        "type": "int[]"
+      },
+      {
+        "name": "values",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-rate-limit-leaky-bucket",
+  "title": "Rate Limit Leaky Bucket",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "rate-limiting"
+  ],
+  "signature": {
+    "functionName": "leakyBucket",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "int"
+      },
+      {
+        "name": "leakPerTick",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "ticks",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

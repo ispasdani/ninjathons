@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-shard-rebalance-move",
+  "title": "Shard Rebalance Move",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "sharding",
+    "rebalance"
+  ],
+  "signature": {
+    "functionName": "rebalanceMoves",
+    "params": [
+      {
+        "name": "fromCounts",
+        "type": "int[]"
+      },
+      {
+        "name": "toCounts",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-replica-quorum-read",
+  "title": "Replica Quorum Read",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "replication",
+    "quorum"
+  ],
+  "signature": {
+    "functionName": "quorumRead",
+    "params": [
+      {
+        "name": "values",
+        "type": "int[]"
+      },
+      {
+        "name": "valid",
+        "type": "bool[]"
+      },
+      {
+        "name": "r",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

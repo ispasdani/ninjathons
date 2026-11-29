@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-sticky-session-balance",
+  "title": "Sticky Session Balance",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "load-balancing",
+    "sessions"
+  ],
+  "signature": {
+    "functionName": "stickyBalance",
+    "params": [
+      {
+        "name": "nServers",
+        "type": "int"
+      },
+      {
+        "name": "sessionIds",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

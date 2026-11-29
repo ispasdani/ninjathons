@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-load-shed-threshold",
+  "title": "Load Shed Threshold",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "reliability"
+  ],
+  "signature": {
+    "functionName": "loadShed",
+    "params": [
+      {
+        "name": "maxInflight",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

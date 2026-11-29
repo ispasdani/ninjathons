@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-bulkhead-slots",
+  "title": "Bulkhead Slots",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "isolation",
+    "concurrency"
+  ],
+  "signature": {
+    "functionName": "bulkhead",
+    "params": [
+      {
+        "name": "max",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

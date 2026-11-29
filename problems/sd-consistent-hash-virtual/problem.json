@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-consistent-hash-virtual",
+  "title": "Consistent Hash Virtual",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "sharding"
+  ],
+  "signature": {
+    "functionName": "virtualNodes",
+    "params": [
+      {
+        "name": "nodes",
+        "type": "int[]"
+      },
+      {
+        "name": "replicas",
+        "type": "int"
+      },
+      {
+        "name": "keyHashes",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

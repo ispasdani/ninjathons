@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-token-bucket-rate",
+  "title": "Token Bucket Rate",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "rate-limiting"
+  ],
+  "signature": {
+    "functionName": "tokenBucket",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "int"
+      },
+      {
+        "name": "refillPerTick",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "ticks",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

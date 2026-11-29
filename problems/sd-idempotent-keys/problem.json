@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-idempotent-keys",
+  "title": "Idempotent Keys",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "reliability"
+  ],
+  "signature": {
+    "functionName": "idempotentApply",
+    "params": [
+      {
+        "name": "keys",
+        "type": "string[]"
+      },
+      {
+        "name": "values",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

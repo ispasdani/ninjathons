@@ -1,0 +1,19 @@
+[
+  {
+    "input": {
+      "budgetMs": 100,
+      "spent": [
+        40,
+        30,
+        40,
+        10
+      ]
+    },
+    "output": [
+      true,
+      true,
+      false,
+      true
+    ]
+  }
+]

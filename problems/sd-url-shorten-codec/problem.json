@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-url-shorten-codec",
+  "title": "Url Shorten Codec",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "encoding",
+    "url"
+  ],
+  "signature": {
+    "functionName": "shortCode",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "string"
+  }
+}

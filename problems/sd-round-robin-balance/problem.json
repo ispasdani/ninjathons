@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-round-robin-balance",
+  "title": "Round Robin Balance",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "load-balancing"
+  ],
+  "signature": {
+    "functionName": "roundRobin",
+    "params": [
+      {
+        "name": "nServers",
+        "type": "int"
+      },
+      {
+        "name": "arrivals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "input": {
+      "limit": 2,
+      "window": 10,
+      "times": [
+        1,
+        2,
+        3,
+        11,
+        12
+      ]
+    },
+    "output": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ]
+  },
+  {
+    "input": {
+      "limit": 1,
+      "window": 5,
+      "times": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    "output": [
+      true,
+      false,
+      true,
+      false
+    ]
+  }
+]

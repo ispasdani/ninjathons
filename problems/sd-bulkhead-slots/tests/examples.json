@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "max": 2,
+      "ops": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "output": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ]
+  }
+]

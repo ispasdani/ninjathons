@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-hot-key-detect",
+  "title": "Hot Key Detect",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "caching",
+    "analytics"
+  ],
+  "signature": {
+    "functionName": "hotKeys",
+    "params": [
+      {
+        "name": "keys",
+        "type": "int[]"
+      },
+      {
+        "name": "threshold",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

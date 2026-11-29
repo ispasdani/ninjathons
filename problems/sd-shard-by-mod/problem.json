@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-shard-by-mod",
+  "title": "Shard By Mod",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "sharding"
+  ],
+  "signature": {
+    "functionName": "shardByMod",
+    "params": [
+      {
+        "name": "shardCount",
+        "type": "int"
+      },
+      {
+        "name": "keys",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

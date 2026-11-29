@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-backpressure-queue",
+  "title": "Backpressure Queue",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "queues",
+    "backpressure"
+  ],
+  "signature": {
+    "functionName": "backpressure",
+    "params": [
+      {
+        "name": "capacity",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

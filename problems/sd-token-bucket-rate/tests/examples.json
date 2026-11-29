@@ -1,0 +1,44 @@
+[
+  {
+    "input": {
+      "capacity": 2,
+      "refillPerTick": 1,
+      "ops": [
+        0,
+        0,
+        0
+      ],
+      "ticks": [
+        0,
+        0,
+        2
+      ]
+    },
+    "output": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "input": {
+      "capacity": 1,
+      "refillPerTick": 1,
+      "ops": [
+        0,
+        0,
+        0
+      ],
+      "ticks": [
+        0,
+        1,
+        2
+      ]
+    },
+    "output": [
+      true,
+      true,
+      true
+    ]
+  }
+]

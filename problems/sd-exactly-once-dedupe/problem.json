@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-exactly-once-dedupe",
+  "title": "Exactly Once Dedupe",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "reliability",
+    "idempotency"
+  ],
+  "signature": {
+    "functionName": "exactlyOnce",
+    "params": [
+      {
+        "name": "batchIds",
+        "type": "string[]"
+      },
+      {
+        "name": "processed",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "timeout": 5,
+      "lastBeat": [
+        10,
+        3,
+        100
+      ],
+      "now": 12
+    },
+    "output": [
+      true,
+      false,
+      true
+    ]
+  },
+  {
+    "input": {
+      "timeout": 1,
+      "lastBeat": [
+        0,
+        1,
+        2
+      ],
+      "now": 3
+    },
+    "output": [
+      false,
+      false,
+      true
+    ]
+  }
+]

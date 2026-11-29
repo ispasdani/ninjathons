@@ -1,0 +1,47 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-ttl-cache-get",
+  "title": "Ttl Cache Get",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "caching"
+  ],
+  "signature": {
+    "functionName": "ttlCache",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "keys",
+        "type": "int[]"
+      },
+      {
+        "name": "values",
+        "type": "int[]"
+      },
+      {
+        "name": "times",
+        "type": "int[]"
+      },
+      {
+        "name": "ttl",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -36,7 +36,7 @@ Copying Index 0 or LeetCode content; new judge modes; electronics simulators; fu
 
 ## Batch 1 — DSA gaps (90)
 
-Status: **in progress**. Classic library problems (no `js-` / `ihc-` / … prefixes). Mix: **30 easy / 40 medium / 20 hard**.
+Status: **done**. Classic library problems (no `js-` / `ihc-` / … prefixes). Mix: **30 easy / 40 medium / 20 hard**.
 
 ### Backtracking (1–20)
 
@@ -165,4 +165,72 @@ Ops encoded as string/int arrays; function returns results of queries.
 | 1d | 51–70 hard | done |
 | 1e | 71–90 polish | done |
 
-Batch 1 complete: **+90** classic DSA problems. Library ≈ **356**. Next: Batches 2–6 to reach **500**.
+Batch 1 complete: **+90** classic DSA problems. Library was ≈ **356**.
+
+---
+
+## Batch 2 — System design as code (45)
+
+Status: **done**. Slug prefix `sd-*`. Function-mode models of load balancing, caching, rate limits, hashing, queues, replication, and related ideas. Tags include `system-design`.
+
+### Load balancing, rate limits, cache (1–10)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 1 | `sd-round-robin-balance` | Round Robin Balance | easy |
+| 2 | `sd-least-connections` | Least Connections | easy |
+| 3 | `sd-token-bucket-rate` | Token Bucket Rate | easy |
+| 4 | `sd-sliding-window-rate` | Sliding Window Rate | easy |
+| 5 | `sd-ttl-cache-get` | TTL Cache Get | easy |
+| 6 | `sd-write-through-cache` | Write Through Cache | medium |
+| 7 | `sd-write-back-flush` | Write Back Flush | medium |
+| 8 | `sd-consistent-hash-ring` | Consistent Hash Ring | medium |
+| 9 | `sd-shard-by-mod` | Shard By Mod | easy |
+| 10 | `sd-consistent-hash-virtual` | Consistent Hash Virtual | medium |
+
+### Queues, messaging, resilience (11–23)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 11 | `sd-message-queue-ack` | Message Queue Ack | easy |
+| 12 | `sd-priority-job-queue` | Priority Job Queue | medium |
+| 13 | `sd-delayed-queue` | Delayed Queue | medium |
+| 14 | `sd-pubsub-fanout` | Pubsub Fanout | easy |
+| 15 | `sd-circuit-breaker` | Circuit Breaker | medium |
+| 16 | `sd-retry-backoff` | Retry Backoff | easy |
+| 17 | `sd-leader-election-votes` | Leader Election Votes | medium |
+| 18 | `sd-heartbeat-liveness` | Heartbeat Liveness | easy |
+| 19 | `sd-load-shed-threshold` | Load Shed Threshold | easy |
+| 20 | `sd-bloom-filter-sim` | Bloom Filter Sim | medium |
+| 21 | `sd-rate-limit-leaky-bucket` | Rate Limit Leaky Bucket | medium |
+| 22 | `sd-request-coalescing` | Request Coalescing | medium |
+| 23 | `sd-idempotent-keys` | Idempotent Keys | easy |
+
+### Replication, IDs, discovery, pools (24–45)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 24 | `sd-replica-quorum-write` | Replica Quorum Write | medium |
+| 25 | `sd-replica-quorum-read` | Replica Quorum Read | medium |
+| 26 | `sd-version-vector-compare` | Version Vector Compare | medium |
+| 27 | `sd-lamport-clock` | Lamport Clock | easy |
+| 28 | `sd-unique-id-snowflake` | Unique Id Snowflake | medium |
+| 29 | `sd-url-shorten-codec` | Url Shorten Codec | easy |
+| 30 | `sd-cdn-cache-key` | CDN Cache Key | easy |
+| 31 | `sd-geo-dns-route` | Geo DNS Route | easy |
+| 32 | `sd-health-check-pool` | Health Check Pool | medium |
+| 33 | `sd-connection-pool-checkout` | Connection Pool Checkout | medium |
+| 34 | `sd-sticky-session-balance` | Sticky Session Balance | medium |
+| 35 | `sd-weighted-round-robin` | Weighted Round Robin | medium |
+| 36 | `sd-backpressure-queue` | Backpressure Queue | medium |
+| 37 | `sd-bulkhead-slots` | Bulkhead Slots | easy |
+| 38 | `sd-timeout-budget` | Timeout Budget | medium |
+| 39 | `sd-service-discovery-map` | Service Discovery Map | easy |
+| 40 | `sd-shard-rebalance-move` | Shard Rebalance Move | medium |
+| 41 | `sd-hot-key-detect` | Hot Key Detect | medium |
+| 42 | `sd-cache-aside-get` | Cache Aside Get | medium |
+| 43 | `sd-event-log-append` | Event Log Append | easy |
+| 44 | `sd-partition-assign` | Partition Assign | medium |
+| 45 | `sd-exactly-once-dedupe` | Exactly Once Dedupe | medium |
+
+Batch 2 complete: **+45**. Library ≈ **401**. Next: Batch 3 (ML/AI as code).

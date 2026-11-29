@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-replica-quorum-write",
+  "title": "Replica Quorum Write",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "replication",
+    "quorum"
+  ],
+  "signature": {
+    "functionName": "quorumWrite",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "ack",
+        "type": "int[]"
+      },
+      {
+        "name": "w",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

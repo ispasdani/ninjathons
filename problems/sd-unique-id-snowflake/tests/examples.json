@@ -1,0 +1,18 @@
+[
+  {
+    "input": {
+      "timestamps": [1701],
+      "machineIds": [7],
+      "sequences": [42]
+    },
+    "output": [1701070042]
+  },
+  {
+    "input": {
+      "timestamps": [1, 2],
+      "machineIds": [3, 4],
+      "sequences": [5, 6]
+    },
+    "output": [1030005, 2040006]
+  }
+]

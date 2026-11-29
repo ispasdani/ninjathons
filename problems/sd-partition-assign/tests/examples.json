@@ -1,0 +1,18 @@
+[
+  {
+    "input": {
+      "nPartitions": 5,
+      "consumerIds": [
+        "c2",
+        "c1"
+      ]
+    },
+    "output": [
+      "c1",
+      "c2",
+      "c1",
+      "c2",
+      "c1"
+    ]
+  }
+]

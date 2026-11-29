@@ -1,0 +1,40 @@
+[
+  {
+    "input": {
+      "failureThreshold": 2,
+      "ops": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "output": [
+      "fail",
+      "fail",
+      "ok",
+      "fail"
+    ]
+  },
+  {
+    "input": {
+      "failureThreshold": 3,
+      "ops": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "output": [
+      "ok",
+      "fail",
+      "fail",
+      "fail",
+      "ok",
+      "fail"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "nodes": [
+        1,
+        2
+      ],
+      "replicas": 2,
+      "keyHashes": [
+        10,
+        500000,
+        999999
+      ]
+    },
+    "output": [
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "input": {
+      "nodes": [
+        5
+      ],
+      "replicas": 3,
+      "keyHashes": [
+        0,
+        100,
+        200
+      ]
+    },
+    "output": [
+      5,
+      5,
+      5
+    ]
+  }
+]

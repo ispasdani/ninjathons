@@ -1,0 +1,19 @@
+[
+  {
+    "input": {
+      "batchIds": [
+        "a",
+        "b",
+        "a",
+        "c"
+      ],
+      "processed": [
+        "b"
+      ]
+    },
+    "output": [
+      "a",
+      "c"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-retry-backoff",
+  "title": "Retry Backoff",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "reliability"
+  ],
+  "signature": {
+    "functionName": "retryBackoff",
+    "params": [
+      {
+        "name": "maxAttempts",
+        "type": "int"
+      },
+      {
+        "name": "baseDelay",
+        "type": "int"
+      },
+      {
+        "name": "successesOnAttempt",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

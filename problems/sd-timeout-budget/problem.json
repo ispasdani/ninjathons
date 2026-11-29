@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-timeout-budget",
+  "title": "Timeout Budget",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "reliability",
+    "timeouts"
+  ],
+  "signature": {
+    "functionName": "timeoutBudget",
+    "params": [
+      {
+        "name": "budgetMs",
+        "type": "int"
+      },
+      {
+        "name": "spent",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

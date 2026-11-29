@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-unique-id-snowflake",
+  "title": "Unique Id Snowflake",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "ids",
+    "encoding"
+  ],
+  "signature": {
+    "functionName": "snowflakeIds",
+    "params": [
+      {
+        "name": "timestamps",
+        "type": "int[]"
+      },
+      {
+        "name": "machineIds",
+        "type": "int[]"
+      },
+      {
+        "name": "sequences",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

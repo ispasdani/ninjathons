@@ -1,0 +1,35 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-request-coalescing",
+  "title": "Request Coalescing",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "caching"
+  ],
+  "signature": {
+    "functionName": "coalesceGets",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "keys",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

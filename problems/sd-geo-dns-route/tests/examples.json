@@ -1,0 +1,18 @@
+[
+  {
+    "input": {
+      "userRegions": [
+        "us",
+        "eu",
+        "ap"
+      ],
+      "userRegion": "us",
+      "latency": [
+        50,
+        40,
+        60
+      ]
+    },
+    "output": "eu"
+  }
+]

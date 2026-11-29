@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-health-check-pool",
+  "title": "Health Check Pool",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "load-balancing",
+    "health"
+  ],
+  "signature": {
+    "functionName": "healthyPool",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "server",
+        "type": "int[]"
+      },
+      {
+        "name": "nServers",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

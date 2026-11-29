@@ -1,0 +1,44 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-cdn-cache-key",
+  "title": "Cdn Cache Key",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "cdn",
+    "caching"
+  ],
+  "signature": {
+    "functionName": "cacheKey",
+    "params": [
+      {
+        "name": "host",
+        "type": "string"
+      },
+      {
+        "name": "path",
+        "type": "string"
+      },
+      {
+        "name": "queryKeys",
+        "type": "string[]"
+      },
+      {
+        "name": "queryVals",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  }
+}

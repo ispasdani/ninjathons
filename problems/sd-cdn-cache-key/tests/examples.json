@@ -1,0 +1,17 @@
+[
+  {
+    "input": {
+      "host": "cdn.example",
+      "path": "/asset.js",
+      "queryKeys": [
+        "b",
+        "a"
+      ],
+      "queryVals": [
+        "2",
+        "1"
+      ]
+    },
+    "output": "cdn.example/asset.js?a=1&b=2"
+  }
+]

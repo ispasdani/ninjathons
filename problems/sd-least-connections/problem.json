@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-least-connections",
+  "title": "Least Connections",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "load-balancing"
+  ],
+  "signature": {
+    "functionName": "leastConnections",
+    "params": [
+      {
+        "name": "nServers",
+        "type": "int"
+      },
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "server",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

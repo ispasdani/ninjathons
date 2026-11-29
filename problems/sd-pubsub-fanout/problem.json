@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-pubsub-fanout",
+  "title": "Pubsub Fanout",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "messaging"
+  ],
+  "signature": {
+    "functionName": "pubsub",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "topic",
+        "type": "string[]"
+      },
+      {
+        "name": "payload",
+        "type": "int[]"
+      },
+      {
+        "name": "subId",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

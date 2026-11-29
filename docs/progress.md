@@ -20,11 +20,15 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 356 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batch 1 done; next Batches 2–6 toward 500).
+Content track: 401 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–2 done; next Batch 3 ML/AI toward 500).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 29 Nov 2026 · Batch 2 system design as code (45)
+- **+45** `sd-*` function problems: load balancing, rate limits, caches, consistent hashing, queues, circuit breaker, quorum, Lamport clocks, pools, discovery, and related designs — original statements, same judge format. Plan slate: [exercise-growth-to-500](notes/exercise-growth-to-500.md#batch-2--system-design-as-code-45).
+- `problems:check` passes for all 45; seeded to Convex **dev**. Library **401**. Next: Batch 3 (ML/AI as code, ~40).
 
 ### 29 Nov 2026 · Exercise growth plan + Batch 1 DSA (90)
 - Plan written: [exercise-growth-to-500](notes/exercise-growth-to-500.md) — 266 → 500 (+234) across six batches (DSA, system design as code, ML/AI as code, security, electronics-lite, web/JS polish). Inspiration only from Index 0 / classic catalogs; original text. No platform redesign.

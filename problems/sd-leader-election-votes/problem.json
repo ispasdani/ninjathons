@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-leader-election-votes",
+  "title": "Leader Election Votes",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "consensus"
+  ],
+  "signature": {
+    "functionName": "leaderVotes",
+    "params": [
+      {
+        "name": "votes",
+        "type": "int[][]"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-priority-job-queue",
+  "title": "Priority Job Queue",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "scheduling"
+  ],
+  "signature": {
+    "functionName": "priorityQueue",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "priority",
+        "type": "int[]"
+      },
+      {
+        "name": "jobId",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

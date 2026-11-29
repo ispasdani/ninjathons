@@ -1,0 +1,43 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-delayed-queue",
+  "title": "Delayed Queue",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "scheduling"
+  ],
+  "signature": {
+    "functionName": "delayedQueue",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "ids",
+        "type": "int[]"
+      },
+      {
+        "name": "readyAt",
+        "type": "int[]"
+      },
+      {
+        "name": "now",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

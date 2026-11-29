@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "capacity": 2,
+      "leakPerTick": 1,
+      "ops": [
+        0,
+        0,
+        0
+      ],
+      "ticks": [
+        0,
+        0,
+        2
+      ]
+    },
+    "output": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "input": {
+      "capacity": 1,
+      "leakPerTick": 2,
+      "ops": [
+        0,
+        0
+      ],
+      "ticks": [
+        0,
+        5
+      ]
+    },
+    "output": [
+      true,
+      true
+    ]
+  }
+]

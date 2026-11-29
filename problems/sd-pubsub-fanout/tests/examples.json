@@ -1,0 +1,53 @@
+[
+  {
+    "input": {
+      "ops": [
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "topic": [
+        "news",
+        "news",
+        "news",
+        "news",
+        "news"
+      ],
+      "payload": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "subId": [
+        1,
+        2,
+        1
+      ]
+    },
+    "output": [
+      2,
+      1
+    ]
+  },
+  {
+    "input": {
+      "ops": [
+        2
+      ],
+      "topic": [
+        "x"
+      ],
+      "payload": [
+        5
+      ],
+      "subId": []
+    },
+    "output": [
+      0
+    ]
+  }
+]

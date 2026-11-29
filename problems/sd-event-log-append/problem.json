@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-event-log-append",
+  "title": "Event Log Append",
+  "difficulty": "easy",
+  "tags": [
+    "system-design",
+    "logging",
+    "storage"
+  ],
+  "signature": {
+    "functionName": "eventLog",
+    "params": [
+      {
+        "name": "ops",
+        "type": "int[]"
+      },
+      {
+        "name": "payloads",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

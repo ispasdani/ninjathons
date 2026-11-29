@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-partition-assign",
+  "title": "Partition Assign",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "messaging",
+    "kafka"
+  ],
+  "signature": {
+    "functionName": "assignPartitions",
+    "params": [
+      {
+        "name": "nPartitions",
+        "type": "int"
+      },
+      {
+        "name": "consumerIds",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

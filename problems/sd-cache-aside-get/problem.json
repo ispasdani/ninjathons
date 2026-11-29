@@ -1,0 +1,47 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sd-cache-aside-get",
+  "title": "Cache Aside Get",
+  "difficulty": "medium",
+  "tags": [
+    "system-design",
+    "caching"
+  ],
+  "signature": {
+    "functionName": "cacheAside",
+    "params": [
+      {
+        "name": "gets",
+        "type": "int[]"
+      },
+      {
+        "name": "cacheKeys",
+        "type": "int[]"
+      },
+      {
+        "name": "cacheVals",
+        "type": "int[]"
+      },
+      {
+        "name": "dbKeys",
+        "type": "int[]"
+      },
+      {
+        "name": "dbVals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

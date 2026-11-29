@@ -1,0 +1,15 @@
+[
+  {
+    "input": {
+      "fromCounts": [
+        8,
+        2
+      ],
+      "toCounts": [
+        5,
+        5
+      ]
+    },
+    "output": 3
+  }
+]
