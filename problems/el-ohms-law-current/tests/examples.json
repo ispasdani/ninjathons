@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "voltsMilli": 5000,
+      "resistanceOhms": 1000
+    },
+    "output": 5
+  },
+  {
+    "input": {
+      "voltsMilli": 3300,
+      "resistanceOhms": 330
+    },
+    "output": 10
+  },
+  {
+    "input": {
+      "voltsMilli": 1,
+      "resistanceOhms": 3
+    },
+    "output": 0
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "name": "sid",
+      "value": "abc",
+      "secure": true,
+      "httpOnly": false
+    },
+    "output": "sid=abc; Secure"
+  },
+  {
+    "input": {
+      "name": "t",
+      "value": "1",
+      "secure": true,
+      "httpOnly": true
+    },
+    "output": "t=1; Secure; HttpOnly"
+  }
+]

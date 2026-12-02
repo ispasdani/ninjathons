@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "vSupplyMilli": 5000,
+      "vLedMilli": 2000,
+      "iLedMilli": 10
+    },
+    "output": 300
+  },
+  {
+    "input": {
+      "vSupplyMilli": 3300,
+      "vLedMilli": 3300,
+      "iLedMilli": 5
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "vSupplyMilli": 5000,
+      "vLedMilli": 1800,
+      "iLedMilli": 0
+    },
+    "output": 0
+  }
+]

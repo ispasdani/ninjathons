@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-range-header-parse",
+  "title": "Parse Bytes Range",
+  "difficulty": "medium",
+  "tags": [
+    "web",
+    "javascript",
+    "http"
+  ],
+  "signature": {
+    "functionName": "parseBytesRange",
+    "params": [
+      {
+        "name": "header",
+        "type": "string"
+      },
+      {
+        "name": "size",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

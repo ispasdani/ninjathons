@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-binary-to-thermometer",
+  "title": "Binary Thermometer Code",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "digital",
+    "thermometer"
+  ],
+  "signature": {
+    "functionName": "thermometerCode",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "width",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

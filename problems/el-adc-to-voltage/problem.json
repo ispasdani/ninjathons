@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-adc-to-voltage",
+  "title": "ADC Code To Millivolts",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "adc",
+    "sensing"
+  ],
+  "signature": {
+    "functionName": "adcToMilliVolts",
+    "params": [
+      {
+        "name": "code",
+        "type": "int"
+      },
+      {
+        "name": "bits",
+        "type": "int"
+      },
+      {
+        "name": "vrefMilli",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

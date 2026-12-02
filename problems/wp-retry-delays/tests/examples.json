@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "attempts": 3,
+      "baseMs": 100
+    },
+    "output": [
+      100,
+      200,
+      400
+    ]
+  },
+  {
+    "input": {
+      "attempts": 0,
+      "baseMs": 50
+    },
+    "output": []
+  }
+]

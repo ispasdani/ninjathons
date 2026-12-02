@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "name": "Content-Type"
+    },
+    "output": "content-type"
+  },
+  {
+    "input": {
+      "name": "X-Request-ID"
+    },
+    "output": "x-request-id"
+  }
+]

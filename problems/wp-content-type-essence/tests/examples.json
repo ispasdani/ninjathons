@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "header": "text/html; charset=utf-8"
+    },
+    "output": "text/html"
+  },
+  {
+    "input": {
+      "header": "  Application/JSON  ; boundary=x"
+    },
+    "output": "application/json"
+  }
+]

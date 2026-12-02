@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "qs": "b=2&a=1"
+    },
+    "output": [
+      "a=1",
+      "b=2"
+    ]
+  },
+  {
+    "input": {
+      "qs": "skip=&=bad&ok=yes"
+    },
+    "output": [
+      "ok=yes",
+      "skip="
+    ]
+  }
+]

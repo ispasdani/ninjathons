@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-truth-table-and",
+  "title": "Logic And Lane",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "digital",
+    "logic"
+  ],
+  "signature": {
+    "functionName": "logicAnd",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "title": "Hello, World!"
+    },
+    "output": "hello-world"
+  },
+  {
+    "input": {
+      "title": "  Foo---Bar  "
+    },
+    "output": "foo-bar"
+  }
+]

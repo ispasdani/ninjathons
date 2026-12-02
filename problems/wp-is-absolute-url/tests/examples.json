@@ -1,0 +1,14 @@
+[
+  {
+    "input": {
+      "url": "https://ex.com/x"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "url": "/relative"
+    },
+    "output": false
+  }
+]

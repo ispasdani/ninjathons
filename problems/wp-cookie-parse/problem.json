@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-cookie-parse",
+  "title": "Parse Cookie Header",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "http"
+  ],
+  "signature": {
+    "functionName": "parseCookie",
+    "params": [
+      {
+        "name": "header",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

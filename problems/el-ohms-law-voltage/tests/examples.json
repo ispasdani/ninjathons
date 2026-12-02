@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "currentMilli": 10,
+      "resistanceOhms": 220
+    },
+    "output": 2200
+  },
+  {
+    "input": {
+      "currentMilli": 0,
+      "resistanceOhms": 470
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "currentMilli": 500,
+      "resistanceOhms": 2
+    },
+    "output": 1000
+  }
+]

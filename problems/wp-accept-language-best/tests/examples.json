@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "header": "fr, en;q=0.8",
+      "available": [
+        "en",
+        "de"
+      ]
+    },
+    "output": "en"
+  },
+  {
+    "input": {
+      "header": "de",
+      "available": [
+        "en"
+      ]
+    },
+    "output": ""
+  }
+]

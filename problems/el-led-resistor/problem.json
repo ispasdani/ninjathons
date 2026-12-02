@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-led-resistor",
+  "title": "LED Ballast Resistor",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "led",
+    "resistor"
+  ],
+  "signature": {
+    "functionName": "ledResistor",
+    "params": [
+      {
+        "name": "vSupplyMilli",
+        "type": "int"
+      },
+      {
+        "name": "vLedMilli",
+        "type": "int"
+      },
+      {
+        "name": "iLedMilli",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

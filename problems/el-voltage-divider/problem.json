@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-voltage-divider",
+  "title": "Voltage Divider Output",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "divider",
+    "voltage"
+  ],
+  "signature": {
+    "functionName": "voltageDivider",
+    "params": [
+      {
+        "name": "vinMilli",
+        "type": "int"
+      },
+      {
+        "name": "r1",
+        "type": "int"
+      },
+      {
+        "name": "r2",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

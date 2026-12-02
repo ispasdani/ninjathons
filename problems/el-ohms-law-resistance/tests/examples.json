@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "voltsMilli": 3300,
+      "currentMilli": 20
+    },
+    "output": 165
+  },
+  {
+    "input": {
+      "voltsMilli": 100,
+      "currentMilli": 3
+    },
+    "output": 33
+  },
+  {
+    "input": {
+      "voltsMilli": 0,
+      "currentMilli": 5
+    },
+    "output": 0
+  }
+]

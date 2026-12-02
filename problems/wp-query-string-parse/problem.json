@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-query-string-parse",
+  "title": "Query String Parse",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "strings"
+  ],
+  "signature": {
+    "functionName": "parseQuery",
+    "params": [
+      {
+        "name": "qs",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

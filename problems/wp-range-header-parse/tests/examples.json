@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "header": "bytes=0-99",
+      "size": 1000
+    },
+    "output": [
+      0,
+      99
+    ]
+  },
+  {
+    "input": {
+      "header": "bytes=-50",
+      "size": 200
+    },
+    "output": [
+      150,
+      199
+    ]
+  }
+]

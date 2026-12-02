@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-rc-time-constant",
+  "title": "RC Time Constant Microseconds",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "rc",
+    "timing"
+  ],
+  "signature": {
+    "functionName": "rcTauMicro",
+    "params": [
+      {
+        "name": "rOhms",
+        "type": "int"
+      },
+      {
+        "name": "cNano",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

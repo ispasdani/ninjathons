@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-query-string-build",
+  "title": "Query String Build",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "strings"
+  ],
+  "signature": {
+    "functionName": "buildQuery",
+    "params": [
+      {
+        "name": "keys",
+        "type": "string[]"
+      },
+      {
+        "name": "values",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  }
+}

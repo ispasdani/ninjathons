@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-paginate-slice",
+  "title": "Paginate Slice",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "arrays"
+  ],
+  "signature": {
+    "functionName": "paginate",
+    "params": [
+      {
+        "name": "items",
+        "type": "int[]"
+      },
+      {
+        "name": "page",
+        "type": "int"
+      },
+      {
+        "name": "pageSize",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

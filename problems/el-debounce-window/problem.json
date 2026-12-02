@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-debounce-window",
+  "title": "Debounce Event Window",
+  "difficulty": "medium",
+  "tags": [
+    "electronics",
+    "embedded",
+    "debounce"
+  ],
+  "signature": {
+    "functionName": "debounce",
+    "params": [
+      {
+        "name": "times",
+        "type": "int[]"
+      },
+      {
+        "name": "window",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

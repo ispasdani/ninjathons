@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "rOhms": 10000,
+      "cNano": 100
+    },
+    "output": 1000
+  },
+  {
+    "input": {
+      "rOhms": 0,
+      "cNano": 470
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "rOhms": 4700,
+      "cNano": 1000
+    },
+    "output": 4700
+  }
+]

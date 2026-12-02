@@ -1,0 +1,44 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-set-cookie-flags",
+  "title": "Set-Cookie Flags",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "http"
+  ],
+  "signature": {
+    "functionName": "setCookieFlags",
+    "params": [
+      {
+        "name": "name",
+        "type": "string"
+      },
+      {
+        "name": "value",
+        "type": "string"
+      },
+      {
+        "name": "secure",
+        "type": "bool"
+      },
+      {
+        "name": "httpOnly",
+        "type": "bool"
+      }
+    ],
+    "returns": "string"
+  }
+}

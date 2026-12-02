@@ -333,3 +333,59 @@ Status: **done**. Slug prefix `sec-*`. Auth, input safety, headers, and teaching
 | 25 | `sec-secure-headers-check` | Secure Headers Check | easy |
 
 Batch 4 complete: **+25**. Library ≈ **466**. Next: Batch 5 (electronics-lite).
+
+---
+
+## Batch 5 — Electronics-lite (15)
+
+Status: **done**. Slug prefix `el-*`. Ohm’s law, passive networks, LED sizing, power/RC, digital logic, debounce, PWM, ADC, thermometer codes. Tags include `electronics`; milli-units (mV, mA, mW) for exact checking.
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 1 | `el-ohms-law-current` | Ohms Law Current | easy |
+| 2 | `el-ohms-law-voltage` | Ohms Law Voltage | easy |
+| 3 | `el-ohms-law-resistance` | Ohms Law Resistance | easy |
+| 4 | `el-voltage-divider` | Voltage Divider Output | easy |
+| 5 | `el-series-resistance` | Series Resistance | easy |
+| 6 | `el-parallel-resistance` | Parallel Resistance | easy |
+| 7 | `el-led-resistor` | LED Ballast Resistor | easy |
+| 8 | `el-power-dissipation` | Power Dissipation Milliwatts | easy |
+| 9 | `el-rc-time-constant` | RC Time Constant Microseconds | easy |
+| 10 | `el-truth-table-and` | Logic And Lane | easy |
+| 11 | `el-truth-table-xor` | Logic Xor Lane | easy |
+| 12 | `el-debounce-window` | Debounce Event Window | medium |
+| 13 | `el-duty-cycle-pwm` | PWM Duty Cycle Milli | easy |
+| 14 | `el-adc-to-voltage` | ADC Code To Millivolts | easy |
+| 15 | `el-binary-to-thermometer` | Binary Thermometer Code | easy |
+
+Batch 5 complete: **+15**. Library was ≈ **481**.
+
+---
+
+## Batch 6 — Web/JS polish (19)
+
+Status: **done**. Slug prefix `wp-*`. HTTP/web utility function problems (query strings, cookies, headers, URLs, pagination) — not HTML/CSS web challenges. Tags include `web` / `javascript` as appropriate.
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 1 | `wp-query-string-parse` | Query String Parse | easy |
+| 2 | `wp-query-string-build` | Query String Build | easy |
+| 3 | `wp-slugify-title` | Slugify Title | easy |
+| 4 | `wp-clamp-number` | Clamp Number | easy |
+| 5 | `wp-deep-merge-shallow` | Deep Merge Shallow | medium |
+| 6 | `wp-unique-by-key` | Unique By Key | medium |
+| 7 | `wp-group-by-key` | Group By Key | medium |
+| 8 | `wp-paginate-slice` | Paginate Slice | easy |
+| 9 | `wp-retry-delays` | Retry Delays | easy |
+| 10 | `wp-etag-weak-match` | ETag Weak Match | easy |
+| 11 | `wp-content-type-essence` | Content Type Essence | easy |
+| 12 | `wp-path-join-url` | Path Join URL | easy |
+| 13 | `wp-cookie-parse` | Cookie Parse | easy |
+| 14 | `wp-set-cookie-flags` | Set Cookie Flags | easy |
+| 15 | `wp-is-absolute-url` | Is Absolute URL | easy |
+| 16 | `wp-normalize-header-name` | Normalize Header Name | easy |
+| 17 | `wp-byte-size-format` | Byte Size Format | easy |
+| 18 | `wp-range-header-parse` | Range Header Parse | medium |
+| 19 | `wp-accept-language-best` | Accept Language Best | medium |
+
+**Growth plan complete:** Batches 1–6 done. Library **500**.

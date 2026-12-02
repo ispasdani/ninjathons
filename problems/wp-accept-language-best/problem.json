@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-accept-language-best",
+  "title": "Best Accept-Language",
+  "difficulty": "medium",
+  "tags": [
+    "web",
+    "javascript",
+    "http"
+  ],
+  "signature": {
+    "functionName": "bestLanguage",
+    "params": [
+      {
+        "name": "header",
+        "type": "string"
+      },
+      {
+        "name": "available",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-retry-delays",
+  "title": "Retry Delays",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "networking"
+  ],
+  "signature": {
+    "functionName": "retryDelays",
+    "params": [
+      {
+        "name": "attempts",
+        "type": "int"
+      },
+      {
+        "name": "baseMs",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

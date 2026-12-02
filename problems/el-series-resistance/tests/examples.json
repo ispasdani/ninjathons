@@ -1,0 +1,28 @@
+[
+  {
+    "input": {
+      "resistors": [
+        100,
+        220,
+        330
+      ]
+    },
+    "output": 650
+  },
+  {
+    "input": {
+      "resistors": []
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "resistors": [
+        0,
+        470,
+        0
+      ]
+    },
+    "output": 470
+  }
+]

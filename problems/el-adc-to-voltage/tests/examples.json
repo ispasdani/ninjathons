@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "code": 512,
+      "bits": 10,
+      "vrefMilli": 3300
+    },
+    "output": 1651
+  },
+  {
+    "input": {
+      "code": 0,
+      "bits": 12,
+      "vrefMilli": 5000
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "code": 15,
+      "bits": 4,
+      "vrefMilli": 1000
+    },
+    "output": 1000
+  }
+]

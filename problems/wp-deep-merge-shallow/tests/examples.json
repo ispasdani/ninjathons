@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "aKeys": [
+        "a",
+        "b"
+      ],
+      "aVals": [
+        1,
+        2
+      ],
+      "bKeys": [
+        "b"
+      ],
+      "bVals": [
+        9
+      ]
+    },
+    "output": [
+      "a:1",
+      "b:9"
+    ]
+  },
+  {
+    "input": {
+      "aKeys": [],
+      "aVals": [],
+      "bKeys": [
+        "x"
+      ],
+      "bVals": [
+        0
+      ]
+    },
+    "output": [
+      "x:0"
+    ]
+  }
+]

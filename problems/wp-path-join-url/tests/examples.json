@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "base": "https://x.com/api/",
+      "rel": "/v1/users"
+    },
+    "output": "https://x.com/api/v1/users"
+  },
+  {
+    "input": {
+      "base": "https://x.com",
+      "rel": "v1"
+    },
+    "output": "https://x.com/v1"
+  }
+]

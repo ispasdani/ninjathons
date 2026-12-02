@@ -20,11 +20,19 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 466 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–4 done; next Batch 5 electronics-lite toward 500).
+Content track: 500 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (**500** reached via Batch 6 `wp-*` web polish).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 2 Dec 2026 · Batch 6 web polish (`wp-*`, 19)
+- **+19** `wp-*` function problems: query strings, slugify, clamp, shallow map merge/group/unique, pagination, retry backoff, ETags, Content-Type/Cookie/Set-Cookie/Range/Accept-Language headers, URL join, absolute URL, header normalization, byte formatting — `languages: all`, `random.Random(20261202)` hidden generators (≥12 tests each). Plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md).
+- `problems:check` passes for all 19. Library **500**. Seeded to Convex **dev** with Batch 5.
+
+### 2 Dec 2026 · Batch 5 electronics-lite (15)
+- **+15** `el-*` function problems: Ohm’s law, dividers, series/parallel resistance, LED ballast, power and RC timing, logic lanes, debounce, PWM duty, ADC scaling, thermometer codes — milli-units and integer exact check, `random.Random(20261202)` generators. Plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md#batch-5--electronics-lite-15).
+- `problems:check` passes for all 15. Seeded to Convex **dev**. Library went **466 → 481**, then Batch 6 to **500**.
 
 ### 2 Dec 2026 · Batch 4 security basics as code (25)
 - **+25** `sec-*` function problems: constant-time compare, password policy/strength, path traversal and filename sanitization, HTML escape, SQL identifier quoting, CORS/CSP, JWT claims, auth header parsing, login rate limits, session rotation, CSRF, redirect and SSRF checks, deterministic hash/HMAC stubs, API scopes, security headers — original statements, `random.Random(20261202)` hidden generators. Plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md).

@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-normalize-header-name",
+  "title": "Normalize Header Name",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "http"
+  ],
+  "signature": {
+    "functionName": "normalizeHeader",
+    "params": [
+      {
+        "name": "name",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  }
+}

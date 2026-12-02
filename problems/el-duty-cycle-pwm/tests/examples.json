@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "highTime": 250,
+      "period": 1000
+    },
+    "output": 2500
+  },
+  {
+    "input": {
+      "highTime": 0,
+      "period": 500
+    },
+    "output": 0
+  },
+  {
+    "input": {
+      "highTime": 1,
+      "period": 3
+    },
+    "output": 3333
+  }
+]

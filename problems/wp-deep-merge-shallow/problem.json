@@ -1,0 +1,44 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-deep-merge-shallow",
+  "title": "Shallow Map Merge",
+  "difficulty": "medium",
+  "tags": [
+    "web",
+    "javascript",
+    "hash-map"
+  ],
+  "signature": {
+    "functionName": "mergeShallow",
+    "params": [
+      {
+        "name": "aKeys",
+        "type": "string[]"
+      },
+      {
+        "name": "aVals",
+        "type": "int[]"
+      },
+      {
+        "name": "bKeys",
+        "type": "string[]"
+      },
+      {
+        "name": "bVals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-slugify-title",
+  "title": "Slugify Title",
+  "difficulty": "easy",
+  "tags": [
+    "web",
+    "javascript",
+    "strings"
+  ],
+  "signature": {
+    "functionName": "slugify",
+    "params": [
+      {
+        "name": "title",
+        "type": "string"
+      }
+    ],
+    "returns": "string"
+  }
+}

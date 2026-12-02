@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "wp-group-by-key",
+  "title": "Group By Key",
+  "difficulty": "medium",
+  "tags": [
+    "web",
+    "javascript",
+    "hash-map"
+  ],
+  "signature": {
+    "functionName": "groupByKey",
+    "params": [
+      {
+        "name": "keys",
+        "type": "string[]"
+      },
+      {
+        "name": "vals",
+        "type": "int[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

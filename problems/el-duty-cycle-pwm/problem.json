@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "el-duty-cycle-pwm",
+  "title": "PWM Duty Cycle Milli",
+  "difficulty": "easy",
+  "tags": [
+    "electronics",
+    "pwm",
+    "duty-cycle"
+  ],
+  "signature": {
+    "functionName": "dutyCycleMilli",
+    "params": [
+      {
+        "name": "highTime",
+        "type": "int"
+      },
+      {
+        "name": "period",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

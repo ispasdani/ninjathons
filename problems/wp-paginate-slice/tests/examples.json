@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "items": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "page": 2,
+      "pageSize": 2
+    },
+    "output": [
+      3,
+      4
+    ]
+  },
+  {
+    "input": {
+      "items": [
+        9
+      ],
+      "page": 3,
+      "pageSize": 1
+    },
+    "output": []
+  }
+]
