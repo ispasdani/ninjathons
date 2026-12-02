@@ -1,0 +1,26 @@
+[
+  {
+    "input": {
+      "exp": 200,
+      "nbf": 100,
+      "now": 150
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "exp": 200,
+      "nbf": 100,
+      "now": 99
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "exp": 200,
+      "nbf": 0,
+      "now": 50
+    },
+    "output": true
+  }
+]

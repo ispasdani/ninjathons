@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "password": "pw",
+      "stored": "346:s"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "password": "wrong",
+      "stored": "466:s"
+    },
+    "output": false
+  }
+]

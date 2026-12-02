@@ -1,0 +1,23 @@
+[
+  {
+    "input": {
+      "a": "token",
+      "b": "token"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "a": "token",
+      "b": "taken"
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "a": "ab",
+      "b": "abc"
+    },
+    "output": false
+  }
+]

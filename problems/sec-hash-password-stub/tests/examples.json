@@ -1,0 +1,18 @@
+[
+  {
+    "input": {
+      "password": "pw",
+      "salt": "s",
+      "rounds": 1
+    },
+    "output": "346:s"
+  },
+  {
+    "input": {
+      "password": "a",
+      "salt": "b",
+      "rounds": 2
+    },
+    "output": "159:b"
+  }
+]

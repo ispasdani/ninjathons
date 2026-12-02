@@ -1,0 +1,35 @@
+[
+  {
+    "input": {
+      "keys": [
+        "sub",
+        "exp",
+        "iat"
+      ],
+      "required": [
+        "sub",
+        "exp"
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "keys": [
+        "sub"
+      ],
+      "required": [
+        "sub",
+        "exp"
+      ]
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "keys": [],
+      "required": []
+    },
+    "output": true
+  }
+]

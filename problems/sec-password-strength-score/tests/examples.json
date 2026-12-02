@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "password": "Aa1!aaaa"
+    },
+    "output": 5
+  },
+  {
+    "input": {
+      "password": "password"
+    },
+    "output": 2
+  },
+  {
+    "input": {
+      "password": ""
+    },
+    "output": 0
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-jwt-claims-exp",
+  "title": "JWT Time Claims",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "jwt",
+    "authentication"
+  ],
+  "signature": {
+    "functionName": "jwtClaimsValid",
+    "params": [
+      {
+        "name": "exp",
+        "type": "int"
+      },
+      {
+        "name": "nbf",
+        "type": "int"
+      },
+      {
+        "name": "now",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-timing-safe-eq-ints",
+  "title": "Timing-Safe Integer Arrays",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "timing",
+    "comparison"
+  ],
+  "signature": {
+    "functionName": "timingSafeEq",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

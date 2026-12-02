@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-ssrf-block-private",
+  "title": "SSRF Private Host Block",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "ssrf",
+    "network"
+  ],
+  "signature": {
+    "functionName": "ssrfHostBlocked",
+    "params": [
+      {
+        "name": "host",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

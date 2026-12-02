@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-basic-auth-parse",
+  "title": "Parse Basic Auth Stub",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "http",
+    "authentication"
+  ],
+  "signature": {
+    "functionName": "parseBasicAuth",
+    "params": [
+      {
+        "name": "header",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

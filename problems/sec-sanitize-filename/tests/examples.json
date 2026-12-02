@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "name": " report.pdf "
+    },
+    "output": "report.pdf"
+  },
+  {
+    "input": {
+      "name": "a/b:c"
+    },
+    "output": "a_b_c"
+  },
+  {
+    "input": {
+      "name": "????"
+    },
+    "output": "____"
+  }
+]

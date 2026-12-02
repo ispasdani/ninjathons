@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-secure-headers-check",
+  "title": "Missing Security Headers",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "http",
+    "headers"
+  ],
+  "signature": {
+    "functionName": "missingSecurityHeaders",
+    "params": [
+      {
+        "name": "present",
+        "type": "string[]"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-path-traversal-reject",
+  "title": "Reject Path Traversal",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "path",
+    "validation"
+  ],
+  "signature": {
+    "functionName": "pathSafe",
+    "params": [
+      {
+        "name": "path",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-constant-time-compare",
+  "title": "Constant-Time String Compare",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "timing",
+    "comparison"
+  ],
+  "signature": {
+    "functionName": "constantTimeCompare",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "name": "b",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

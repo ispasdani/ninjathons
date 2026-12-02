@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "sessionToken": "abc",
+      "formToken": "abc"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "sessionToken": "abc",
+      "formToken": "xyz"
+    },
+    "output": false
+  }
+]

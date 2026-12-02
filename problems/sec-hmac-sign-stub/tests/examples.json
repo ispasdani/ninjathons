@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "message": "hi",
+      "key": "k"
+    },
+    "output": 188
+  },
+  {
+    "input": {
+      "message": "",
+      "key": "k"
+    },
+    "output": 0
+  }
+]

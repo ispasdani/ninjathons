@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "s": "<script>alert(1)</script>"
+    },
+    "output": "&lt;script&gt;alert(1)&lt;/script&gt;"
+  },
+  {
+    "input": {
+      "s": "Tom & Jerry"
+    },
+    "output": "Tom &amp; Jerry"
+  },
+  {
+    "input": {
+      "s": "it's \"fine\""
+    },
+    "output": "it&#39;s &quot;fine&quot;"
+  }
+]

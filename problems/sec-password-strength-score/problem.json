@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-password-strength-score",
+  "title": "Password Strength Score",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "authentication",
+    "metrics"
+  ],
+  "signature": {
+    "functionName": "passwordScore",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}

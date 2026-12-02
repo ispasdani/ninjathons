@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "path": "docs/report.pdf"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "path": "a/../etc/passwd"
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "path": "/etc/passwd"
+    },
+    "output": false
+  }
+]

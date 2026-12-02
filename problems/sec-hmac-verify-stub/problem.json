@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-hmac-verify-stub",
+  "title": "HMAC Verify Stub",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "hmac",
+    "integrity"
+  ],
+  "signature": {
+    "functionName": "hmacVerify",
+    "params": [
+      {
+        "name": "message",
+        "type": "string"
+      },
+      {
+        "name": "key",
+        "type": "string"
+      },
+      {
+        "name": "signature",
+        "type": "int"
+      }
+    ],
+    "returns": "bool"
+  }
+}

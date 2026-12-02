@@ -1,0 +1,27 @@
+[
+  {
+    "input": {
+      "present": [
+        "Content-Security-Policy",
+        "X-Frame-Options"
+      ]
+    },
+    "output": [
+      "Referrer-Policy",
+      "Strict-Transport-Security",
+      "X-Content-Type-Options"
+    ]
+  },
+  {
+    "input": {
+      "present": []
+    },
+    "output": [
+      "Content-Security-Policy",
+      "Referrer-Policy",
+      "Strict-Transport-Security",
+      "X-Content-Type-Options",
+      "X-Frame-Options"
+    ]
+  }
+]

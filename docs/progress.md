@@ -20,11 +20,15 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 441 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–3 done; next Batch 4 security toward 500).
+Content track: 466 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–4 done; next Batch 5 electronics-lite toward 500).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 2 Dec 2026 · Batch 4 security basics as code (25)
+- **+25** `sec-*` function problems: constant-time compare, password policy/strength, path traversal and filename sanitization, HTML escape, SQL identifier quoting, CORS/CSP, JWT claims, auth header parsing, login rate limits, session rotation, CSRF, redirect and SSRF checks, deterministic hash/HMAC stubs, API scopes, security headers — original statements, `random.Random(20261202)` hidden generators. Plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md).
+- `problems:check` passes for all 25; seeded to Convex **dev**. Library **466**. Next: Batch 5 (electronics-lite, ~15).
 
 ### 2 Dec 2026 · Batch 3 ML/AI as code (40)
 - **+40** `ml-*` function problems: classification/regression metrics, splits and scaling, GD/softmax/activations, k-NN, bag-of-words/TF-IDF, entropy/gini, naive Bayes, dropout, ROC-AUC, and related ideas — original statements, milli-scaled ints for exact checking. Slate: [exercise-growth-to-500](notes/exercise-growth-to-500.md#batch-3--mlai-as-code-40).

@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "source": "self",
+      "allowed": [
+        "self",
+        "https://cdn"
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "source": "https://evil",
+      "allowed": [
+        "self"
+      ]
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "source": "data:",
+      "allowed": [
+        "*"
+      ]
+    },
+    "output": true
+  }
+]

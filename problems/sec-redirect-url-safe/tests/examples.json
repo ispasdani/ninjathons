@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "url": "/dashboard",
+      "allowedHosts": [
+        "app.example"
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "url": "//evil.com",
+      "allowedHosts": [
+        "app.example"
+      ]
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "url": "https://app.example/ok",
+      "allowedHosts": [
+        "app.example"
+      ]
+    },
+    "output": true
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "header": "Basic alice:secret"
+    },
+    "output": [
+      "alice",
+      "secret"
+    ]
+  },
+  {
+    "input": {
+      "header": "Basic bob:pass:extra"
+    },
+    "output": [
+      "bob",
+      "pass:extra"
+    ]
+  },
+  {
+    "input": {
+      "header": "Bearer tok"
+    },
+    "output": [
+      "",
+      ""
+    ]
+  }
+]

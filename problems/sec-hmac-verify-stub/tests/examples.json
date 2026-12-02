@@ -1,0 +1,18 @@
+[
+  {
+    "input": {
+      "message": "hi",
+      "key": "k",
+      "signature": 188
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "message": "hi",
+      "key": "k",
+      "signature": 0
+    },
+    "output": false
+  }
+]

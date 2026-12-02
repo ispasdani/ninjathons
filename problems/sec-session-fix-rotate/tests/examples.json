@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "oldTokens": [
+        "a",
+        "b",
+        "c"
+      ],
+      "index": 1,
+      "newToken": "Z"
+    },
+    "output": [
+      "a",
+      "Z",
+      "c"
+    ]
+  },
+  {
+    "input": {
+      "oldTokens": [
+        "solo"
+      ],
+      "index": 5,
+      "newToken": "x"
+    },
+    "output": [
+      "solo"
+    ]
+  }
+]

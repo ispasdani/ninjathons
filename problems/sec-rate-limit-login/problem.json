@@ -1,0 +1,48 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-rate-limit-login",
+  "title": "Login Rate Limit Window",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "rate-limit",
+    "authentication"
+  ],
+  "signature": {
+    "functionName": "loginRateLimit",
+    "params": [
+      {
+        "name": "maxFails",
+        "type": "int"
+      },
+      {
+        "name": "fails",
+        "type": "int[]"
+      },
+      {
+        "name": "lockMinutes",
+        "type": "int"
+      },
+      {
+        "name": "now",
+        "type": "int"
+      },
+      {
+        "name": "lastFailTimes",
+        "type": "int[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

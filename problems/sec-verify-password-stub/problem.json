@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-verify-password-stub",
+  "title": "Verify Password Stub",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "hashing",
+    "authentication"
+  ],
+  "signature": {
+    "functionName": "verifyPassword",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      },
+      {
+        "name": "stored",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

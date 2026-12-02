@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "ident": "users"
+    },
+    "output": "\"users\""
+  },
+  {
+    "input": {
+      "ident": "user_id"
+    },
+    "output": "\"user_id\""
+  },
+  {
+    "input": {
+      "ident": "9lives"
+    },
+    "output": ""
+  }
+]

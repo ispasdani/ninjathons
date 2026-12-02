@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-csp-source-check",
+  "title": "CSP Source Allowed",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "csp",
+    "http"
+  ],
+  "signature": {
+    "functionName": "cspSourceAllowed",
+    "params": [
+      {
+        "name": "source",
+        "type": "string"
+      },
+      {
+        "name": "allowed",
+        "type": "string[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

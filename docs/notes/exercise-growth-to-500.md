@@ -296,4 +296,40 @@ Status: **done**. Slug prefix `ml-*`. Metrics, preprocessing, simple models, NLP
 | 39 | `ml-roc-auc-trap` | ROC AUC Trap | medium |
 | 40 | `ml-top-k-accuracy` | Top K Accuracy | easy |
 
-Batch 3 complete: **+40**. Library ≈ **441**. Next: Batch 4 (security basics as code).
+Batch 3 complete: **+40**. Library was ≈ **441**.
+
+---
+
+## Batch 4 — Security basics as code (25)
+
+Status: **done**. Slug prefix `sec-*`. Auth, input safety, headers, and teaching stubs for hash/HMAC (deterministic, no crypto libraries). Tags include `security`.
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 1 | `sec-constant-time-compare` | Constant Time Compare | easy |
+| 2 | `sec-password-policy` | Password Policy | easy |
+| 3 | `sec-password-strength-score` | Password Strength Score | easy |
+| 4 | `sec-timing-safe-eq-ints` | Timing Safe Eq Ints | easy |
+| 5 | `sec-path-traversal-reject` | Path Traversal Reject | easy |
+| 6 | `sec-sanitize-filename` | Sanitize Filename | easy |
+| 7 | `sec-html-escape` | HTML Escape | easy |
+| 8 | `sec-sql-ident-quote` | SQL Ident Quote | easy |
+| 9 | `sec-cors-origin-allow` | CORS Origin Allow | easy |
+| 10 | `sec-csp-source-check` | CSP Source Check | easy |
+| 11 | `sec-jwt-claims-exp` | JWT Claims Exp | medium |
+| 12 | `sec-jwt-required-claims` | JWT Required Claims | medium |
+| 13 | `sec-bearer-token-parse` | Bearer Token Parse | easy |
+| 14 | `sec-basic-auth-parse` | Basic Auth Parse | medium |
+| 15 | `sec-rate-limit-login` | Rate Limit Login | easy |
+| 16 | `sec-session-token-rotate` | Session Token Rotate | medium |
+| 17 | `sec-csrf-token-match` | CSRF Token Match | easy |
+| 18 | `sec-redirect-url-safe` | Redirect URL Safe | medium |
+| 19 | `sec-ssrf-block-private` | SSRF Block Private | medium |
+| 20 | `sec-hash-password-stub` | Hash Password Stub | medium |
+| 21 | `sec-verify-password-stub` | Verify Password Stub | medium |
+| 22 | `sec-api-key-scope` | API Key Scope | easy |
+| 23 | `sec-hmac-sign-stub` | HMAC Sign Stub | medium |
+| 24 | `sec-hmac-verify-stub` | HMAC Verify Stub | medium |
+| 25 | `sec-secure-headers-check` | Secure Headers Check | easy |
+
+Batch 4 complete: **+25**. Library ≈ **466**. Next: Batch 5 (electronics-lite).

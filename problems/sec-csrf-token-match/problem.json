@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-csrf-token-match",
+  "title": "CSRF Token Match",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "csrf",
+    "web"
+  ],
+  "signature": {
+    "functionName": "csrfMatch",
+    "params": [
+      {
+        "name": "sessionToken",
+        "type": "string"
+      },
+      {
+        "name": "formToken",
+        "type": "string"
+      }
+    ],
+    "returns": "bool"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-session-fix-rotate",
+  "title": "Rotate Session Token",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "session",
+    "fixation"
+  ],
+  "signature": {
+    "functionName": "rotateToken",
+    "params": [
+      {
+        "name": "oldTokens",
+        "type": "string[]"
+      },
+      {
+        "name": "index",
+        "type": "int"
+      },
+      {
+        "name": "newToken",
+        "type": "string"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "input": {
+      "maxFails": 3,
+      "fails": [
+        1,
+        1
+      ],
+      "lockMinutes": 10,
+      "now": 100,
+      "lastFailTimes": [
+        95,
+        98
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "maxFails": 2,
+      "fails": [
+        1,
+        1
+      ],
+      "lockMinutes": 10,
+      "now": 100,
+      "lastFailTimes": [
+        80,
+        85
+      ]
+    },
+    "output": true
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "scopes": [
+        "read",
+        "write"
+      ],
+      "needed": "read"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "scopes": [
+        "read"
+      ],
+      "needed": "delete"
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "scopes": [
+        "*"
+      ],
+      "needed": "admin"
+    },
+    "output": true
+  }
+]

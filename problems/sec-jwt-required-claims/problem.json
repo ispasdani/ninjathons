@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-jwt-required-claims",
+  "title": "JWT Required Claims",
+  "difficulty": "medium",
+  "tags": [
+    "security",
+    "jwt",
+    "validation"
+  ],
+  "signature": {
+    "functionName": "hasRequiredClaims",
+    "params": [
+      {
+        "name": "keys",
+        "type": "string[]"
+      },
+      {
+        "name": "required",
+        "type": "string[]"
+      }
+    ],
+    "returns": "bool"
+  }
+}

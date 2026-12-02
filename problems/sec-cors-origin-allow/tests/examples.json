@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "origin": "https://app.example",
+      "allowed": [
+        "https://app.example"
+      ]
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "origin": "https://evil.com",
+      "allowed": [
+        "https://app.example"
+      ]
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "origin": "https://any",
+      "allowed": [
+        "*"
+      ]
+    },
+    "output": true
+  }
+]

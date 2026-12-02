@@ -1,0 +1,20 @@
+[
+  {
+    "input": {
+      "header": "Bearer abc123"
+    },
+    "output": "abc123"
+  },
+  {
+    "input": {
+      "header": "bearer abc123"
+    },
+    "output": ""
+  },
+  {
+    "input": {
+      "header": "Basic dXNlcjpwYXNz"
+    },
+    "output": ""
+  }
+]

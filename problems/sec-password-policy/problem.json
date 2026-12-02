@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "sec-password-policy",
+  "title": "Password Policy Checks",
+  "difficulty": "easy",
+  "tags": [
+    "security",
+    "authentication",
+    "validation"
+  ],
+  "signature": {
+    "functionName": "passwordPolicy",
+    "params": [
+      {
+        "name": "password",
+        "type": "string"
+      },
+      {
+        "name": "minLen",
+        "type": "int"
+      }
+    ],
+    "returns": "bool[]"
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "password": "Aa1!",
+      "minLen": 4
+    },
+    "output": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "input": {
+      "password": "short",
+      "minLen": 8
+    },
+    "output": [
+      false,
+      true,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "input": {
+      "password": "NoDigitsHere!",
+      "minLen": 5
+    },
+    "output": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ]
+  }
+]
