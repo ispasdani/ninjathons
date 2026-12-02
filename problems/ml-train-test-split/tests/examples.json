@@ -1,0 +1,21 @@
+[
+  {
+    "input": {
+      "n": 5,
+      "testRatioMilli": 4000,
+      "seed": 1
+    },
+    "output": [
+      2,
+      4
+    ]
+  },
+  {
+    "input": {
+      "n": 1,
+      "testRatioMilli": 5000,
+      "seed": 42
+    },
+    "output": []
+  }
+]

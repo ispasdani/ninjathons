@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "n": 3,
+      "keepMilli": 5000,
+      "seed": 1
+    },
+    "output": [
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "input": {
+      "n": 0,
+      "keepMilli": 0,
+      "seed": 0
+    },
+    "output": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "input": {
+      "probsMilli": [
+        1000,
+        9000
+      ],
+      "classIndex": 0
+    },
+    "output": 2303
+  },
+  {
+    "input": {
+      "probsMilli": [
+        5000,
+        5000
+      ],
+      "classIndex": 1
+    },
+    "output": 694
+  }
+]

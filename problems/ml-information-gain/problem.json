@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-information-gain",
+  "title": "Information Gain",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "decision-trees",
+    "information-theory"
+  ],
+  "signature": {
+    "functionName": "informationGain",
+    "params": [
+      {
+        "name": "parent",
+        "type": "int[]"
+      },
+      {
+        "name": "left",
+        "type": "int[]"
+      },
+      {
+        "name": "right",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

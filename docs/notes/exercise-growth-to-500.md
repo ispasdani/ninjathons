@@ -233,4 +233,67 @@ Status: **done**. Slug prefix `sd-*`. Function-mode models of load balancing, ca
 | 44 | `sd-partition-assign` | Partition Assign | medium |
 | 45 | `sd-exactly-once-dedupe` | Exactly Once Dedupe | medium |
 
-Batch 2 complete: **+45**. Library ≈ **401**. Next: Batch 3 (ML/AI as code).
+Batch 2 complete: **+45**. Library was ≈ **401**.
+
+---
+
+## Batch 3 — ML/AI as code (40)
+
+Status: **done**. Slug prefix `ml-*`. Metrics, preprocessing, simple models, NLP bits, and tree/ensemble basics as pure functions (mostly milli-scaled ints for exact checking). Tags include `ml`.
+
+### Metrics and prep (1–13)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 1 | `ml-accuracy-score` | Accuracy Score | easy |
+| 2 | `ml-precision-recall` | Precision Recall | easy |
+| 3 | `ml-f1-score` | F1 Score | easy |
+| 4 | `ml-confusion-matrix` | Confusion Matrix | easy |
+| 5 | `ml-mse-mae` | MSE MAE | easy |
+| 6 | `ml-rmse-score` | RMSE Score | easy |
+| 7 | `ml-r2-score` | R2 Score | medium |
+| 8 | `ml-train-test-split` | Train Test Split | easy |
+| 9 | `ml-kfold-indices` | KFold Indices | medium |
+| 10 | `ml-standardize-zscore` | Standardize ZScore | medium |
+| 11 | `ml-min-max-scale` | Min Max Scale | easy |
+| 12 | `ml-one-hot-encode` | One Hot Encode | easy |
+| 13 | `ml-label-encode` | Label Encode | easy |
+
+### Models and activations (14–24)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 14 | `ml-gradient-descent-step` | Gradient Descent Step | easy |
+| 15 | `ml-softmax-probs` | Softmax Probs | medium |
+| 16 | `ml-cross-entropy-loss` | Cross Entropy Loss | medium |
+| 17 | `ml-sigmoid-logit` | Sigmoid Logit | easy |
+| 18 | `ml-relu-activation` | ReLU Activation | easy |
+| 19 | `ml-cosine-similarity` | Cosine Similarity | medium |
+| 20 | `ml-euclidean-distance` | Euclidean Distance | easy |
+| 21 | `ml-knn-vote` | KNN Vote | medium |
+| 22 | `ml-knn-regress` | KNN Regress | medium |
+| 23 | `ml-linear-predict` | Linear Predict | easy |
+| 24 | `ml-perceptron-update` | Perceptron Update | medium |
+
+### NLP, trees, training utils (25–40)
+
+| # | slug | title | difficulty |
+|---|---|---|---|
+| 25 | `ml-bag-of-words` | Bag Of Words | easy |
+| 26 | `ml-tf-idf-vector` | TF-IDF Vector | medium |
+| 27 | `ml-ngram-counts` | Ngram Counts | easy |
+| 28 | `ml-tokenize-simple` | Tokenize Simple | easy |
+| 29 | `ml-edit-distance-align` | Edit Distance Align | medium |
+| 30 | `ml-variance-explain` | Variance Explain | easy |
+| 31 | `ml-entropy-bits` | Entropy Bits | medium |
+| 32 | `ml-gini-impurity` | Gini Impurity | easy |
+| 33 | `ml-information-gain` | Information Gain | medium |
+| 34 | `ml-decision-stump` | Decision Stump | medium |
+| 35 | `ml-naive-bayes-log` | Naive Bayes Log | medium |
+| 36 | `ml-batch-norm-1d` | Batch Norm 1D | medium |
+| 37 | `ml-dropout-mask` | Dropout Mask | easy |
+| 38 | `ml-moving-average-smooth` | Moving Average Smooth | easy |
+| 39 | `ml-roc-auc-trap` | ROC AUC Trap | medium |
+| 40 | `ml-top-k-accuracy` | Top K Accuracy | easy |
+
+Batch 3 complete: **+40**. Library ≈ **441**. Next: Batch 4 (security basics as code).

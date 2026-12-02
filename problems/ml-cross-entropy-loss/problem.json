@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-cross-entropy-loss",
+  "title": "Cross Entropy Loss",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "loss",
+    "classification"
+  ],
+  "signature": {
+    "functionName": "crossEntropy",
+    "params": [
+      {
+        "name": "probsMilli",
+        "type": "int[]"
+      },
+      {
+        "name": "classIndex",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-precision-recall",
+  "title": "Precision and Recall",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "metrics",
+    "binary-classification"
+  ],
+  "signature": {
+    "functionName": "precisionRecall",
+    "params": [
+      {
+        "name": "yTrue",
+        "type": "int[]"
+      },
+      {
+        "name": "yPred",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

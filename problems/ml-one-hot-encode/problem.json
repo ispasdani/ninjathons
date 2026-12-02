@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-one-hot-encode",
+  "title": "One Hot Encode",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "preprocessing",
+    "encoding"
+  ],
+  "signature": {
+    "functionName": "oneHotEncode",
+    "params": [
+      {
+        "name": "labels",
+        "type": "int[]"
+      },
+      {
+        "name": "nClasses",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

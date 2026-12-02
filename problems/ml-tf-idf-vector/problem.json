@@ -1,0 +1,44 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-tf-idf-vector",
+  "title": "TF-IDF Vector",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "nlp",
+    "tfidf"
+  ],
+  "signature": {
+    "functionName": "tfIdf",
+    "params": [
+      {
+        "name": "docTokens",
+        "type": "string[]"
+      },
+      {
+        "name": "df",
+        "type": "int[]"
+      },
+      {
+        "name": "nDocs",
+        "type": "int"
+      },
+      {
+        "name": "vocab",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

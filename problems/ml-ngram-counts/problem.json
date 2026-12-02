@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-ngram-counts",
+  "title": "N Gram Counts",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "nlp",
+    "ngrams"
+  ],
+  "signature": {
+    "functionName": "ngramCounts",
+    "params": [
+      {
+        "name": "tokens",
+        "type": "string[]"
+      },
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returns": "string[]"
+  }
+}

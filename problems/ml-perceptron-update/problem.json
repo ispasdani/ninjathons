@@ -1,0 +1,47 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-perceptron-update",
+  "title": "Perceptron Update",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "perceptron"
+  ],
+  "signature": {
+    "functionName": "perceptronUpdate",
+    "params": [
+      {
+        "name": "w",
+        "type": "int[]"
+      },
+      {
+        "name": "bias",
+        "type": "int"
+      },
+      {
+        "name": "x",
+        "type": "int[]"
+      },
+      {
+        "name": "y",
+        "type": "int"
+      },
+      {
+        "name": "lr",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

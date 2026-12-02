@@ -1,0 +1,44 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-knn-vote",
+  "title": "KNN Classifier Vote",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "knn",
+    "classification"
+  ],
+  "signature": {
+    "functionName": "knnVote",
+    "params": [
+      {
+        "name": "trainX",
+        "type": "int[][]"
+      },
+      {
+        "name": "trainY",
+        "type": "int[]"
+      },
+      {
+        "name": "query",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "input": {
+      "docTokens": [
+        "cat",
+        "cat"
+      ],
+      "df": [
+        2,
+        1
+      ],
+      "nDocs": 10,
+      "vocab": [
+        "cat",
+        "dog"
+      ]
+    },
+    "output": [
+      4598,
+      0
+    ]
+  },
+  {
+    "input": {
+      "docTokens": [],
+      "df": [
+        0,
+        0
+      ],
+      "nDocs": 5,
+      "vocab": [
+        "a",
+        "b"
+      ]
+    },
+    "output": [
+      0,
+      0
+    ]
+  }
+]

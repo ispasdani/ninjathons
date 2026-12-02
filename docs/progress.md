@@ -20,11 +20,15 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 401 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–2 done; next Batch 3 ML/AI toward 500).
+Content track: 441 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (Batches 1–3 done; next Batch 4 security toward 500).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 2 Dec 2026 · Batch 3 ML/AI as code (40)
+- **+40** `ml-*` function problems: classification/regression metrics, splits and scaling, GD/softmax/activations, k-NN, bag-of-words/TF-IDF, entropy/gini, naive Bayes, dropout, ROC-AUC, and related ideas — original statements, milli-scaled ints for exact checking. Slate: [exercise-growth-to-500](notes/exercise-growth-to-500.md#batch-3--mlai-as-code-40).
+- `problems:check` passes for all 40; seeded to Convex **dev**. Library **441**. Next: Batch 4 (security basics, ~25).
 
 ### 29 Nov 2026 · Batch 2 system design as code (45)
 - **+45** `sd-*` function problems: load balancing, rate limits, caches, consistent hashing, queues, circuit breaker, quorum, Lamport clocks, pools, discovery, and related designs — original statements, same judge format. Plan slate: [exercise-growth-to-500](notes/exercise-growth-to-500.md#batch-2--system-design-as-code-45).

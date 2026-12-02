@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-f1-score",
+  "title": "F1 Score",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "metrics",
+    "binary-classification"
+  ],
+  "signature": {
+    "functionName": "f1Score",
+    "params": [
+      {
+        "name": "yTrue",
+        "type": "int[]"
+      },
+      {
+        "name": "yPred",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

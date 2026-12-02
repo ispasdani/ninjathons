@@ -1,0 +1,39 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-linear-predict",
+  "title": "Linear Prediction",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "linear-model"
+  ],
+  "signature": {
+    "functionName": "linearPredict",
+    "params": [
+      {
+        "name": "w",
+        "type": "int[]"
+      },
+      {
+        "name": "bias",
+        "type": "int"
+      },
+      {
+        "name": "x",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

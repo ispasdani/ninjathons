@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-accuracy-score",
+  "title": "Accuracy Score",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "metrics",
+    "classification"
+  ],
+  "signature": {
+    "functionName": "accuracyScore",
+    "params": [
+      {
+        "name": "yTrue",
+        "type": "int[]"
+      },
+      {
+        "name": "yPred",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

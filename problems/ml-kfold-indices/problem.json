@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-kfold-indices",
+  "title": "K Fold Validation Indices",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "preprocessing",
+    "cross-validation"
+  ],
+  "signature": {
+    "functionName": "kFoldIndices",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      },
+      {
+        "name": "fold",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

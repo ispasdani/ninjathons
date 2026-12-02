@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-euclidean-distance",
+  "title": "Euclidean Distance",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "distance",
+    "vectors"
+  ],
+  "signature": {
+    "functionName": "euclideanDistance",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

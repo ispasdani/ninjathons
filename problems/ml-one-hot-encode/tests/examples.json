@@ -1,0 +1,31 @@
+[
+  {
+    "input": {
+      "labels": [
+        0,
+        2
+      ],
+      "nClasses": 3
+    },
+    "output": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "input": {
+      "labels": [
+        1
+      ],
+      "nClasses": 2
+    },
+    "output": [
+      0,
+      1
+    ]
+  }
+]

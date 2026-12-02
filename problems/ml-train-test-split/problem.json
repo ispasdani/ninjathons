@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-train-test-split",
+  "title": "Train Test Split Indices",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "preprocessing",
+    "random"
+  ],
+  "signature": {
+    "functionName": "trainTestSplit",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "testRatioMilli",
+        "type": "int"
+      },
+      {
+        "name": "seed",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

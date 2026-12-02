@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-relu-activation",
+  "title": "ReLU Activation",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "activation"
+  ],
+  "signature": {
+    "functionName": "relu",
+    "params": [
+      {
+        "name": "xs",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

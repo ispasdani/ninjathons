@@ -1,0 +1,19 @@
+[
+  {
+    "input": {
+      "text": "Hello, World!"
+    },
+    "output": [
+      "hello",
+      "world"
+    ]
+  },
+  {
+    "input": {
+      "text": "NoLetters123"
+    },
+    "output": [
+      "noletters"
+    ]
+  }
+]

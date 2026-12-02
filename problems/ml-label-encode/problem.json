@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-label-encode",
+  "title": "Label Encode",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "preprocessing",
+    "encoding"
+  ],
+  "signature": {
+    "functionName": "labelEncode",
+    "params": [
+      {
+        "name": "items",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

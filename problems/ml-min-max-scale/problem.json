@@ -1,0 +1,32 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-min-max-scale",
+  "title": "Min Max Scale",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "preprocessing",
+    "normalization"
+  ],
+  "signature": {
+    "functionName": "minMaxScale",
+    "params": [
+      {
+        "name": "xs",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-dropout-mask",
+  "title": "Dropout Mask",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "regularization",
+    "random"
+  ],
+  "signature": {
+    "functionName": "dropoutMask",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      },
+      {
+        "name": "keepMilli",
+        "type": "int"
+      },
+      {
+        "name": "seed",
+        "type": "int"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

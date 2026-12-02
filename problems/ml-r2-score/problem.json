@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-r2-score",
+  "title": "R Squared Score",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "regression",
+    "metrics"
+  ],
+  "signature": {
+    "functionName": "r2Score",
+    "params": [
+      {
+        "name": "yTrue",
+        "type": "int[]"
+      },
+      {
+        "name": "yPred",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

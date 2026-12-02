@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-sigmoid-logit",
+  "title": "Sigmoid Activation",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "activation"
+  ],
+  "signature": {
+    "functionName": "sigmoid",
+    "params": [
+      {
+        "name": "x",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

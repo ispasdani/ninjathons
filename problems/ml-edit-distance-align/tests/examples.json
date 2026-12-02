@@ -1,0 +1,16 @@
+[
+  {
+    "input": {
+      "a": "kitten",
+      "b": "sitting"
+    },
+    "output": 3
+  },
+  {
+    "input": {
+      "a": "",
+      "b": "abc"
+    },
+    "output": 3
+  }
+]

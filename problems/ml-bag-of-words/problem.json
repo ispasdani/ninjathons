@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-bag-of-words",
+  "title": "Bag of Words",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "nlp",
+    "features"
+  ],
+  "signature": {
+    "functionName": "bagOfWords",
+    "params": [
+      {
+        "name": "tokens",
+        "type": "string[]"
+      },
+      {
+        "name": "vocab",
+        "type": "string[]"
+      }
+    ],
+    "returns": "int[]"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-variance-explain",
+  "title": "Population Variance",
+  "difficulty": "easy",
+  "tags": [
+    "ml",
+    "statistics"
+  ],
+  "signature": {
+    "functionName": "populationVariance",
+    "params": [
+      {
+        "name": "xs",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

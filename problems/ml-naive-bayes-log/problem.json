@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-naive-bayes-log",
+  "title": "Naive Bayes Log Score",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "naive-bayes",
+    "classification"
+  ],
+  "signature": {
+    "functionName": "naiveBayesPredict",
+    "params": [
+      {
+        "name": "logPriors",
+        "type": "int[]"
+      },
+      {
+        "name": "logLikelihoods",
+        "type": "int[][]"
+      },
+      {
+        "name": "features",
+        "type": "int[]"
+      }
+    ],
+    "returns": "int"
+  }
+}

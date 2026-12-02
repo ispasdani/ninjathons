@@ -1,0 +1,40 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-decision-stump",
+  "title": "Decision Stump Accuracy",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "decision-trees",
+    "metrics"
+  ],
+  "signature": {
+    "functionName": "stumpAccuracy",
+    "params": [
+      {
+        "name": "xs",
+        "type": "int[]"
+      },
+      {
+        "name": "ys",
+        "type": "int[]"
+      },
+      {
+        "name": "threshold",
+        "type": "int"
+      }
+    ],
+    "returns": "int"
+  }
+}

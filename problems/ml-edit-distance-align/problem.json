@@ -1,0 +1,36 @@
+{
+  "checker": {
+    "kind": "exact"
+  },
+  "limits": {
+    "timeMs": 1000,
+    "memoryMb": 256
+  },
+  "languages": "all",
+  "pool": "practice",
+  "status": "beta",
+  "version": 1,
+  "mode": "function",
+  "slug": "ml-edit-distance-align",
+  "title": "Edit Distance",
+  "difficulty": "medium",
+  "tags": [
+    "ml",
+    "strings",
+    "dynamic-programming"
+  ],
+  "signature": {
+    "functionName": "levenshtein",
+    "params": [
+      {
+        "name": "a",
+        "type": "string"
+      },
+      {
+        "name": "b",
+        "type": "string"
+      }
+    ],
+    "returns": "int"
+  }
+}
