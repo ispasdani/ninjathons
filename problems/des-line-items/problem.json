@@ -1,0 +1,15 @@
+{
+  "slug": "des-line-items",
+  "title": "Lines belong to an order",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,12 @@
+Table users {
+  id integer [pk]
+  email text [unique, not null]
+}
+
+Table profiles {
+  id integer [pk]
+  user_id integer [not null]
+  display_name text [not null]
+}
+
+Ref: profiles.user_id > users.id [delete: cascade]

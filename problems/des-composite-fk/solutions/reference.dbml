@@ -1,0 +1,16 @@
+Table cities {
+  country_code text [not null]
+  name text [not null]
+  indexes {
+    (country_code, name) [pk]
+  }
+}
+
+Table venues {
+  id integer [pk]
+  country_code text [not null]
+  city_name text [not null]
+  name text [not null]
+}
+
+Ref: venues.(country_code, city_name) > cities.(country_code, name) [delete: restrict]

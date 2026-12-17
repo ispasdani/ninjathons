@@ -1,0 +1,9 @@
+{
+  "title": "Enums and lookups",
+  "summary": "A closed list, or a table the list can grow in.",
+  "tutorial": false,
+  "exercises": [
+    "des-status-enum",
+    "des-status-lookup"
+  ]
+}

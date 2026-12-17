@@ -20,11 +20,15 @@ Where the build stands against the phases in the roadmap (Build order) and [deci
 | 9 | Ninjathons | Done | 12 Oct 2026 | 12 Oct 2026 |
 | 10 | Closed beta and launch | Not started | | |
 
-Content track: 500 problems (53 of them HTML and CSS), 20 of ~20 tutorials, 9 roadmaps (3 core, 6 web development), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (**500** reached via Batch 6 `wp-*` web polish).
+Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of ~20 tutorials, 10 roadmaps (3 core, 6 web development, Database design), 6 of 6 weekly sets, 2 blog posts. Growth plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md) (**500** reached via Batch 6 `wp-*` web polish).
 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 17 Dec 2026 · Database design roadmap
+- A tenth roadmap, Database design (badge: Schema architect): 5 modules, 16 lessons, 32 `des-*` schema problems. The player writes DBML, or Postgres in the last module, and the same parser draws the diagram beside the editor. Early problems show the target picture. Briefs (split an order, a shop, monthly sales) keep it hidden and grade on the server. Practice only, with the other roadmaps unchanged. Querying stays on Databases.
+- `problems:check` passes for all 32. Learn check: 232 lessons, 10 roadmaps. Typecheck passes. Seeded to Convex dev. In the browser, the first lesson draws the diagram, the roadmap lists all five modules, and the library Schema filter shows the 32 problems. The solve page requires a sign-in, so Run and Submit were not exercised there.
 
 ### 2 Dec 2026 · Batch 6 web polish (`wp-*`, 19)
 - **+19** `wp-*` function problems: query strings, slugify, clamp, shallow map merge/group/unique, pagination, retry backoff, ETags, Content-Type/Cookie/Set-Cookie/Range/Accept-Language headers, URL join, absolute URL, header normalization, byte formatting — `languages: all`, `random.Random(20261202)` hidden generators (≥12 tests each). Plan: [exercise-growth-to-500](notes/exercise-growth-to-500.md).

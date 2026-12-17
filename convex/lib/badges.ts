@@ -36,6 +36,7 @@ export const ROADMAP_BADGES = [
   { slug: "react", title: "React", name: "Component builder" },
   { slug: "databases", title: "Databases", name: "Query master" },
   { slug: "nodejs", title: "NodeJS", name: "Back-end ninja" },
+  { slug: "database-design", title: "Database design", name: "Schema architect" },
 ];
 
 const languages = Object.keys(LANGUAGES) as Language[];

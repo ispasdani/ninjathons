@@ -1,0 +1,19 @@
+Table authors {
+  id integer [pk]
+  name text [not null]
+}
+
+Table books {
+  id integer [pk]
+  title text [not null]
+  author_id integer [not null]
+}
+
+Table reviews {
+  id integer [pk]
+  book_id integer [not null]
+  body text [not null]
+}
+
+Ref: books.author_id > authors.id [delete: cascade]
+Ref: reviews.book_id > books.id [delete: cascade]

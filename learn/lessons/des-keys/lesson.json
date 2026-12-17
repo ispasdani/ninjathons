@@ -1,0 +1,9 @@
+{
+  "title": "Primary keys and unique",
+  "summary": "One column that identifies the row, and other columns that merely can't repeat.",
+  "tutorial": false,
+  "exercises": [
+    "des-primary-key",
+    "des-unique"
+  ]
+}

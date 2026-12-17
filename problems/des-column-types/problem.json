@@ -1,0 +1,15 @@
+{
+  "slug": "des-column-types",
+  "title": "Column types",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

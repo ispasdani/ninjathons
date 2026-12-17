@@ -1,0 +1,1 @@
+Match the target diagram. Customers place orders, orders have lines, a line points at a product, and a shipment belongs to an order. Follow each delete rule on the diagram: restrict where a row must keep its parent, cascade where the child only makes sense with the parent.

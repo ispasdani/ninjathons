@@ -1,0 +1,34 @@
+Table products {
+  id integer [pk]
+  name text [not null]
+}
+
+Table stock {
+  id integer [pk]
+  product_id integer [not null]
+  on_hand integer [not null]
+}
+
+Table orders {
+  id integer [pk]
+}
+
+Table order_lines {
+  id integer [pk]
+  order_id integer [not null]
+  product_id integer [not null]
+}
+
+Ref: stock.product_id > products.id [delete: cascade]
+Ref: order_lines.order_id > orders.id [delete: cascade]
+Ref: order_lines.product_id > products.id [delete: restrict]
+
+TableGroup warehouse {
+  products
+  stock
+}
+
+TableGroup sales {
+  orders
+  order_lines
+}

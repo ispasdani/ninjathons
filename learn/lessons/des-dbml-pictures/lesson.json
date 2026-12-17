@@ -1,0 +1,9 @@
+{
+  "title": "From a picture, from a brief",
+  "summary": "The diagram and the text are the same schema.",
+  "tutorial": false,
+  "exercises": [
+    "des-clinic-dbml",
+    "des-shop-dbml"
+  ]
+}

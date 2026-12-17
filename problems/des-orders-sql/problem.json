@@ -1,0 +1,15 @@
+{
+  "slug": "des-orders-sql",
+  "title": "Orders in Postgres",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "sql"
+  ],
+  "mode": "schema",
+  "edit": "sql",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "des-a-table",
+  "title": "A customers table",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

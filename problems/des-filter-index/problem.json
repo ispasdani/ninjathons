@@ -1,0 +1,15 @@
+{
+  "slug": "des-filter-index",
+  "title": "An index for a lookup",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

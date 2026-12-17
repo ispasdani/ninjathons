@@ -1,0 +1,6 @@
+Table contacts {
+  id integer [pk]
+  name text [not null]
+  phone text [not null]
+  notes text
+}

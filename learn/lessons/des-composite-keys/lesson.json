@@ -1,0 +1,9 @@
+{
+  "title": "Composite keys",
+  "summary": "Two columns that identify a row, or point at one, together.",
+  "tutorial": false,
+  "exercises": [
+    "des-composite-pk",
+    "des-composite-fk"
+  ]
+}

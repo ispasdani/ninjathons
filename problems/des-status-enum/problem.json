@@ -1,0 +1,15 @@
+{
+  "slug": "des-status-enum",
+  "title": "A status enum",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "des-composite-pk",
+  "title": "A key of two columns",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

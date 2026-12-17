@@ -178,3 +178,15 @@ Six more roadmaps, orders 4 to 9, covering the same topics as a full-stack JavaS
 | 5. Authentication | `node-sessions`, `node-passport`, `node-password-hashing`, `node-security-config`, `node-project-members-only` |
 | 6. APIs | `node-rest`, `node-cors`, `node-jwt`, `node-project-blog-api`, `node-project-photo-tagging` |
 | 7. Testing and capstones | `node-testing-routes`, `node-testing-databases`, `node-project-messaging-app`, `node-project-social-network` |
+
+## Roadmap 10: Database design (badge: Schema architect) — 17 Dec 2026
+
+Designing the tables the Databases roadmap queries. Exercises are schema problems (`des-*`): DBML or a Postgres subset, graded by comparing the parsed model, with a diagram drawn from that same model. The first modules show the target diagram. Later ones hide it and grade a brief. Practice only, like HTML and CSS. Querying stays on roadmap 8.
+
+| Module | Lessons |
+|---|---|
+| 1. Tables and keys (free) | `des-tables`, `des-nulls-and-defaults`, `des-keys` |
+| 2. Relationships | `des-belongs-to`, `des-one-and-many`, `des-delete-rules` |
+| 3. Grain | `des-grain`, `des-enums-and-lookups`, `des-a-sales-schema` |
+| 4. Constraints and indexes | `des-checks`, `des-composite-keys`, `des-indexes` |
+| 5. Picture to Postgres | `des-dbml-pictures`, `des-create-table`, `des-fix-a-diagram`, `des-groups-and-a-brief` |

@@ -1,0 +1,5 @@
+Table warehouses {
+  id integer [pk]
+  code text [not null]
+  name text [not null]
+}

@@ -1,0 +1,7 @@
+Table employees {
+  id integer [pk]
+  name text [not null]
+  manager_id integer [not null]
+}
+
+Ref: employees.manager_id > employees.id [delete: set null]

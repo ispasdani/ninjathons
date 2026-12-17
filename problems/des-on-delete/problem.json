@@ -1,0 +1,15 @@
+{
+  "slug": "des-on-delete",
+  "title": "Restrict and cascade",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

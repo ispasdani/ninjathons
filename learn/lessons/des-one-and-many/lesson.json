@@ -1,0 +1,9 @@
+{
+  "title": "One to one, many to many",
+  "summary": "A shared primary key, or a third table.",
+  "tutorial": false,
+  "exercises": [
+    "des-one-to-one",
+    "des-many-to-many"
+  ]
+}

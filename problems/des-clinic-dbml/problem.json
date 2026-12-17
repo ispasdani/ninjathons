@@ -1,0 +1,15 @@
+{
+  "slug": "des-clinic-dbml",
+  "title": "A clinic",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

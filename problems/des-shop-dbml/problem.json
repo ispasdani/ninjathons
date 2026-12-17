@@ -1,0 +1,15 @@
+{
+  "slug": "des-shop-dbml",
+  "title": "A shop from a brief",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": false,
+  "status": "beta",
+  "version": 1
+}

@@ -1,0 +1,11 @@
+Table customers {
+  id integer [pk]
+  name text [not null]
+}
+
+Table orders {
+  id integer [pk]
+  customer_id integer [not null]
+}
+
+Ref: orders.customer_id > customers.id [delete: cascade]

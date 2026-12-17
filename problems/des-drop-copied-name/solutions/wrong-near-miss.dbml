@@ -1,0 +1,10 @@
+Table customers {
+  id integer [pk]
+  name text [not null]
+}
+
+Table orders {
+  id integer [pk]
+  customer_name text [not null]
+  ordered_at timestamptz [not null]
+}

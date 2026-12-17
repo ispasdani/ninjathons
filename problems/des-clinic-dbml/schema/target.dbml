@@ -1,0 +1,19 @@
+Table doctors {
+  id integer [pk]
+  name text [not null]
+}
+
+Table patients {
+  id integer [pk]
+  name text [not null]
+}
+
+Table appointments {
+  id integer [pk]
+  doctor_id integer [not null]
+  patient_id integer [not null]
+  starts_at timestamptz [not null]
+}
+
+Ref: appointments.doctor_id > doctors.id [delete: restrict]
+Ref: appointments.patient_id > patients.id [delete: restrict]

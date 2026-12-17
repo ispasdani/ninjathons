@@ -1,0 +1,5 @@
+Table people {
+  id integer [pk]
+  name text [not null]
+  phone text
+}

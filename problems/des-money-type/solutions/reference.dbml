@@ -1,0 +1,5 @@
+Table payments {
+  id integer [pk]
+  amount numeric [not null]
+  currency text [not null]
+}

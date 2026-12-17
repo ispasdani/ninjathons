@@ -1,0 +1,34 @@
+Table customers {
+  id integer [pk]
+  name text [not null]
+}
+
+Table products {
+  id integer [pk]
+  name text [not null]
+  price numeric [not null]
+}
+
+Table orders {
+  id integer [pk]
+  customer_id integer [not null]
+  ordered_at timestamptz [not null]
+}
+
+Table order_lines {
+  id integer [pk]
+  order_id integer [not null]
+  product_id integer [not null]
+  quantity integer [not null]
+}
+
+Table shipments {
+  id integer [pk]
+  order_id integer [not null]
+  shipped_at timestamptz
+}
+
+Ref: orders.customer_id > customers.id [delete: restrict]
+Ref: order_lines.order_id > orders.id [delete: cascade]
+Ref: order_lines.product_id > products.id [delete: restrict]
+Ref: shipments.order_id > orders.id [delete: cascade]
