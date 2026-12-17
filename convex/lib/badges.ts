@@ -36,6 +36,7 @@ export const ROADMAP_BADGES = [
   { slug: "react", title: "React", name: "Component builder" },
   { slug: "databases", title: "Databases", name: "Query master" },
   { slug: "nodejs", title: "NodeJS", name: "Back-end ninja" },
+  { slug: "database-design", title: "Database design", name: "Schema architect" },
 ];
 
 const languages = Object.keys(LANGUAGES) as Language[];
@@ -174,7 +175,7 @@ export async function checkSolveBadges(
   for (const { key } of entries) {
     const [, slug, language] = key.split(":");
     problems.add(slug);
-    // HTML and CSS solves ("web") count as solves, but not toward language badges.
+    // HTML and CSS ("web") and schema solves count as solves, but not toward language badges.
     if (language in LANGUAGES) perLanguage.set(language, (perLanguage.get(language) ?? 0) + 1);
   }
 

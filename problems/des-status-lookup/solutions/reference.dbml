@@ -1,0 +1,11 @@
+Table order_statuses {
+  code text [pk]
+  label text [not null]
+}
+
+Table orders {
+  id integer [pk]
+  status_code text [not null]
+}
+
+Ref: orders.status_code > order_statuses.code [delete: restrict]

@@ -2,6 +2,9 @@ import { isValidElement, type ReactNode } from "react";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
+import { SchemaDiagram } from "@/components/schema/schema-diagram";
+import { parseDbml } from "@/convex/lib/schemaJudge";
+
 const LANGUAGE_NAMES: Record<string, string> = {
   javascript: "JavaScript",
   typescript: "TypeScript",
@@ -13,13 +16,42 @@ const LANGUAGE_NAMES: Record<string, string> = {
   html: "HTML",
   css: "CSS",
   pycon: "Python",
+  sql: "SQL",
+  dbml: "DBML",
 };
+
+function textOf(node: ReactNode): string {
+  if (typeof node === "string") return node;
+  if (typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(textOf).join("");
+  if (isValidElement<{ children?: ReactNode }>(node)) return textOf(node.props.children);
+  return "";
+}
 
 /** A fenced code block, with its language named above it (lessons often show the same code in two). */
 export function CodeBlock({ children }: { children?: ReactNode }) {
-  const code = isValidElement<{ className?: string }>(children) ? children : null;
+  const code = isValidElement<{ className?: string; children?: ReactNode }>(children) ? children : null;
   const language = code?.props.className?.match(/language-(\w+)/)?.[1];
-  // Plain text (formulas, tables) needs no label.
+  let diagram: ReturnType<typeof parseDbml> | null = null;
+  if (language === "dbml") {
+    try {
+      diagram = parseDbml(textOf(code?.props.children).replace(/\n$/, ""));
+    } catch {
+      diagram = null;
+    }
+  }
+  if (diagram) {
+    return (
+      <div className="space-y-3">
+        <SchemaDiagram model={diagram} />
+        <CodeFrame language={language}>{children}</CodeFrame>
+      </div>
+    );
+  }
+  return <CodeFrame language={language}>{children}</CodeFrame>;
+}
+
+function CodeFrame({ language, children }: { language?: string; children?: ReactNode }) {
   const name = language && language !== "text" ? (LANGUAGE_NAMES[language] ?? language) : null;
   return (
     <div className="overflow-hidden border bg-bg-secondary">

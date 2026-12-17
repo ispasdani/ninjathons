@@ -1,0 +1,1 @@
+Match the target diagram, including the groups. Warehouse holds products and stock. Sales holds orders and lines. Stock cascades with its product. Lines cascade with the order, and a line's product delete is refused.

@@ -1,0 +1,9 @@
+{
+  "title": "Checks",
+  "summary": "A rule on the row, and a type that can hold the value.",
+  "tutorial": false,
+  "exercises": [
+    "des-check-quantity",
+    "des-money-type"
+  ]
+}

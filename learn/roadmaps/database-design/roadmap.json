@@ -1,0 +1,63 @@
+{
+  "title": "Database design",
+  "summary": "Design tables, keys and relationships, and see them as a diagram. DBML first, then the same schemas as Postgres.",
+  "order": 10,
+  "modules": [
+    {
+      "slug": "tables-and-keys",
+      "title": "Tables and keys",
+      "summary": "Columns, Postgres types, nulls, defaults, primary keys and unique.",
+      "free": true,
+      "lessons": [
+        "des-tables",
+        "des-nulls-and-defaults",
+        "des-keys"
+      ]
+    },
+    {
+      "slug": "relationships",
+      "title": "Relationships",
+      "summary": "One-to-many, one-to-one, many-to-many, and what a delete does.",
+      "free": false,
+      "lessons": [
+        "des-belongs-to",
+        "des-one-and-many",
+        "des-delete-rules"
+      ]
+    },
+    {
+      "slug": "grain",
+      "title": "Grain",
+      "summary": "One row means one thing, enums and lookups, and a sales diagram.",
+      "free": false,
+      "lessons": [
+        "des-grain",
+        "des-enums-and-lookups",
+        "des-a-sales-schema"
+      ]
+    },
+    {
+      "slug": "constraints-and-indexes",
+      "title": "Constraints and indexes",
+      "summary": "Checks, composite keys, and indexes that match how a table is queried.",
+      "free": false,
+      "lessons": [
+        "des-checks",
+        "des-composite-keys",
+        "des-indexes"
+      ]
+    },
+    {
+      "slug": "picture-to-postgres",
+      "title": "Picture to Postgres",
+      "summary": "DBML and CREATE TABLE for the same model, then a schema from a brief.",
+      "free": false,
+      "lessons": [
+        "des-dbml-pictures",
+        "des-create-table",
+        "des-fix-a-diagram",
+        "des-groups-and-a-brief"
+      ]
+    }
+  ]
+}

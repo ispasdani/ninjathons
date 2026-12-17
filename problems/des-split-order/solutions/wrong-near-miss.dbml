@@ -1,0 +1,7 @@
+Table orders {
+  id integer [pk]
+  customer_name text [not null]
+  ordered_at timestamptz [not null]
+  sku text [not null]
+  quantity integer [not null]
+}

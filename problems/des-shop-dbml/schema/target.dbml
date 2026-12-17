@@ -1,0 +1,20 @@
+Table products {
+  id integer [pk]
+  name text [not null]
+  price numeric [not null]
+}
+
+Table carts {
+  id integer [pk]
+  opened_at timestamptz [not null, default: now()]
+}
+
+Table cart_items {
+  id integer [pk]
+  cart_id integer [not null]
+  product_id integer [not null]
+  quantity integer [not null, check: quantity > 0]
+}
+
+Ref: cart_items.cart_id > carts.id [delete: cascade]
+Ref: cart_items.product_id > products.id [delete: restrict]

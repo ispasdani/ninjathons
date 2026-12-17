@@ -1,0 +1,9 @@
+{
+  "title": "On delete",
+  "summary": "Restrict, cascade, and set null.",
+  "tutorial": false,
+  "exercises": [
+    "des-self-reference",
+    "des-on-delete"
+  ]
+}

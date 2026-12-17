@@ -15,6 +15,7 @@ import { spawnSync } from "node:child_process";
 
 import { allTests, checkTestTypes, generateTests, listProblemDirs, loadMeta, loadProblem } from "./lib/problems";
 import { loadLessons, loadRoadmaps } from "./lib/learn";
+import { isSchemaProblemDir, loadSchemaProblem } from "./lib/schema-problems";
 import { isWebProblemDir, loadWebProblem } from "./lib/web-problems";
 import { loadWeeklySets, weeklySetOf } from "./lib/weekly";
 
@@ -62,6 +63,31 @@ async function seedWeb(dir: string) {
   };
 }
 
+/** A schema problem: the target and starter go on the problem row. No hidden tests. */
+function seedSchema(dir: string) {
+  const problem = loadSchemaProblem(dir);
+  const { meta } = problem;
+  return {
+    problem: {
+      slug: meta.slug,
+      title: meta.title,
+      statement: problem.statement,
+      difficulty: meta.difficulty,
+      tags: meta.tags,
+      judge: problem.judge,
+      checker: { kind: "exact" as const },
+      examples: [],
+      limits: { timeMs: 1000, memoryMb: 64 },
+      languages: [],
+      pool: "practice" as const,
+      version: meta.version,
+      hints: problem.hints,
+      status: meta.status,
+    },
+    hidden: [],
+  };
+}
+
 async function upload(pkg: object) {
   const uploadUrl = convexRun("problems:generateUploadUrl", {}) as string;
   const response = await fetch(uploadUrl, {
@@ -79,6 +105,12 @@ async function seedOne(dir: string, setOf: Map<string, string>) {
     const pkg = await seedWeb(dir);
     const result = await upload(pkg);
     console.log(`  ✓ ${pkg.problem.slug} v${pkg.problem.version} ${result.created ? "created" : "updated"}, HTML and CSS`);
+    return;
+  }
+  if (isSchemaProblemDir(dir)) {
+    const pkg = seedSchema(dir);
+    const result = await upload(pkg);
+    console.log(`  ✓ ${pkg.problem.slug} v${pkg.problem.version} ${result.created ? "created" : "updated"}, schema`);
     return;
   }
   const problem = loadProblem(dir);

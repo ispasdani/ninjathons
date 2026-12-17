@@ -1,0 +1,9 @@
+{
+  "title": "Groups, then a brief",
+  "summary": "Name the areas, then design the sales schema from a paragraph.",
+  "tutorial": false,
+  "exercises": [
+    "des-two-schemas",
+    "des-capstone"
+  ]
+}

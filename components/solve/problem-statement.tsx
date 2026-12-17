@@ -7,7 +7,7 @@ type Props = {
   title: string;
   difficulty: "easy" | "medium" | "hard";
   tags: string[];
-  mode: "function" | "stdio" | "web";
+  mode: "function" | "stdio" | "web" | "schema";
   statement: string;
   examples?: { input: string; output: string; explanation?: string }[];
   hints: string[];
@@ -33,7 +33,7 @@ export function ProblemStatement({ title, difficulty, tags, mode, statement, exa
         <div className="flex flex-wrap items-center gap-3 text-[13px] text-muted-foreground">
           <Difficulty level={difficulty} />
           <span className="font-mono text-xs tracking-[0.12em] uppercase">
-            {mode === "function" ? "Function" : mode === "web" ? "HTML & CSS" : "Full program"}
+            {mode === "function" ? "Function" : mode === "web" ? "HTML & CSS" : mode === "schema" ? "Schema" : "Full program"}
           </span>
           {tags.map((tag) => (
             <span key={tag} className="rounded-sm bg-bg-secondary px-2 py-0.5 text-xs">
@@ -47,6 +47,7 @@ export function ProblemStatement({ title, difficulty, tags, mode, statement, exa
         <Markdown remarkPlugins={[remarkGfm]}>{statement}</Markdown>
       </div>
 
+      {examples.length > 0 && (
       <section className="space-y-3">
         {examples.map((example, i) => (
           <div key={i} className="border bg-bg-secondary p-4 font-mono text-[13px] leading-5">
@@ -65,6 +66,7 @@ export function ProblemStatement({ title, difficulty, tags, mode, statement, exa
           </div>
         ))}
       </section>
+      )}
 
       {hints.length > 0 && (
         <section className="space-y-2">

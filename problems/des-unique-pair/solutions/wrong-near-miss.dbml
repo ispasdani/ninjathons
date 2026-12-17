@@ -1,0 +1,7 @@
+Table memberships {
+  user_id integer [not null]
+  team_id integer [not null]
+  indexes {
+    (user_id, team_id) [pk]
+  }
+}

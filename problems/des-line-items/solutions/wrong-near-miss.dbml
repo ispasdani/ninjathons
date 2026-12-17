@@ -1,0 +1,12 @@
+Table orders {
+  id integer [pk]
+}
+
+Table order_lines {
+  id integer [pk]
+  order_id integer [not null]
+  sku text [not null]
+  quantity integer [not null]
+}
+
+Ref: order_lines.order_id > orders.id [delete: restrict]

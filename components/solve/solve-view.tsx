@@ -18,6 +18,7 @@ import { ProblemStatement } from "./problem-statement";
 import { Split } from "./split";
 import { SubmissionsList } from "./submissions-list";
 import { VerdictPanel } from "./verdict-panel";
+import { SchemaSolveView } from "./schema-solve-view";
 import { WebSolveView } from "./web-solve-view";
 
 const ERRORS: Record<string, string> = {
@@ -77,7 +78,7 @@ function Tabs({ value, onChange }: { value: Tab; onChange: (tab: Tab) => void })
 }
 
 type Problem = NonNullable<FunctionReturnType<typeof api.problems.getBySlug>>;
-type CodeProblem = Exclude<Problem, { mode: "web" }>;
+type CodeProblem = Exclude<Problem, { mode: "web" } | { mode: "schema" }>;
 
 /** The solve page: a code problem's view, or an HTML and CSS challenge's (decisions §17). */
 export function SolveView({ slug }: { slug: string }) {
@@ -85,6 +86,7 @@ export function SolveView({ slug }: { slug: string }) {
   if (problem === undefined) return <p className="p-6 text-[13px] text-muted-foreground">Loading…</p>;
   if (problem === null) return <p className="p-6 text-[13px] text-muted-foreground">Problem not found.</p>;
   if (problem.mode === "web") return <WebSolveView problem={problem} />;
+  if (problem.mode === "schema") return <SchemaSolveView problem={problem} />;
   return <CodeSolveView slug={slug} problem={problem} />;
 }
 

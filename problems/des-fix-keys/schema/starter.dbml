@@ -1,0 +1,12 @@
+Table users {
+  id integer [pk]
+  name text [not null]
+}
+
+Table posts {
+  id integer
+  title text
+  author_id integer [not null]
+}
+
+Ref: posts.author_id > users.id [delete: set null]

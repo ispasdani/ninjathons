@@ -16,7 +16,7 @@ import { leaderboardSnapshots, leaderboardVersions } from "./schemas/leaderboard
 import { challenges, matchEvents, matches, matchmaking, matchPlayers, matchQueue } from "./schemas/matches";
 import { badgeCounts, userBadges, xpLedger, xpMonths } from "./schemas/progression";
 import { ratingHistory, ratings } from "./schemas/ratings";
-import { submissions, webSubmissions } from "./schemas/submissions";
+import { schemaSubmissions, submissions, webSubmissions } from "./schemas/submissions";
 import {
   territoryEvents,
   territoryGames,
@@ -55,6 +55,7 @@ export default defineSchema({
   testDrives,
   submissions,
   webSubmissions,
+  schemaSubmissions,
   xpLedger,
   xpMonths,
   userBadges,

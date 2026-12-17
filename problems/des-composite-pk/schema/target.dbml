@@ -1,0 +1,8 @@
+Table shipment_items {
+  shipment_id integer [not null]
+  sku text [not null]
+  quantity integer [not null]
+  indexes {
+    (shipment_id, sku) [pk]
+  }
+}

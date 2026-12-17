@@ -1,0 +1,15 @@
+{
+  "slug": "des-money-type",
+  "title": "Money is numeric",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

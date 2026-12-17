@@ -89,6 +89,16 @@ export const judge = v.union(
     checks: v.array(webCheck),
     viewports: v.array(v.number()),
   }),
+  // A database-design problem. The player writes DBML or Postgres; the server
+  // compares the parsed model with `target` (always DBML). Practice only.
+  // `target` is omitted from the solve view when `showTarget` is false.
+  v.object({
+    mode: v.literal("schema"),
+    edit: v.union(v.literal("dbml"), v.literal("sql")),
+    showTarget: v.boolean(),
+    target: v.string(),
+    starter: v.string(),
+  }),
 );
 
 // How an output is compared with the expected one.

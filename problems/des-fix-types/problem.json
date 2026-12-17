@@ -1,0 +1,15 @@
+{
+  "slug": "des-fix-types",
+  "title": "Fix the types",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

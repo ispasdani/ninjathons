@@ -1,0 +1,9 @@
+{
+  "title": "A table",
+  "summary": "A name, columns and types.",
+  "tutorial": false,
+  "exercises": [
+    "des-a-table",
+    "des-column-types"
+  ]
+}

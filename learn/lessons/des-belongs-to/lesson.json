@@ -1,0 +1,9 @@
+{
+  "title": "Belongs to",
+  "summary": "The foreign key sits on the many side.",
+  "tutorial": false,
+  "exercises": [
+    "des-one-to-many",
+    "des-line-items"
+  ]
+}

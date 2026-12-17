@@ -10,7 +10,9 @@ import { weekKey } from "./days";
 export function problemView(problem: Doc<"problems">) {
   const judge = problem.judge;
   // Pools and pages keep HTML and CSS challenges away from here (isCodeProblem).
-  if (judge.mode === "web") throw new Error(`${problem.slug} is an HTML and CSS challenge`);
+  if (judge.mode !== "function" && judge.mode !== "stdio") {
+    throw new Error(`${problem.slug} is not a code problem`);
+  }
   const languages = problemLanguages(problem.languages).map((id) => ({
     id,
     label: LANGUAGES[id].label,
@@ -61,9 +63,33 @@ export function webView(problem: Doc<"problems">) {
   };
 }
 
-/** A problem the code runner judges: everything but HTML and CSS challenges. */
+/**
+ * What the solve view gets of a schema problem. The target DBML is included
+ * only when the picture is meant to be seen; the grade query reads it either way.
+ */
+export function schemaView(problem: Doc<"problems">) {
+  const judge = problem.judge;
+  if (judge.mode !== "schema") throw new Error(`${problem.slug} isn't a schema problem`);
+  return {
+    _id: problem._id,
+    slug: problem.slug,
+    title: problem.title,
+    statement: problem.statement,
+    difficulty: problem.difficulty,
+    tags: problem.tags,
+    mode: judge.mode,
+    hints: problem.hints,
+    version: problem.version,
+    edit: judge.edit,
+    showTarget: judge.showTarget,
+    starter: judge.starter,
+    target: judge.showTarget ? judge.target : null,
+  };
+}
+
+/** A problem the code runner judges: function or full-program, not web or schema. */
 export function isCodeProblem(problem: Doc<"problems">) {
-  return problem.judge.mode !== "web";
+  return problem.judge.mode === "function" || problem.judge.mode === "stdio";
 }
 
 /**

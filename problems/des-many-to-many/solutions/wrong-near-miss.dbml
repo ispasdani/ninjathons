@@ -1,0 +1,18 @@
+Table students {
+  id integer [pk]
+  name text [not null]
+}
+
+Table courses {
+  id integer [pk]
+  title text [not null]
+}
+
+Table enrolments {
+  id integer [pk]
+  student_id integer [not null]
+  course_id integer [not null]
+}
+
+Ref: enrolments.student_id > students.id [delete: cascade]
+Ref: enrolments.course_id > courses.id [delete: cascade]

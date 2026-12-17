@@ -1,0 +1,5 @@
+Table accounts {
+  id integer [pk, increment]
+  email text [unique, not null]
+  username text [not null]
+}

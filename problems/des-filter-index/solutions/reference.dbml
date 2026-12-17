@@ -1,0 +1,8 @@
+Table orders {
+  id integer [pk]
+  customer_id integer [not null]
+  created_at timestamptz [not null]
+  indexes {
+    (customer_id, created_at)
+  }
+}

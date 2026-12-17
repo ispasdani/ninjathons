@@ -1,0 +1,15 @@
+{
+  "slug": "des-one-to-many",
+  "title": "Orders belong to a customer",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

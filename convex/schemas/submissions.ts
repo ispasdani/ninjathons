@@ -123,3 +123,17 @@ export const webSubmissions = defineTable({
   xpAwarded: v.optional(v.number()),
   badgesEarned: v.optional(v.array(v.string())),
 }).index("by_user_problem", ["userId", "problemId"]);
+
+// A schema problem Submit. The server parses `source` and compares it with
+// the problem's target, so the verdict is not whatever the browser claimed.
+export const schemaSubmissions = defineTable({
+  userId: v.id("users"),
+  problemId: v.id("problems"),
+  problemVersion: v.number(),
+  source: v.string(),
+  passed: v.number(),
+  total: v.number(),
+  accepted: v.boolean(),
+  xpAwarded: v.optional(v.number()),
+  badgesEarned: v.optional(v.array(v.string())),
+}).index("by_user_problem", ["userId", "problemId"]);

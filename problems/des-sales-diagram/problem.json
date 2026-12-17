@@ -1,0 +1,15 @@
+{
+  "slug": "des-sales-diagram",
+  "title": "A sales diagram",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

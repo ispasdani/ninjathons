@@ -1,0 +1,9 @@
+{
+  "title": "Indexes",
+  "summary": "A lookup path, not a new fact.",
+  "tutorial": false,
+  "exercises": [
+    "des-filter-index",
+    "des-unique-pair"
+  ]
+}

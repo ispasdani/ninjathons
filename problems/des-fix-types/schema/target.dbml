@@ -1,0 +1,5 @@
+Table users {
+  id integer [pk]
+  email text [unique, not null]
+  born_on date
+}

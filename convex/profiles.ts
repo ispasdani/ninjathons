@@ -315,6 +315,11 @@ export const backfillActivity = internalMutation({
       .withIndex("by_user_problem", (q) => q.eq("userId", user._id))
       .collect();
     for (const s of web) if (s.accepted) add(s._creationTime);
+    const schemas = await ctx.db
+      .query("schemaSubmissions")
+      .withIndex("by_user_problem", (q) => q.eq("userId", user._id))
+      .collect();
+    for (const s of schemas) if (s.accepted) add(s._creationTime);
     const lessons = await ctx.db
       .query("lessonProgress")
       .withIndex("by_user_lesson", (q) => q.eq("userId", user._id))

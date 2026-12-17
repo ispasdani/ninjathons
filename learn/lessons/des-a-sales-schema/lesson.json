@@ -1,0 +1,9 @@
+{
+  "title": "Point, don't copy",
+  "summary": "A customer name belongs on the customer.",
+  "tutorial": false,
+  "exercises": [
+    "des-drop-copied-name",
+    "des-sales-diagram"
+  ]
+}

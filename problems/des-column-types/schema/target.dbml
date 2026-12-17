@@ -1,0 +1,6 @@
+Table products {
+  sku text [pk]
+  name text [not null]
+  price numeric [not null]
+  active boolean [not null, default: false]
+}

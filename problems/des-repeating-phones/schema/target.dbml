@@ -1,0 +1,12 @@
+Table people {
+  id integer [pk]
+  name text [not null]
+}
+
+Table phone_numbers {
+  id integer [pk]
+  person_id integer [not null]
+  number text [not null]
+}
+
+Ref: phone_numbers.person_id > people.id [delete: cascade]

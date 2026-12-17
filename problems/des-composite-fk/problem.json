@@ -1,0 +1,15 @@
+{
+  "slug": "des-composite-fk",
+  "title": "A foreign key of two columns",
+  "difficulty": "medium",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

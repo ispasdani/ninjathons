@@ -1,0 +1,9 @@
+{
+  "title": "Fix a diagram",
+  "summary": "A schema can parse and still be wrong.",
+  "tutorial": false,
+  "exercises": [
+    "des-fix-types",
+    "des-fix-keys"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "des-customers-sql",
+  "title": "Customers in Postgres",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "sql"
+  ],
+  "mode": "schema",
+  "edit": "sql",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

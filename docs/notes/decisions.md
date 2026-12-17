@@ -26,6 +26,7 @@ Decisions taken after the 27 Sept 2026 snapshots of the roadmap, plan and archit
 | 8 Oct 2026 | Learn: tutorials and 3 roadmaps (no separate courses), lessons finish when their exercises are solved, HTML and CSS checked in the browser, curated MDN and Python docs | [17](#17-learn) |
 | 8 Oct 2026 | Profiles and Pro: free profiles at `/u/`, 10 themes (3 free, 4 earned, 3 Pro), pattern banners only, Stripe Checkout in test mode, VAT decided at release | [18](#18-profiles-and-pro) |
 | 12 Oct 2026 | Ninjathons: an admin role set from the CLI, teams by invite code (solo allowed), link-only submissions, the brief hidden until the start, judging by admins against a weighted rubric | [19](#19-ninjathons) |
+| 17 Dec 2026 | Schema problems: DBML or a Postgres subset, graded by comparing the parsed model, practice only | [17](#schema-problems) |
 
 ---
 
@@ -110,7 +111,7 @@ Most of these tables don't exist yet. **Every new table gets a row here when it 
 | Account and profile | `users`, `profiles`, `notificationPrefs`, `notifications` | Delete (`users` last) |
 | Username | `users.username` | Delete, and reserve the name for 90 days |
 | Uploaded and generated files | avatars, banners, share cards in Convex storage | Delete each storage id |
-| Practice | `submissions`, `webSubmissions`, `drafts`, `docViews`, `integritySignals` | Delete |
+| Practice | `submissions`, `webSubmissions`, `schemaSubmissions`, `drafts`, `docViews`, `integritySignals` | Delete |
 | Learning progress | `lessonProgress`, `roadmapProgress`, `learningXp` | Delete |
 | Progression | `xpLedger`, `userBadges`, `streaks`, `ratings`, `ratingHistory`, `dailyResults`, `weeklyResults` | Delete |
 | Leaderboards | `leaderboardSnapshots` | Remove their rows (also gone on the next rebuild) |
@@ -575,7 +576,7 @@ Agreed 8 Oct 2026, at the start of phase 7. Adds to the roadmap's rules (Learn, 
 ### XP, badges and the Learning board
 
 - **XP (roadmap, Progression): 15 per lesson or tutorial, 100 per module,** once each, keyed `lesson:<slug>` and `module:<roadmap>:<module>`. A finished roadmap gives its badge, not more XP. Exercise solves give their normal solve XP on top.
-- **Badges (4, then 10 with the six web development roadmaps on 28 Nov 2026):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
+- **Badges (4, then 10 with the six web development roadmaps on 28 Nov 2026, then 11 with Database design on 17 Dec 2026):** First lesson (the roadmap's "first tutorial"; any lesson counts), and one per finished roadmap. Names are placeholders.
 - **Learning board:** learning XP (lessons and modules), all time and per calendar month in UTC, with Global, Country and Group scopes and ties to whoever got there first, like the Level board.
 - **Account deletion** removes the player's lesson and roadmap progress.
 
@@ -585,6 +586,15 @@ Agreed 8 Oct 2026, at the start of phase 7. Adds to the roadmap's rules (Learn, 
 - **Checked in the browser:** the player's page and the target render in sandboxed iframes at the same width (and at a second, narrow width for responsive challenges), and each check compares the two: elements present and their count and text, chosen computed styles, and position and size within a few pixels. Scripts never run in either page. Run and Submit are instant and free.
 - **Practice only (§8):** web challenges are in the library and lessons, never in the daily, weekly, 1v1 or Territory. An accepted Submit gives normal solve XP (keyed `solve:<slug>:web`) and counts for lessons. The verdict is the browser's own, so it could be faked; the XP at stake is small and each challenge pays once, and V1.1's server-side visual judge will re-check them.
 - **Written like problems:** a folder in `problems/` with `"mode": "web"`, the target, the starter files, the checks, a reference that must pass and at least one wrong answer that must fail. `problems:check` runs them in a headless browser.
+
+### Schema problems
+
+Agreed 17 Dec 2026, for the database design roadmap.
+
+- **One model.** The player writes DBML or a small Postgres subset (`CREATE TABLE`, `CREATE TYPE … ENUM`, `CREATE INDEX`, `ALTER TABLE … FOREIGN KEY`). Both parse into tables, columns, primary keys, foreign keys (with delete and update actions), enums, indexes, checks and table groups. The target is always DBML, so a diagram and a SQL answer are the same schema. Types fold (`int` and `integer`, `serial` and an identity, `varchar` and `text`).
+- **The picture is that model.** Lessons render a `dbml` fence as a diagram. The solve view draws the player's text beside the editor, and draws the target too when `showTarget` is set. A design problem leaves the target off the client; Run asks the server, and Submit grades there either way.
+- **Practice only,** like HTML and CSS: in the library and in lessons, never in the daily, a weekly set, 1v1 or Territory. An accepted Submit gives solve XP keyed `solve:<slug>:schema` (it counts as a solve, not toward a language badge) and can finish a lesson. The source is kept in `schemaSubmissions`.
+- **Written like problems:** `"mode": "schema"` with `edit` (`dbml` or `sql`) and `showTarget`. `schema/target.dbml`, `schema/starter.dbml` or `.sql`, a reference that must match and at least one `wrong-*` that must not. `problems:check` grades them in process.
 
 ### The docs library
 

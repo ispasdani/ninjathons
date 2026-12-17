@@ -1,0 +1,9 @@
+{
+  "title": "Grain",
+  "summary": "One row means one thing.",
+  "tutorial": false,
+  "exercises": [
+    "des-split-order",
+    "des-repeating-phones"
+  ]
+}

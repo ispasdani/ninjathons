@@ -1,0 +1,15 @@
+{
+  "slug": "des-unique",
+  "title": "Unique without being the key",
+  "difficulty": "easy",
+  "tags": [
+    "databases",
+    "schema",
+    "dbml"
+  ],
+  "mode": "schema",
+  "edit": "dbml",
+  "showTarget": true,
+  "status": "beta",
+  "version": 1
+}

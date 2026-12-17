@@ -11,10 +11,12 @@
  */
 import { judgeSubmission } from "../convex/judge/judge";
 import { LANGUAGES, problemLanguages } from "../convex/judge/languages";
-import { allTests, checkTestTypes, generateTests, listProblemDirs, loadProblem, type Problem } from "./lib/problems";
-import { checkLearn, loadLessons, loadRoadmaps } from "./lib/learn";
+import { gradeSchema } from "../convex/lib/schemaJudge";
 import { closeBrowser, judgeInBrowser } from "./lib/browser";
+import { checkLearn, loadLessons, loadRoadmaps } from "./lib/learn";
 import { localRunner } from "./lib/local-runner";
+import { allTests, checkTestTypes, generateTests, listProblemDirs, loadProblem, type Problem } from "./lib/problems";
+import { isSchemaProblemDir, loadSchemaProblem, type SchemaProblem } from "./lib/schema-problems";
 import { isWebProblemDir, loadWebProblem, type WebProblem } from "./lib/web-problems";
 import { checkWeeklySets, loadWeeklySets } from "./lib/weekly";
 
@@ -120,6 +122,42 @@ async function checkWebProblem(problem: WebProblem): Promise<string[]> {
   return errors;
 }
 
+/** The reference must match the target model; the starter and every wrong answer must not. */
+function checkSchemaProblem(problem: SchemaProblem): string[] {
+  const errors: string[] = [];
+  if (problem.hints.length === 0) errors.push("needs at least one hint in hints.md");
+  if (!problem.solutions.some((solution) => solution.kind === "reference")) {
+    errors.push("needs a solutions/reference.dbml or .sql");
+  }
+  if (!problem.solutions.some((solution) => solution.kind === "wrong")) {
+    errors.push("needs at least one solutions/wrong-* file");
+  }
+  if (errors.length) return errors;
+
+  let starter: ReturnType<typeof gradeSchema>;
+  try {
+    starter = gradeSchema(problem.judge.target, problem.judge.starter, problem.judge.edit);
+  } catch (error) {
+    return [(error as Error).message];
+  }
+  if (starter.passed === starter.total) errors.push("the starter already matches the target");
+  else console.log(`  ✓ starter: rejected (${starter.passed}/${starter.total} checks)`);
+
+  for (const solution of problem.solutions) {
+    const verdict = gradeSchema(problem.judge.target, solution.source, problem.judge.edit);
+    const summary = `${verdict.passed}/${verdict.total} checks`;
+    if (solution.kind === "reference") {
+      if (verdict.passed !== verdict.total) {
+        const failed = verdict.results.filter((result) => !result.ok).flatMap((result) => result.messages);
+        errors.push(`${solution.name} should pass: ${summary}\n    ${failed.join("\n    ")}`);
+      } else console.log(`  ✓ ${solution.name}: accepted (${summary})`);
+    } else if (verdict.passed === verdict.total) {
+      errors.push(`${solution.name} should fail but passed`);
+    } else console.log(`  ✓ ${solution.name}: rejected (${summary})`);
+  }
+  return errors;
+}
+
 async function main() {
   const dirs = listProblemDirs(process.argv.slice(2));
   if (dirs.length === 0) {
@@ -131,7 +169,9 @@ async function main() {
     console.log(`${dir.replace(/\\/g, "/")}`);
     let errors: string[];
     try {
-      errors = isWebProblemDir(dir) ? await checkWebProblem(loadWebProblem(dir)) : await checkProblem(loadProblem(dir));
+      if (isWebProblemDir(dir)) errors = await checkWebProblem(loadWebProblem(dir));
+      else if (isSchemaProblemDir(dir)) errors = checkSchemaProblem(loadSchemaProblem(dir));
+      else errors = await checkProblem(loadProblem(dir));
     } catch (error) {
       errors = [(error as Error).message];
     }

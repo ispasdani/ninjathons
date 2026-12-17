@@ -1,0 +1,9 @@
+{
+  "title": "CREATE TABLE",
+  "summary": "The same model, written as Postgres.",
+  "tutorial": false,
+  "exercises": [
+    "des-customers-sql",
+    "des-orders-sql"
+  ]
+}

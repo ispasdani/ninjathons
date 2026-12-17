@@ -3,7 +3,7 @@ import { v } from "convex/values";
 import { internal } from "./_generated/api";
 import { internalAction, internalMutation, internalQuery } from "./_generated/server";
 import { getCurrentUserOrNull, publicQuery } from "./lib/functions";
-import { isListed, problemView, webView } from "./lib/problems";
+import { isListed, problemView, schemaView, webView } from "./lib/problems";
 import {
   checker,
   difficulty,
@@ -42,6 +42,14 @@ export const library = publicQuery({
         if (s.accepted) status.set(s.problemId, "solved");
         else if (!status.has(s.problemId)) status.set(s.problemId, "attempted");
       }
+      const schemas = await ctx.db
+        .query("schemaSubmissions")
+        .withIndex("by_user_problem", (q) => q.eq("userId", user._id))
+        .collect();
+      for (const s of schemas) {
+        if (s.accepted) status.set(s.problemId, "solved");
+        else if (!status.has(s.problemId)) status.set(s.problemId, "attempted");
+      }
     }
     return rows.map((p) => ({
       slug: p.slug,
@@ -67,7 +75,9 @@ export const getBySlug = publicQuery({
       .withIndex("by_slug", (q) => q.eq("slug", slug))
       .unique();
     if (!problem || !isListed(problem)) return null;
-    return problem.judge.mode === "web" ? webView(problem) : problemView(problem);
+    if (problem.judge.mode === "web") return webView(problem);
+    if (problem.judge.mode === "schema") return schemaView(problem);
+    return problemView(problem);
   },
 });
 

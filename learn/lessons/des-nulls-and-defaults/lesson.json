@@ -1,0 +1,9 @@
+{
+  "title": "Null and defaults",
+  "summary": "What a missing value means, and what fills in when an insert leaves a column out.",
+  "tutorial": false,
+  "exercises": [
+    "des-nulls",
+    "des-defaults"
+  ]
+}
