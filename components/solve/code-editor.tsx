@@ -7,7 +7,7 @@ import { useEffect, useRef } from "react";
 import type { Language } from "@/convex/judge/types";
 
 // The code languages, plus HTML and CSS for web challenges (decisions §17).
-export type EditorLanguage = Language | "html" | "css";
+export type EditorLanguage = Language | "html" | "css" | "sql" | "dbml";
 
 // Monaco's own language ids.
 const MONACO_LANGUAGE: Record<EditorLanguage, string> = {
@@ -20,6 +20,8 @@ const MONACO_LANGUAGE: Record<EditorLanguage, string> = {
   rust: "rust",
   html: "html",
   css: "css",
+  sql: "sql",
+  dbml: "sql",
 };
 
 // Languages whose usual style indents with 4 spaces.

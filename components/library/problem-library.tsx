@@ -122,7 +122,13 @@ export function ProblemLibrary() {
           label="Type"
           value={mode}
           onChange={setMode}
-          options={[["all", "Any type"], ["function", "Function"], ["stdio", "Full program"], ["web", "HTML & CSS"]]}
+          options={[
+            ["all", "Any type"],
+            ["function", "Function"],
+            ["stdio", "Full program"],
+            ["web", "HTML & CSS"],
+            ["schema", "Schema"],
+          ]}
         />
         <select
           aria-label="Topic"
@@ -195,7 +201,7 @@ export function ProblemLibrary() {
                       </span>
                     </td>
                     <td className="hidden pr-4 text-muted-foreground sm:table-cell">
-                      {p.mode === "function" ? "Function" : p.mode === "web" ? "HTML & CSS" : "Full program"}
+                      {p.mode === "function" ? "Function" : p.mode === "web" ? "HTML & CSS" : p.mode === "schema" ? "Schema" : "Full program"}
                     </td>
                     <td className="pr-4">
                       <Difficulty level={p.difficulty} />

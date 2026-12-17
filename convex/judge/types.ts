@@ -14,9 +14,11 @@ import type {
 
 export type Language = Infer<typeof language>;
 export type ValueType = Infer<typeof valueType>;
-// Code problems only: HTML and CSS challenges ("web") are judged in the browser.
-export type Judge = Exclude<Infer<typeof judge>, { mode: "web" }>;
+// Code problems only. "web" is judged in the browser; "schema" is judged by
+// comparing a parsed model (convex/lib/schemaJudge.ts).
+export type Judge = Exclude<Infer<typeof judge>, { mode: "web" } | { mode: "schema" }>;
 export type WebJudge = Extract<Infer<typeof judge>, { mode: "web" }>;
+export type SchemaJudge = Extract<Infer<typeof judge>, { mode: "schema" }>;
 export type Signature = Extract<Judge, { mode: "function" }>["signature"];
 export type Checker = Infer<typeof checker>;
 export type Limits = { timeMs: number; memoryMb: number };

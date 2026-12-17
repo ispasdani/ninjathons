@@ -64,7 +64,9 @@ export function checkWeeklySets(sets: WeeklySet[]): string[] {
       const meta = problems.get(slug);
       if (!meta) errors.push(`${name}: no problem folder for ${slug}`);
       else if (meta.status === "draft") errors.push(`${name}: ${slug} is a draft`);
-      else if (meta.mode === "web") errors.push(`${name}: ${slug} is an HTML and CSS challenge, which are practice only`);
+      else if (meta.mode === "web" || meta.mode === "schema") {
+        errors.push(`${name}: ${slug} is practice only, so it can't be in a weekly set`);
+      }
       if (listed.has(slug)) errors.push(`${name}: ${slug} is already in ${listed.get(slug)}`);
       listed.set(slug, set.slug);
     }

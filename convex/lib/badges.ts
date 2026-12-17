@@ -174,7 +174,7 @@ export async function checkSolveBadges(
   for (const { key } of entries) {
     const [, slug, language] = key.split(":");
     problems.add(slug);
-    // HTML and CSS solves ("web") count as solves, but not toward language badges.
+    // HTML and CSS ("web") and schema solves count as solves, but not toward language badges.
     if (language in LANGUAGES) perLanguage.set(language, (perLanguage.get(language) ?? 0) + 1);
   }
 

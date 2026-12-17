@@ -49,7 +49,9 @@ export const judgeSource = internalAction({
     const runner = vercelRunner();
     const started = Date.now();
     try {
-      if (problem.judge.mode === "web") throw new Error(`${problem.slug} is judged in the browser`);
+      if (problem.judge.mode !== "function" && problem.judge.mode !== "stdio") {
+        throw new Error(`${problem.slug} is not judged by the code runner`);
+      }
       const verdict = await judgeSubmission(runner, {
         judge: problem.judge,
         checker: problem.checker,
