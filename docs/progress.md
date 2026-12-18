@@ -26,6 +26,9 @@ Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of 
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
 
+### 18 Dec 2026 · CI job timeout
+- The merge of the database design roadmap cancelled `CI / check` on `main` at the 15 minute job limit. Typecheck, lint and tests had passed. `problems:check` was still in the last web-polish problems (`wp-*`) when the job was killed, so the build step never started. The same limit cancelled the Batch 5–6 push on 2 Dec. The job timeout is now 30 minutes.
+
 ### 17 Dec 2026 · Database design roadmap
 - A tenth roadmap, Database design (badge: Schema architect): 5 modules, 16 lessons, 32 `des-*` schema problems. The player writes DBML, or Postgres in the last module, and the same parser draws the diagram beside the editor. Early problems show the target picture. Briefs (split an order, a shop, monthly sales) keep it hidden and grade on the server. Practice only, with the other roadmaps unchanged. Querying stays on Databases.
 - `problems:check` passes for all 32. Learn check: 232 lessons, 10 roadmaps. Typecheck passes. Seeded to Convex dev. In the browser, the first lesson draws the diagram, the roadmap lists all five modules, and the library Schema filter shows the 32 problems. The solve page requires a sign-in, so Run and Submit were not exercised there.

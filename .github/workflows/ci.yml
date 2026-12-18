@@ -13,7 +13,10 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # problems:check walks every problem in the runner image. At 500+ problems
+    # that step alone can take about 10 minutes, and the job was cancelled at
+    # 15 on main (18 Dec 2026) with the last web-polish problems still running.
+    timeout-minutes: 30
     env:
       # Placeholders so `next build` can run. CI deploys nothing and calls no
       # real service, so no secrets are needed here.
