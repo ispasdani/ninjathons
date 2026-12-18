@@ -26,6 +26,9 @@ Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of 
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
 
+### 18 Dec 2026 · problems:check stays local
+- CI no longer runs `problems:check`. A full pass walks every problem in the runner image and cancelled `CI / check` on `main` at the 15 minute job limit after the roadmap merge, during the last `wp-*` problems, after typecheck, lint and tests had passed. Run `npm run problems:check` locally before opening a pull request. CI still typechecks, lints, tests and builds.
+
 ### 17 Dec 2026 · Database design roadmap
 - A tenth roadmap, Database design (badge: Schema architect): 5 modules, 16 lessons, 32 `des-*` schema problems. The player writes DBML, or Postgres in the last module, and the same parser draws the diagram beside the editor. Early problems show the target picture. Briefs (split an order, a shop, monthly sales) keep it hidden and grade on the server. Practice only, with the other roadmaps unchanged. Querying stays on Databases.
 - `problems:check` passes for all 32. Learn check: 232 lessons, 10 roadmaps. Typecheck passes. Seeded to Convex dev. In the browser, the first lesson draws the diagram, the roadmap lists all five modules, and the library Schema filter shows the 32 problems. The solve page requires a sign-in, so Run and Submit were not exercised there.

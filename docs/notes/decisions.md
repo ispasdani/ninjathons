@@ -27,6 +27,7 @@ Decisions taken after the 27 Sept 2026 snapshots of the roadmap, plan and archit
 | 8 Oct 2026 | Profiles and Pro: free profiles at `/u/`, 10 themes (3 free, 4 earned, 3 Pro), pattern banners only, Stripe Checkout in test mode, VAT decided at release | [18](#18-profiles-and-pro) |
 | 12 Oct 2026 | Ninjathons: an admin role set from the CLI, teams by invite code (solo allowed), link-only submissions, the brief hidden until the start, judging by admins against a weighted rubric | [19](#19-ninjathons) |
 | 17 Dec 2026 | Schema problems: DBML or a Postgres subset, graded by comparing the parsed model, practice only | [17](#schema-problems) |
+| 18 Dec 2026 | `problems:check` runs locally before a pull request, not in CI | [7](#scripts) |
 
 ---
 
@@ -279,7 +280,7 @@ problems/two-sum/
 
 ### Scripts
 
-- `npm run problems:check`: validates every `problem.json`; then, in the language Docker image, runs the reference in every allowed language through the generated drivers, confirms it passes, confirms every `wrong-*` and `slow-*` solution fails, and suggests time limits from the reference's runtime × a per-language multiplier. Runs in CI too, so a broken problem can't be merged.
+- `npm run problems:check`: validates every `problem.json`; then, in the language Docker image, runs the reference in every allowed language through the generated drivers, confirms it passes, confirms every `wrong-*` and `slow-*` solution fails, and suggests time limits from the reference's runtime × a per-language multiplier. Run it locally before opening a pull request. With no slugs it also checks the weekly sets, lessons and roadmaps. CI does not run it: a full pass is too long to repeat on every push.
 - `npm run problems:seed`: uploads to Convex, matched by slug (re-running updates, never duplicates). Examples go to `problems`, hidden tests to `problemTests`.
 
 ### Secrecy

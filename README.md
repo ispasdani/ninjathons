@@ -16,13 +16,19 @@ npm run dev      # in another: http://localhost:3000
 
 Copy `.env.example` to `.env.local` and fill it in. It also lists the variables that go in the Convex dashboard (`CLERK_JWT_ISSUER_DOMAIN`, `CLERK_WEBHOOK_SECRET`). Point a Clerk webhook (`user.created`, `user.updated`, `user.deleted`) at `<CONVEX_SITE_URL>/clerk`.
 
-Checks (CI runs all four on every push to `main` and every pull request):
+Checks (CI runs these on every push to `main` and every pull request):
 
 ```bash
 npm run typecheck
 npm run lint
 npm run test:once   # Convex function tests (convex-test, in memory; no deployment needed)
 npm run build
+```
+
+Before opening a pull request, run the problem check locally. With no slugs it walks every problem, weekly set, lesson and roadmap, which is too long to repeat in CI:
+
+```bash
+npm run problems:check
 ```
 
 ## Layout
