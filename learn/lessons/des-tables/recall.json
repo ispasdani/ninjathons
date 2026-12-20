@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "des-table-same-meaning",
+      "prompt": "What do the rows of one table all have in common?",
+      "answer": "they mean the same thing",
+      "accept": ["the same kind of thing", "same meaning", "each row is the same kind of record"],
+      "replayPrompt": "Why not put books and borrowers in one table?",
+      "teach": "A table is a list of rows that all mean the same thing. Each column has a name and a type."
+    },
+    {
+      "slug": "des-null-not-zero",
+      "prompt": "A pages column is empty. Is that the same as zero?",
+      "answer": "no",
+      "accept": ["no, empty is not zero", "empty is different from zero"],
+      "replayPrompt": "pages may be empty. What does that empty value mean, compared with 0?",
+      "teach": "An empty pages value means unknown or not given. Zero would mean the book has no pages."
+    }
+  ]
+}

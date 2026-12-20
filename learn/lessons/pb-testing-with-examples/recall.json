@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-testing-examples-not-proof",
+      "prompt": "Are the examples in a problem statement a proof that the code is right?",
+      "answer": "no",
+      "accept": ["no, they are a starting point", "examples are not a proof"],
+      "replayPrompt": "If the examples pass, can hidden tests still fail?",
+      "teach": "The examples are a starting point, not a proof. Hidden tests cover the cases people forget."
+    },
+    {
+      "slug": "pb-testing-empty-list",
+      "prompt": "Name one edge case to try on a function that works on a list.",
+      "answer": "the empty list",
+      "accept": ["empty list", "a list with one item", "one item"],
+      "replayPrompt": "Besides a normal list, should you test an empty list?",
+      "teach": "Before writing the code, list the cases that could go wrong: the empty list, one item, two items, repeats, and the ends."
+    }
+  ]
+}

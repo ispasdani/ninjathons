@@ -14,7 +14,7 @@
 import { spawnSync } from "node:child_process";
 
 import { allTests, checkTestTypes, generateTests, listProblemDirs, loadMeta, loadProblem } from "./lib/problems";
-import { loadLessons, loadRoadmaps } from "./lib/learn";
+import { loadLessons, loadRecall, loadRoadmaps } from "./lib/learn";
 import { isSchemaProblemDir, loadSchemaProblem } from "./lib/schema-problems";
 import { isWebProblemDir, loadWebProblem } from "./lib/web-problems";
 import { loadWeeklySets, weeklySetOf } from "./lib/weekly";
@@ -216,6 +216,26 @@ function seedLearn() {
     } catch (error) {
       failed++;
       console.log(`  ✗ ${lesson.slug}: ${(error as Error).message}`);
+    }
+  }
+  const recall = loadRecall();
+  if (recall.length) console.log(`Seeding ${recall.length} review items`);
+  for (const item of recall) {
+    try {
+      const result = convexRun("habit:seedItem", {
+        slug: item.slug,
+        lessonSlug: item.lessonSlug,
+        order: item.order,
+        prompt: item.prompt,
+        answer: item.answer,
+        accept: item.accept,
+        replayPrompt: item.replayPrompt,
+        teach: item.teach,
+      }) as { created: boolean };
+      console.log(`  ✓ ${item.slug} ${result.created ? "created" : "updated"}`);
+    } catch (error) {
+      failed++;
+      console.log(`  ✗ ${item.slug}: ${(error as Error).message}`);
     }
   }
   for (const roadmap of roadmaps) {

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-forms-label",
+      "prompt": "How should a form field get its visible label?",
+      "answer": "a label connected by for and id",
+      "accept": ["connect the label with for and id", "wrap the field in the label"],
+      "replayPrompt": "Can a placeholder replace a visible label?",
+      "teach": "Every field needs a visible label, connected by for and id, or by wrapping the field inside the label."
+    },
+    {
+      "slug": "pb-forms-form-tag",
+      "prompt": "What does a form element wrap?",
+      "answer": "the fields that are sent together",
+      "accept": ["fields sent together", "the fields of the form"],
+      "replayPrompt": "Are fields sent together wrapped in a form?",
+      "teach": "A form wraps the fields that are sent together. A submit button sends them."
+    }
+  ]
+}

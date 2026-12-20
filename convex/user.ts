@@ -311,6 +311,10 @@ export const deleteFromClerk = internalMutation({
       ...(await ctx.db.query("lessonProgress").withIndex("by_user_lesson", (q) => q.eq("userId", user._id)).collect()),
       ...(await ctx.db.query("roadmapProgress").withIndex("by_user_roadmap", (q) => q.eq("userId", user._id)).collect()),
       ...(await ctx.db.query("learningXp").withIndex("by_user_period", (q) => q.eq("userId", user._id)).collect()),
+      ...(await ctx.db.query("habitItemState").withIndex("by_user_item", (q) => q.eq("userId", user._id)).collect()),
+      ...(await ctx.db.query("habitSessions").withIndex("by_user", (q) => q.eq("userId", user._id)).collect()),
+      ...(await ctx.db.query("habitStreaks").withIndex("by_user", (q) => q.eq("userId", user._id)).collect()),
+      ...(await ctx.db.query("habitPrefs").withIndex("by_user", (q) => q.eq("userId", user._id)).collect()),
     ];
     for (const row of learnRows) await ctx.db.delete(row._id);
 

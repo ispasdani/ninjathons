@@ -25,6 +25,7 @@ export const NAV: NavEntry[] = [
     ],
   },
   { href: "/learn", label: "Learn" },
+  { href: "/review", label: "Review" },
   { href: "/problems", label: "Problems" },
   { href: "/leaderboards", label: "Leaderboards" },
   { href: "/badges", label: "Badges" },

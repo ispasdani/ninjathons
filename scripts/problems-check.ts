@@ -13,7 +13,7 @@ import { judgeSubmission } from "../convex/judge/judge";
 import { LANGUAGES, problemLanguages } from "../convex/judge/languages";
 import { gradeSchema } from "../convex/lib/schemaJudge";
 import { closeBrowser, judgeInBrowser } from "./lib/browser";
-import { checkLearn, loadLessons, loadRoadmaps } from "./lib/learn";
+import { checkLearn, checkRecall, loadLessons, loadRecall, loadRoadmaps } from "./lib/learn";
 import { localRunner } from "./lib/local-runner";
 import { allTests, checkTestTypes, generateTests, listProblemDirs, loadProblem, type Problem } from "./lib/problems";
 import { isSchemaProblemDir, loadSchemaProblem, type SchemaProblem } from "./lib/schema-problems";
@@ -201,9 +201,13 @@ async function main() {
     try {
       const lessons = loadLessons();
       const roadmaps = loadRoadmaps();
-      learnErrors = checkLearn(lessons, roadmaps);
+      const recall = loadRecall();
+      learnErrors = [...checkLearn(lessons, roadmaps), ...checkRecall(lessons, recall)];
       for (const error of learnErrors) console.log(`  ✗ ${error}`);
-      if (!learnErrors.length) console.log(`All ${lessons.length} ${lessons.length === 1 ? "lesson" : "lessons"} and ${roadmaps.length} ${roadmaps.length === 1 ? "roadmap" : "roadmaps"} passed.`);
+      if (!learnErrors.length) {
+        console.log(`All ${lessons.length} ${lessons.length === 1 ? "lesson" : "lessons"} and ${roadmaps.length} ${roadmaps.length === 1 ? "roadmap" : "roadmaps"} passed.`);
+        if (recall.length) console.log(`All ${recall.length} review items passed.`);
+      }
     } catch (error) {
       learnErrors = [(error as Error).message];
       console.log(`  ✗ ${learnErrors[0]}`);

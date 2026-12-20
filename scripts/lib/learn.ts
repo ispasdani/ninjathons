@@ -46,8 +46,19 @@ const roadmapFile = v.object({
   ),
 });
 
+const recallItem = v.object({
+  slug: v.string(),
+  prompt: v.string(),
+  answer: v.string(),
+  accept: v.array(v.string()),
+  replayPrompt: v.string(),
+  teach: v.string(),
+});
+const recallFile = v.object({ items: v.array(recallItem) });
+
 export type Lesson = Infer<typeof lessonFile> & { slug: string; body: string };
 export type Roadmap = Infer<typeof roadmapFile> & { slug: string; intro: string };
+export type RecallItem = Infer<typeof recallItem> & { lessonSlug: string; order: number };
 
 function folders(root: string) {
   if (!existsSync(root)) return [];
@@ -68,6 +79,45 @@ export function loadLessons(): Lesson[] {
     if (!validate(lessonFile, json)) throw new Error(`${dir}/lesson.json doesn't match the lesson format`);
     return { ...json, slug, body: markdown(join(dir, "lesson.md")) };
   });
+}
+
+/** Optional recall.json beside a lesson: short prompts for the daily review. */
+export function loadRecall(): RecallItem[] {
+  const preferred = loadRoadmaps()
+    .find((roadmap) => roadmap.slug === "programming-basics")
+    ?.modules.flatMap((mod) => mod.lessons) ?? [];
+  const rank = new Map(preferred.map((slug, i) => [slug, i]));
+  const slugs = folders(LESSONS_DIR).sort((a, b) => (rank.get(a) ?? 1000) - (rank.get(b) ?? 1000) || a.localeCompare(b));
+  const items: RecallItem[] = [];
+  let order = 1;
+  for (const slug of slugs) {
+    const file = join(LESSONS_DIR, slug, "recall.json");
+    if (!existsSync(file)) continue;
+    const json = JSON.parse(readFileSync(file, "utf8"));
+    if (!validate(recallFile, json)) throw new Error(`${file} doesn't match the recall format`);
+    for (const item of json.items) items.push({ ...item, lessonSlug: slug, order: order++ });
+  }
+  return items;
+}
+
+export function checkRecall(lessons: Lesson[], items: RecallItem[]): string[] {
+  const errors: string[] = [];
+  const lessonSlugs = new Set(lessons.map((lesson) => lesson.slug));
+  const seen = new Set<string>();
+  for (const item of items) {
+    const name = `${LESSONS_DIR}/${item.lessonSlug}/recall.json (${item.slug})`;
+    if (!SLUG.test(item.slug)) errors.push(`${name}: the slug isn't lowercase words and hyphens`);
+    if (seen.has(item.slug)) errors.push(`${name}: the slug is used twice`);
+    seen.add(item.slug);
+    if (!lessonSlugs.has(item.lessonSlug)) errors.push(`${name}: no lesson folder`);
+    if (!item.prompt.trim() || !item.answer.trim() || !item.replayPrompt.trim() || !item.teach.trim()) {
+      errors.push(`${name}: needs a prompt, an answer, a replay prompt and a teach line`);
+    }
+    if (item.replayPrompt.trim() === item.prompt.trim()) {
+      errors.push(`${name}: the replay prompt must differ from the original`);
+    }
+  }
+  return errors;
 }
 
 export function loadRoadmaps(): Roadmap[] {

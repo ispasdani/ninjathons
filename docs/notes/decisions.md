@@ -28,6 +28,8 @@ Decisions taken after the 27 Sept 2026 snapshots of the roadmap, plan and archit
 | 12 Oct 2026 | Ninjathons: an admin role set from the CLI, teams by invite code (solo allowed), link-only submissions, the brief hidden until the start, judging by admins against a weighted rubric | [19](#19-ninjathons) |
 | 17 Dec 2026 | Schema problems: DBML or a Postgres subset, graded by comparing the parsed model, practice only | [17](#schema-problems) |
 | 18 Dec 2026 | `problems:check` runs locally before a pull request, not in CI | [7](#scripts) |
+| 19 Dec 2026 | Daily review: a short recall session beside the daily challenge; existing daily rules stay | [20](#20-daily-review) |
+| 20 Dec 2026 | Daily review: optional streak with one freeze, one in-app reminder, and return/recall measures | [20](#20-daily-review) |
 
 ---
 
@@ -113,7 +115,7 @@ Most of these tables don't exist yet. **Every new table gets a row here when it 
 | Username | `users.username` | Delete, and reserve the name for 90 days |
 | Uploaded and generated files | avatars, banners, share cards in Convex storage | Delete each storage id |
 | Practice | `submissions`, `webSubmissions`, `schemaSubmissions`, `drafts`, `docViews`, `integritySignals` | Delete |
-| Learning progress | `lessonProgress`, `roadmapProgress`, `learningXp` | Delete |
+| Learning progress | `lessonProgress`, `roadmapProgress`, `learningXp`, `habitItemState`, `habitSessions`, `habitStreaks`, `habitPrefs` | Delete |
 | Progression | `xpLedger`, `userBadges`, `streaks`, `ratings`, `ratingHistory`, `dailyResults`, `weeklyResults` | Delete |
 | Leaderboards | `leaderboardSnapshots` | Remove their rows (also gone on the next rebuild) |
 | Queue and invites | `matchQueue`, `challenges` | Delete in phase 1 |
@@ -797,3 +799,18 @@ Agreed 12 Oct 2026, at the start of phase 9. Adds to the roadmap's rules (Challe
 - **The check passes:** one event ran on Convex dev from creation to its results page, through the same public functions the pages call, as throwaway players and a throwaway admin (`npx convex run --identity`). The admin created and published it (a player trying to create one got `FORBIDDEN`). Two players formed a team by its code and a third entered solo (a full team, a taken name and an early save were refused). At the start the brief went out and teams locked. Both teams handed in (a second member's save replaced the first's, a non-https link was refused, neither team could see the other's project). After the end saves were refused, results couldn't publish unscored, and the admin scored and published.
 - **Results were right:** 86 and 72 from the weighted rubric, with the private note hidden; 1,200 XP for each winner and 950 for the solo player; 3 participant and 2 winner badges; standings, and the Hall of fame board after a rebuild. Checked in the browser signed out: the running page with the brief, the results page and the board.
 - **Removed afterwards:** the players, the admin, the event and the throwaway function that moved its clock. `dnis` keeps the admin role on dev.
+
+## 20. Daily review
+
+Agreed 19 Dec 2026. Adds a short daily recall loop on top of Learn. The daily challenge, its streak, freezes, XP and board stay as in §15.
+
+- **A separate page, `/review`.** Opening it signed in lands on the first prompt. The daily challenge stays at `/daily`. App open still goes to the existing home and dashboard.
+- **The daily minimum is due-item recall:** up to four to six prompts from items already introduced. The learner produces the answer, then sees it. Unseen items never fill the gap.
+- **Mistake replay** of recent misses, in a changed prompt, when any exist. No busywork when there are none.
+- **One new item** with a short teach, then an unsupported check. Day one can start from the first Programming basics lesson even before that lesson is opened. Later new items come from lessons the player has opened, and Pro lessons stay locked for free players.
+- **Done today** when that minimum is finished. Stopping there is complete. No league, no hearts, and no change to daily XP.
+- **Optional review streak**, separate from the daily-challenge streak. Off until the player turns it on. One short finished session keeps it. One missed day uses one freeze; with none left the streak goes to 0. Doing today's review starts it again. A broken streak never implies the learning is gone. No paid repair.
+- **One reminder**, about 23.5 hours after the last session's first practice, in habit language, while today is unfinished. It shows on the dashboard. A browser notice appears only if the player already allowed it. Settings has a clear off switch, and a mute is recorded. No extra daily sends, and no email until a sender exists.
+- **Measures** on the signed-in review view: session finish, next-day return, whether items from yesterday and from 3 and 7 days earlier were answered again, session length, accuracy, reminder mute, and streak abandon after a miss.
+- **Items** live in optional `recall.json` files beside lessons, seeded with Learn. Progress, the review streak and the reminder preference are deleted with the account.
+- **Success later** is next-day return plus still answering earlier items.

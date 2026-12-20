@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "des-primary-key-unique-row",
+      "prompt": "What does a primary key do?",
+      "answer": "identifies one row and never repeats",
+      "accept": ["identifies one row", "unique id for a row"],
+      "replayPrompt": "Two rows must never share the same key. Which constraint says that?",
+      "teach": "A primary key identifies one row and never repeats. Most tables use a meaningless integer."
+    },
+    {
+      "slug": "des-unique-not-the-key",
+      "prompt": "Why is a unique email a weak thing for other tables to point at?",
+      "answer": "people change emails",
+      "accept": ["emails change", "it can change"],
+      "replayPrompt": "An email cannot repeat. Why might a users table still keep a separate integer id?",
+      "teach": "Unique is weaker than a primary key. An email can't repeat, but people change emails, so other tables should point at a stable id."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "html-what-it-decides",
+      "prompt": "What does HTML decide about a page?",
+      "answer": "what is there",
+      "accept": ["the structure", "what the page contains", "what's there"],
+      "replayPrompt": "CSS decides how a page looks. What does HTML decide?",
+      "teach": "HTML marks up what each part is: a heading, a paragraph, a list. CSS decides how those parts look."
+    },
+    {
+      "slug": "html-img-alt",
+      "prompt": "What is the alt attribute on an image for?",
+      "answer": "a description for people who cannot see the picture",
+      "accept": ["describe the picture", "text when the image fails", "screen readers and failed loads"],
+      "replayPrompt": "A picture fails to load. Which attribute is meant to say what mattered in it?",
+      "teach": "alt describes the picture for people who can't see it, and shows when the image fails. Describe what matters, not \"image of\"."
+    }
+  ]
+}

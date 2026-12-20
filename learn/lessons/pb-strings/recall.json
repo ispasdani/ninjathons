@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-strings-immutable",
+      "prompt": "Can you change a string in place?",
+      "answer": "no",
+      "accept": ["no, methods return a new string", "strings cannot be changed in place"],
+      "replayPrompt": "After s.toUpperCase(), has s itself changed?",
+      "teach": "Strings cannot be changed in place. Methods return a new string, so keep the result: s = s.toUpperCase()."
+    },
+    {
+      "slug": "pb-strings-hello-length",
+      "prompt": "What is the length of \"hello\"?",
+      "answer": "5",
+      "accept": ["five"],
+      "replayPrompt": "How many characters are in hello?",
+      "teach": "\"hello\" has 5 characters. In JavaScript that is s.length; in Python, len(s)."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "css-class-selector",
+      "prompt": "Which selector picks every element with class=\"card\"?",
+      "answer": ".card",
+      "accept": ["dot card", "a dot then card"],
+      "replayPrompt": "p picks every paragraph. What picks every element whose class is card?",
+      "teach": "A class selector starts with a dot: .card matches class=\"card\". #main matches an id."
+    },
+    {
+      "slug": "css-box-sizing",
+      "prompt": "What does box-sizing: border-box change?",
+      "answer": "width includes padding and border",
+      "accept": ["width counts padding and border", "the width includes the padding"],
+      "replayPrompt": "A 320px card with padding ends up wider than 320px. Which property stops that?",
+      "teach": "By default width is the content only. border-box makes width include padding and border."
+    }
+  ]
+}

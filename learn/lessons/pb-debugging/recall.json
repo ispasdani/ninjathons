@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-debug-read-result",
+      "prompt": "When a test fails, what should you do before changing the code?",
+      "answer": "compare the input, the expected output and yours",
+      "accept": ["read the result carefully", "compare expected and actual output"],
+      "replayPrompt": "Should you start rewriting as soon as a test fails?",
+      "teach": "Read the result first. Compare the input, the expected output and yours before you change anything."
+    },
+    {
+      "slug": "pb-debug-make-small",
+      "prompt": "If a large input fails, what should you try next?",
+      "answer": "the smallest input that goes wrong",
+      "accept": ["a smaller input", "make the input small"],
+      "replayPrompt": "Is a bug easier to see on two numbers or on 100,000?",
+      "teach": "Make it small. Find the smallest input that goes wrong and work through it by hand."
+    }
+  ]
+}

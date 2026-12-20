@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "ip-why-talk",
+      "prompt": "Why does a silent correct answer score worse?",
+      "answer": "the interviewer cannot credit reasoning they cannot see",
+      "accept": ["they cannot see the reasoning", "reasoning stays hidden"],
+      "replayPrompt": "You solved it without speaking. What could the interviewer not give credit for?",
+      "teach": "The interviewer can't give credit for reasoning they can't see, and can't help if they don't know where you're stuck."
+    },
+    {
+      "slug": "ip-what-to-say",
+      "prompt": "What should you say while you work?",
+      "answer": "what you are about to do and why",
+      "accept": ["the plan and why", "what you noticed", "what you are unsure about"],
+      "replayPrompt": "You do not need to narrate every keystroke. What would a pairing colleague want to hear?",
+      "teach": "Say what you're about to do and why, what you've noticed, what you're unsure about, and when you change your mind."
+    }
+  ]
+}

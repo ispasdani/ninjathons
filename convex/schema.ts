@@ -11,6 +11,7 @@ import {
 import { problems, problemTests, testDrives } from "./schemas/problems";
 import { docPages, docSets, docViews } from "./schemas/docs";
 import { groupMembers, groups } from "./schemas/groups";
+import { habitItems, habitItemState, habitPrefs, habitSessions, habitStreaks } from "./schemas/habit";
 import { learningXp, lessonProgress, lessons, roadmapProgress, roadmaps } from "./schemas/learn";
 import { leaderboardSnapshots, leaderboardVersions } from "./schemas/leaderboards";
 import { challenges, matchEvents, matches, matchmaking, matchPlayers, matchQueue } from "./schemas/matches";
@@ -98,6 +99,11 @@ export default defineSchema({
   lessonProgress,
   roadmapProgress,
   learningXp,
+  habitItems,
+  habitItemState,
+  habitSessions,
+  habitStreaks,
+  habitPrefs,
   docPages,
   docSets,
   docViews,
