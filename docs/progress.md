@@ -30,7 +30,10 @@ Each entry: date, phase, what was done, and anything left open. One entry per pi
 - Review prompts now use three forms ([decisions §20](notes/decisions.md#20-daily-review)): typed short answers, a blank in a sentence, or a short choice list. Replays carry their own answer and form, so a yes/no miss is never graded against the original phrase.
 - Rewrote the earlier 46 items and added items for the remaining free first-module lessons and tutorials that had none. **116** items across **58** lessons, checked by `problems:check`.
 - Review XP, badges, leagues and a Review board stay out until next-day return and recall hold up. The optional Review streak stays separate from Daily.
-- Seeded all 116 items to Convex **dev**. Some newer roadmap lessons are not on this deployment yet; those items stay hidden until their lessons are seeded. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Open: watch next-day return.
+- Seeded all 116 items to Convex **dev**. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Open: watch next-day return.
+
+### 21 Dec 2026 · Seed missing Review lessons on Convex dev
+- Seeded the 22 exercise problems and matching lessons that Review items needed but Convex **dev** did not have yet (Advanced HTML/CSS, Intermediate HTML/CSS, Database intro/select, JS constructors/prototypes/library, Node intro modules, React first module). All 58 recall lessons now exist on this deployment, so the 116 items are no longer hidden for that reason.
 
 ### 20 Dec 2026 · Daily review streak, reminder and measures
 - Review now has an optional streak, separate from the daily-challenge streak ([decisions §20](notes/decisions.md#20-daily-review)). It stays off until the player turns it on. One finished session keeps it; one missed day uses one freeze, otherwise the streak goes to 0 and today's review starts it again. A cron at 00:06 UTC settles missed days.
