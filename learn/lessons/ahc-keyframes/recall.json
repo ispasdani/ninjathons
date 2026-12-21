@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "ahc-keyframes-vs-transition",
+      "prompt": "Keyframe animations can have many steps and can ___ without a trigger.",
+      "answer": "loop",
+      "accept": [
+        "run",
+        "start"
+      ],
+      "form": "blank",
+      "teach": "Transitions need a state change. Keyframe animations run on their own, can loop, and can have many steps.",
+      "replay": {
+        "prompt": "Do keyframe animations need a hover to start?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ahc-keyframes-at-rule",
+      "prompt": "Multi-step animations are defined with the ___ at-rule.",
+      "answer": "@keyframes",
+      "accept": [
+        "keyframes"
+      ],
+      "form": "type",
+      "teach": "@keyframes names the steps. animation then attaches them to an element with duration and iteration.",
+      "replay": {
+        "prompt": "Which rule holds the 0% and 100% steps of a bounce?",
+        "answer": "@keyframes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "@keyframes",
+          "transition",
+          "@media"
+        ]
+      }
+    }
+  ]
+}

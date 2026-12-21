@@ -4,17 +4,44 @@
       "slug": "pb-functions-return-not-print",
       "prompt": "On Ninjathons, should a function print its answer or return it?",
       "answer": "return it",
-      "accept": ["return", "return the answer"],
-      "replayPrompt": "If a function only prints the right number, do the tests pass?",
-      "teach": "Return the answer. Tests call your function and check what it returns. Printing is useful while you work, but it does not pass the tests."
+      "accept": [],
+      "form": "choice",
+      "choices": [
+        "return it",
+        "print it",
+        "either is fine"
+      ],
+      "teach": "Return the answer. Tests call your function and check what it returns. Printing is useful while you work, but it does not pass the tests.",
+      "replay": {
+        "prompt": "If a function only prints the right number, do the tests pass?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     },
     {
       "slug": "pb-functions-params-vs-args",
-      "prompt": "What is the difference between a parameter and an argument?",
-      "answer": "a parameter is the name, an argument is the value passed in",
-      "accept": ["parameters are names, arguments are values", "parameter is the name and argument is the value"],
-      "replayPrompt": "When you call area(4, 3), are 4 and 3 parameters or arguments?",
-      "teach": "Parameters are the names in the function definition. Arguments are the values passed in when you call it."
+      "prompt": "A parameter is the name; an argument is the ___ passed in.",
+      "answer": "value",
+      "accept": [
+        "values"
+      ],
+      "form": "blank",
+      "teach": "Parameters are the names in the function definition. Arguments are the values passed in when you call it.",
+      "replay": {
+        "prompt": "When you call area(4, 3), are 4 and 3 parameters or arguments?",
+        "answer": "arguments",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "parameters",
+          "arguments"
+        ]
+      }
     }
   ]
 }

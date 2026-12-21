@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "dp-remember",
+      "prompt": "Dynamic programming solves each smaller problem once and ___ the answer.",
+      "answer": "remembers",
+      "accept": [
+        "stores",
+        "caches",
+        "memoizes"
+      ],
+      "form": "blank",
+      "teach": "When the same subproblems repeat, solve each once and reuse the stored answer.",
+      "replay": {
+        "prompt": "Does naive recursive Fibonacci recompute the same values?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "dp-four-questions",
+      "prompt": "DP asks for state, transition, base cases and the final ___.",
+      "answer": "answer",
+      "accept": [
+        "result"
+      ],
+      "form": "blank",
+      "teach": "Name the state, how it grows, the base cases, and where the answer sits in the table.",
+      "replay": {
+        "prompt": "Are base cases part of a DP design?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "matrices-index",
+      "prompt": "matrix[r][c] means row r, column ___.",
+      "answer": "c",
+      "accept": [
+        "c"
+      ],
+      "form": "blank",
+      "teach": "Matrix problems are about indices. rows = matrix.length and cols = matrix[0].length.",
+      "replay": {
+        "prompt": "In matrix[r][c], which value is the column?",
+        "answer": "c",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "c",
+          "r",
+          "matrix.length"
+        ]
+      }
+    },
+    {
+      "slug": "matrices-walk",
+      "prompt": "Transposing, flipping and rotating are mostly careful ___ work.",
+      "answer": "index",
+      "accept": [
+        "indexing",
+        "coordinate"
+      ],
+      "form": "blank",
+      "teach": "These problems rarely need fancy algorithms. They need exact row and column arithmetic.",
+      "replay": {
+        "prompt": "Are matrix walk problems usually about clever algorithms or indices?",
+        "answer": "indices",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "indices",
+          "machine learning",
+          "networking"
+        ]
+      }
+    }
+  ]
+}

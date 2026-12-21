@@ -16,7 +16,9 @@ const field =
 /**
  * Daily review: opening the page lands on the first prompt. Due-item recall is
  * the minimum; a recent miss is replayed in a changed form; one new item is
- * taught and then checked. The daily challenge and its streak stay on /daily.
+ * taught and then checked. Short answers are typed; longer ones use a blank or
+ * a choice so a one-to-three-minute session stays fair. The daily challenge and
+ * its streak stay on /daily.
  */
 export function ReviewPage() {
   const { isAuthenticated, isLoading } = useConvexAuth();
@@ -46,6 +48,18 @@ export function ReviewPage() {
     new Notification("Ninjathons", { body: "A short review is ready when you are." });
   }, [today]);
 
+  const step = today && today.signedIn !== false ? today.step : null;
+  const choices = (() => {
+    if (!step?.choices) return [] as string[];
+    // Stable shuffle for this prompt so a reload keeps the same order.
+    const seed = [...step.prompt].reduce((n, ch) => n + ch.charCodeAt(0), 0);
+    return [...step.choices].sort((a, b) => {
+      const ha = (seed + a.length * 31) % 97;
+      const hb = (seed + b.length * 31) % 97;
+      return ha - hb || a.localeCompare(b);
+    });
+  })();
+
   if (isLoading || today === undefined) return <p className="text-[13px] text-muted-foreground">Loading…</p>;
 
   if (!isAuthenticated || today.signedIn === false) {
@@ -64,8 +78,6 @@ export function ReviewPage() {
     );
   }
 
-  const step = today.step;
-
   async function onTeach() {
     setBusy(true);
     try {
@@ -75,17 +87,21 @@ export function ReviewPage() {
     }
   }
 
-  async function onAnswer(event: FormEvent) {
-    event.preventDefault();
-    if (!given.trim() || busy || !step) return;
+  async function submitAnswer(value: string) {
+    if (!value.trim() || busy || !step) return;
     setBusy(true);
     try {
-      const result = await answer({ given });
+      const result = await answer({ given: value });
       setAsked(step.prompt);
       setFeedback({ correct: result.correct, expected: result.expected });
     } finally {
       setBusy(false);
     }
+  }
+
+  async function onAnswer(event: FormEvent) {
+    event.preventDefault();
+    await submitAnswer(given);
   }
 
   function onNext() {
@@ -174,6 +190,9 @@ export function ReviewPage() {
 
   if (!step) return <p className="text-[13px] text-muted-foreground">Starting today&apos;s review…</p>;
 
+  const kindLabel =
+    step.kind === "replay" ? "Missed recently" : step.kind === "check" ? "Check" : step.kind === "teach" ? "New item" : "Due today";
+
   return (
     <div className="mx-auto max-w-xl">
       {today.reminder && (
@@ -185,7 +204,7 @@ export function ReviewPage() {
       <WindowCard file="review.exe" color="plain" className="mt-4" bodyClassName="block p-6">
         {step.kind === "teach" ? (
           <>
-            <p className={eyebrow}>New item</p>
+            <p className={eyebrow}>{kindLabel}</p>
             <h1 className="mt-3 text-2xl text-balance">{step.prompt}</h1>
             <p className="mt-4 text-[15px] leading-relaxed text-text-secondary">{step.teach}</p>
             <p className="mt-4 font-mono text-[13px]">{step.answer}</p>
@@ -193,12 +212,31 @@ export function ReviewPage() {
               Try it
             </Button>
           </>
+        ) : step.form === "choice" ? (
+          <>
+            <p className={eyebrow}>{kindLabel}</p>
+            <h1 className="mt-3 text-2xl text-balance">{step.prompt}</h1>
+            <div className="mt-6 grid gap-2">
+              {choices.map((choice) => (
+                <Button
+                  key={choice}
+                  variant="outline"
+                  className="h-auto justify-start whitespace-normal px-4 py-3 text-left text-[15px]"
+                  disabled={busy}
+                  onClick={() => void submitAnswer(choice)}
+                >
+                  {choice}
+                </Button>
+              ))}
+            </div>
+          </>
         ) : (
           <form onSubmit={(event) => void onAnswer(event)}>
-            <p className={eyebrow}>
-              {step.kind === "replay" ? "Missed recently" : step.kind === "check" ? "Check" : "Due today"}
-            </p>
+            <p className={eyebrow}>{kindLabel}</p>
             <h1 className="mt-3 text-2xl text-balance">{step.prompt}</h1>
+            {step.form === "blank" && (
+              <p className="mt-2 text-[13px] text-muted-foreground">Fill the blank.</p>
+            )}
             <label className="mt-6 block">
               <span className="sr-only">Your answer</span>
               <input

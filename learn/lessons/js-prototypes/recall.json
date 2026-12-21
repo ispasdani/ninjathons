@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "slug": "js-prototypes-chain",
+      "prompt": "If an object lacks a property, JavaScript looks on its ___.",
+      "answer": "prototype",
+      "accept": [
+        "prototype chain"
+      ],
+      "form": "blank",
+      "teach": "Every object links to a prototype. Missing properties are sought along that chain.",
+      "replay": {
+        "prompt": "How does JavaScript share methods across many objects?",
+        "answer": "the prototype chain",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "the prototype chain",
+          "copy-paste only",
+          "global variables"
+        ]
+      }
+    },
+    {
+      "slug": "js-prototypes-create",
+      "prompt": "Object.create(animal) makes an object whose prototype is ___.",
+      "answer": "animal",
+      "accept": [
+        "animal"
+      ],
+      "form": "blank",
+      "teach": "Object.create sets the prototype link. Classes use the same chain behind the scenes.",
+      "replay": {
+        "prompt": "Does Object.create copy every property into the new object?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

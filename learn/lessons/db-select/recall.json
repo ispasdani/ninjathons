@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "db-select-reads",
+      "prompt": "SELECT ___ data from tables.",
+      "answer": "reads",
+      "accept": [
+        "queries",
+        "fetches"
+      ],
+      "form": "blank",
+      "teach": "SELECT reads data. You will write more SELECTs than any other statement.",
+      "replay": {
+        "prompt": "Does SELECT change rows in the table?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "db-select-where",
+      "prompt": "WHERE ___ which rows come back.",
+      "answer": "filters",
+      "accept": [
+        "limits",
+        "restricts"
+      ],
+      "form": "blank",
+      "teach": "SELECT chooses columns, WHERE filters rows, ORDER BY sorts, and LIMIT cuts the list.",
+      "replay": {
+        "prompt": "Which clause filters rows?",
+        "answer": "WHERE",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "WHERE",
+          "FROM",
+          "SELECT"
+        ]
+      }
+    }
+  ]
+}

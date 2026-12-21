@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "react-why-declarative",
+      "prompt": "React asks you to describe what the UI should look like for the current ___.",
+      "answer": "data",
+      "accept": [
+        "state",
+        "props"
+      ],
+      "form": "blank",
+      "teach": "Instead of writing every DOM update by hand, you declare the UI for the data and React updates what changed.",
+      "replay": {
+        "prompt": "Does React make you write each appendChild by hand?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "react-why-sync",
+      "prompt": "The hard part React targets is keeping the page in ___ with the data.",
+      "answer": "sync",
+      "accept": [
+        "sync",
+        "agreement"
+      ],
+      "form": "blank",
+      "teach": "As apps grow, every data change needs matching DOM code. Missing one update is easy.",
+      "replay": {
+        "prompt": "What problem does React mainly solve?",
+        "answer": "keeping UI in sync with data",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "keeping UI in sync with data",
+          "replacing CSS",
+          "removing JavaScript"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "slug": "node-intro-backend",
+      "prompt": "A back end runs on a ___ you control.",
+      "answer": "server",
+      "accept": [
+        "machine"
+      ],
+      "form": "blank",
+      "teach": "The browser cannot keep secrets or shared data safely. The server can.",
+      "replay": {
+        "prompt": "Can browser code be trusted with secret API keys?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "node-intro-http",
+      "prompt": "The browser and server talk with ___ requests and responses.",
+      "answer": "HTTP",
+      "accept": [
+        "http"
+      ],
+      "form": "blank",
+      "teach": "The browser sends a method, path and headers; the server answers with a status, headers and a body.",
+      "replay": {
+        "prompt": "GET /api/products is which side of the conversation?",
+        "answer": "a request",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "a request",
+          "a response",
+          "a database row"
+        ]
+      }
+    }
+  ]
+}

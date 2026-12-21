@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "ihc-emmet-what",
+      "prompt": "Emmet expands a short abbreviation into full ___.",
+      "answer": "HTML",
+      "accept": [
+        "markup"
+      ],
+      "form": "blank",
+      "teach": "Emmet is shorthand in the editor. You type an abbreviation, press Tab, and get full HTML.",
+      "replay": {
+        "prompt": "Does Emmet change what you can build, or only how fast you type it?",
+        "answer": "only how fast you type",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "only how fast you type",
+          "what you can build",
+          "how CSS works"
+        ]
+      }
+    },
+    {
+      "slug": "ihc-emmet-child",
+      "prompt": "In Emmet, > means a ___ element.",
+      "answer": "child",
+      "accept": [
+        "nested",
+        "inside"
+      ],
+      "form": "blank",
+      "teach": "Operators like >, +, and * build structure: child, sibling, and repeats.",
+      "replay": {
+        "prompt": "What does ul>li*3 describe?",
+        "answer": "a list with three items",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "a list with three items",
+          "three separate lists",
+          "a table with three rows"
+        ]
+      }
+    }
+  ]
+}

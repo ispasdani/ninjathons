@@ -26,6 +26,8 @@ Decisions taken after the 27 Sept 2026 snapshots of the roadmap, plan and archit
 | 8 Oct 2026 | Learn: tutorials and 3 roadmaps (no separate courses), lessons finish when their exercises are solved, HTML and CSS checked in the browser, curated MDN and Python docs | [17](#17-learn) |
 | 8 Oct 2026 | Profiles and Pro: free profiles at `/u/`, 10 themes (3 free, 4 earned, 3 Pro), pattern banners only, Stripe Checkout in test mode, VAT decided at release | [18](#18-profiles-and-pro) |
 | 12 Oct 2026 | Ninjathons: an admin role set from the CLI, teams by invite code (solo allowed), link-only submissions, the brief hidden until the start, judging by admins against a weighted rubric | [19](#19-ninjathons) |
+| 19 Dec 2026 | Daily review: short recall loop beside the daily challenge, optional streak and one reminder | [20](#20-daily-review) |
+| 21 Dec 2026 | Review answer forms: type, blank or choice; replays carry their own answer | [20](#20-daily-review) |
 | 17 Dec 2026 | Schema problems: DBML or a Postgres subset, graded by comparing the parsed model, practice only | [17](#schema-problems) |
 | 18 Dec 2026 | `problems:check` runs locally before a pull request, not in CI | [7](#scripts) |
 | 19 Dec 2026 | Daily review: a short recall session beside the daily challenge; existing daily rules stay | [20](#20-daily-review) |
@@ -806,9 +808,10 @@ Agreed 19 Dec 2026. Adds a short daily recall loop on top of Learn. The daily ch
 
 - **A separate page, `/review`.** Opening it signed in lands on the first prompt. The daily challenge stays at `/daily`. App open still goes to the existing home and dashboard.
 - **The daily minimum is due-item recall:** up to four to six prompts from items already introduced. The learner produces the answer, then sees it. Unseen items never fill the gap.
-- **Mistake replay** of recent misses, in a changed prompt, when any exist. No busywork when there are none.
+- **Answer forms:** short facts use typed answers; longer ideas use a blank in a sentence (`___`) or a short choice list. Free-typed paragraphs are out of the daily habit, so a close paraphrase never fails a one-to-three-minute session.
+- **Mistake replay** of recent misses, in a changed prompt, when any exist. The replay carries its own answer and form, so a yes/no replay is never graded against the original phrase. No busywork when there are none.
 - **One new item** with a short teach, then an unsupported check. Day one can start from the first Programming basics lesson even before that lesson is opened. Later new items come from lessons the player has opened, and Pro lessons stay locked for free players.
-- **Done today** when that minimum is finished. Stopping there is complete. No league, no hearts, and no change to daily XP.
+- **Done today** when that minimum is finished. Stopping there is complete. No league, no hearts, and no change to daily XP. Review XP, badges and a Review board wait until next-day return and recall hold up in real use.
 - **Optional review streak**, separate from the daily-challenge streak. Off until the player turns it on. One short finished session keeps it. One missed day uses one freeze; with none left the streak goes to 0. Doing today's review starts it again. A broken streak never implies the learning is gone. No paid repair.
 - **One reminder**, about 23.5 hours after the last session's first practice, in habit language, while today is unfinished. It shows on the dashboard. A browser notice appears only if the player already allowed it. Settings has a clear off switch, and a mute is recorded. No extra daily sends, and no email until a sender exists.
 - **Measures** on the signed-in review view: session finish, next-day return, whether items from yesterday and from 3 and 7 days earlier were answered again, session length, accuracy, reminder mute, and streak abandon after a miss.

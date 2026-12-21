@@ -4,17 +4,43 @@
       "slug": "pb-lists-first-index",
       "prompt": "What index is the first item of a list?",
       "answer": "0",
-      "accept": ["zero"],
-      "replayPrompt": "Is the first item of a list at index 1?",
-      "teach": "Lists count from 0. The first item is nums[0], and the last is at length minus 1."
+      "accept": [
+        "zero"
+      ],
+      "form": "type",
+      "teach": "Lists count from 0. The first item is nums[0], and the last is at length minus 1.",
+      "replay": {
+        "prompt": "Is the first item of a list at index 1?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     },
     {
       "slug": "pb-lists-best-so-far",
-      "prompt": "How do you find the smallest value in a list without a built-in?",
-      "answer": "keep the best so far and update it as you go",
-      "accept": ["keep the smallest so far", "track the best so far"],
-      "replayPrompt": "When you scan a list for the smallest value, what do you update?",
-      "teach": "Keep the best so far, start with the first item, and replace it whenever you see a smaller one."
+      "prompt": "To find the smallest value, keep the ___ so far and update it as you go.",
+      "answer": "best",
+      "accept": [
+        "smallest",
+        "minimum"
+      ],
+      "form": "blank",
+      "teach": "Keep the best so far, start with the first item, and replace it whenever you see a smaller one.",
+      "replay": {
+        "prompt": "When you scan a list for the smallest value, what do you update?",
+        "answer": "the best so far",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "the best so far",
+          "the list length",
+          "the middle item"
+        ]
+      }
     }
   ]
 }

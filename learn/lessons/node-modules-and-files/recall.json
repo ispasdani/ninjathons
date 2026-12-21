@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "node-modules-import",
+      "prompt": "ES modules load code with the ___ keyword.",
+      "answer": "import",
+      "accept": [
+        "import"
+      ],
+      "form": "blank",
+      "teach": "import express from \"express\" is the standard module form. CommonJS uses require.",
+      "replay": {
+        "prompt": "Which form is the language standard for modules?",
+        "answer": "import / export",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "import / export",
+          "only require",
+          "script tags only"
+        ]
+      }
+    },
+    {
+      "slug": "node-fs-read",
+      "prompt": "Node programs often read and write ___ on disk.",
+      "answer": "files",
+      "accept": [
+        "data"
+      ],
+      "form": "blank",
+      "teach": "The fs module reads and writes files. Paths and environment variables configure where they live.",
+      "replay": {
+        "prompt": "Which built-in module reads files?",
+        "answer": "fs",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "fs",
+          "http",
+          "path only"
+        ]
+      }
+    }
+  ]
+}

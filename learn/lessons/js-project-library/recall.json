@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "js-library-separate",
+      "prompt": "Keep book logic separate from the ___ that draws the page.",
+      "answer": "DOM",
+      "accept": [
+        "page",
+        "UI",
+        "display"
+      ],
+      "form": "blank",
+      "teach": "A book should not know about buttons. The page reads the list and renders it.",
+      "replay": {
+        "prompt": "Should a Book method reach into document.getElementById?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "js-library-list",
+      "prompt": "The library holds books in a ___ you can add to and remove from.",
+      "answer": "list",
+      "accept": [
+        "array"
+      ],
+      "form": "blank",
+      "teach": "An array of book objects supports add, remove, toggle read, and print.",
+      "replay": {
+        "prompt": "What structure holds the books in the library app?",
+        "answer": "an array",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "an array",
+          "a CSS grid",
+          "localStorage alone"
+        ]
+      }
+    }
+  ]
+}

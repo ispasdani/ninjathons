@@ -2,7 +2,7 @@
 
 Where the build stands against the phases in the roadmap (Build order) and [decisions §12](notes/decisions.md#12-build-plan-phases). Update this file in the same commit as the work: change the phase table when a phase starts or finishes, and add a log entry, newest first.
 
-**Now:** Launch focus is 1v1 races and Territory, with Daily and Weekly as bonus challenges. A short daily Review sits beside the daily challenge, with an optional streak and one reminder. Ninjathon events are built (phase 9) but hidden behind `NEXT_PUBLIC_NINJATHON_EVENTS` until they open; the home page says they are coming soon. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** write blog posts for search, then phase 10, Closed beta and launch.
+**Now:** Launch focus is 1v1 races and Territory, with Daily and Weekly as bonus challenges. A short daily Review sits beside the daily challenge, with blanks and choices for longer answers, an optional streak and one reminder. Ninjathon events are built (phase 9) but hidden behind `NEXT_PUBLIC_NINJATHON_EVENTS` until they open; the home page says they are coming soon. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** write blog posts for search, then phase 10, Closed beta and launch.
 
 ## Phases
 
@@ -25,6 +25,12 @@ Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 21 Dec 2026 · Review answer forms and more items
+- Review prompts now use three forms ([decisions §20](notes/decisions.md#20-daily-review)): typed short answers, a blank in a sentence, or a short choice list. Replays carry their own answer and form, so a yes/no miss is never graded against the original phrase.
+- Rewrote the earlier 46 items and added items for the remaining free first-module lessons and tutorials that had none. **116** items across **58** lessons, checked by `problems:check`.
+- Review XP, badges, leagues and a Review board stay out until next-day return and recall hold up. The optional Review streak stays separate from Daily.
+- Seeded all 116 items to Convex **dev**. Some newer roadmap lessons are not on this deployment yet; those items stay hidden until their lessons are seeded. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Open: watch next-day return.
 
 ### 20 Dec 2026 · Daily review streak, reminder and measures
 - Review now has an optional streak, separate from the daily-challenge streak ([decisions §20](notes/decisions.md#20-daily-review)). It stays off until the player turns it on. One finished session keeps it; one missed day uses one freeze, otherwise the streak goes to 0 and today's review starts it again. A cron at 00:06 UTC settles missed days.

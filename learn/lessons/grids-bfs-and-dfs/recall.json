@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "grids-graph",
+      "prompt": "A grid is a ___ where cells connect to their neighbours.",
+      "answer": "graph",
+      "accept": [
+        "graph in disguise"
+      ],
+      "form": "blank",
+      "teach": "Each cell is a node joined to up, down, left and right. DFS floods regions; BFS finds fewest steps.",
+      "replay": {
+        "prompt": "Which search finds the fewest steps on an unweighted grid?",
+        "answer": "BFS",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "BFS",
+          "DFS",
+          "binary search"
+        ]
+      }
+    },
+    {
+      "slug": "grids-dirs",
+      "prompt": "Grid walks usually loop over four ___ and check the edges.",
+      "answer": "directions",
+      "accept": [
+        "deltas",
+        "offsets"
+      ],
+      "form": "blank",
+      "teach": "Store [[1,0],[-1,0],[0,1],[0,-1]] once and reuse them for flood fill and shortest paths.",
+      "replay": {
+        "prompt": "Should you hard-code four neighbour moves in one shared list?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

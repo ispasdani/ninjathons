@@ -2,19 +2,46 @@
   "items": [
     {
       "slug": "ip-first-step",
-      "prompt": "What is the first step of a coding interview?",
-      "answer": "understand the problem",
-      "accept": ["understand", "restate the problem", "ask questions"],
-      "replayPrompt": "Before you plan or code, what should the first few minutes cover?",
-      "teach": "Restate the problem, ask questions, and agree on examples. Jumping to code is the common way to fail."
+      "prompt": "The first step of a coding interview is to ___ the problem.",
+      "answer": "understand",
+      "accept": [
+        "restate",
+        "clarify"
+      ],
+      "form": "blank",
+      "teach": "Restate the problem, ask questions, and agree on examples. Jumping to code is the common way to fail.",
+      "replay": {
+        "prompt": "Before you plan or code, what should the first few minutes cover?",
+        "answer": "understand the problem",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "understand the problem",
+          "write the final code",
+          "optimise Big O"
+        ]
+      }
     },
     {
       "slug": "ip-common-fail",
-      "prompt": "What is the most common way to fail a coding interview?",
-      "answer": "jumping straight to code",
-      "accept": ["coding too soon", "solving a different problem", "starting to code immediately"],
-      "replayPrompt": "The problem is not always too hard. What process mistake runs out the clock?",
-      "teach": "The common fail is jumping straight to code, solving a slightly different problem, and running out of time."
+      "prompt": "The most common way to fail a coding interview is jumping straight to ___.",
+      "answer": "code",
+      "accept": [
+        "coding"
+      ],
+      "form": "blank",
+      "teach": "The common fail is jumping straight to code, solving a slightly different problem, and running out of time.",
+      "replay": {
+        "prompt": "The problem is not always too hard. What process mistake runs out the clock?",
+        "answer": "coding too soon",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "coding too soon",
+          "asking questions",
+          "writing examples"
+        ]
+      }
     }
   ]
 }

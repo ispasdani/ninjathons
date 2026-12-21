@@ -34,8 +34,14 @@ async function seedItem(
     prompt,
     answer,
     accept: [],
-    replayPrompt: `${prompt} (again)`,
+    form: "type",
     teach: `Remember: ${answer}`,
+    replay: {
+      prompt: `${prompt} (again)`,
+      answer,
+      accept: [],
+      form: "type",
+    },
   });
 }
 
@@ -93,6 +99,50 @@ describe("start", () => {
     const again = await ada.as.mutation(api.habit.start);
     expect(again.step?.kind).toBe("teach");
     expect(again.remaining).toBe(2);
+  });
+});
+
+describe("replay grading", () => {
+  it("grades a replay against the replay answer, not the original phrase", async () => {
+    const t = setup();
+    await seedLesson(t, "pb-values-and-variables");
+    await t.mutation(internal.habit.seedItem, {
+      slug: "null-unknown",
+      lessonSlug: "pb-values-and-variables",
+      order: 1,
+      prompt: "Null means the value is ___.",
+      answer: "unknown",
+      accept: [],
+      form: "blank",
+      teach: "Null means unknown.",
+      replay: {
+        prompt: "Is null the same as zero?",
+        answer: "no",
+        accept: [],
+        form: "choice",
+        choices: ["yes", "no"],
+      },
+    });
+    const ada = await player(t, "ada");
+    await ada.as.mutation(api.habit.start);
+    await ada.as.mutation(api.habit.continueTeach);
+    await ada.as.mutation(api.habit.answer, { given: "wrong" });
+    await t.run(async (ctx) => {
+      for (const session of await ctx.db.query("habitSessions").collect()) await ctx.db.delete(session._id);
+      for (const state of await ctx.db.query("habitItemState").collect()) {
+        await ctx.db.patch(state._id, { dueDay: "2099-01-01", lastMissedAt: Date.now() });
+      }
+    });
+    const next = await ada.as.mutation(api.habit.start);
+    expect(next.step).toMatchObject({
+      kind: "replay",
+      prompt: "Is null the same as zero?",
+      form: "choice",
+      choices: ["yes", "no"],
+    });
+    const graded = await ada.as.mutation(api.habit.answer, { given: "no" });
+    expect(graded.correct).toBe(true);
+    expect(graded.expected).toBe("no");
   });
 });
 

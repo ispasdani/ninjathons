@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "bs-answer-check",
+      "prompt": "Binary search on the answer needs a cheap yes/no ___ for a candidate value.",
+      "answer": "check",
+      "accept": [
+        "test",
+        "predicate"
+      ],
+      "form": "blank",
+      "teach": "Finding the value is hard; checking a candidate is easy. Binary search walks the answer range.",
+      "replay": {
+        "prompt": "Must the yes/no check be monotonic?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "bs-answer-monotonic",
+      "prompt": "Once the answer is yes for some v, it stays yes for every ___ v (or every smaller one).",
+      "answer": "bigger",
+      "accept": [
+        "larger",
+        "greater"
+      ],
+      "form": "blank",
+      "teach": "Monotonic means the truth never flips back. That is what lets you binary search the answers.",
+      "replay": {
+        "prompt": "Can you binary search answers if yes and no keep flipping?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

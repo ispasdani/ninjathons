@@ -46,13 +46,20 @@ const roadmapFile = v.object({
   ),
 });
 
-const recallItem = v.object({
-  slug: v.string(),
+const habitForm = v.union(v.literal("type"), v.literal("blank"), v.literal("choice"));
+const recallAnswer = {
   prompt: v.string(),
   answer: v.string(),
   accept: v.array(v.string()),
-  replayPrompt: v.string(),
+  form: habitForm,
+  choices: v.optional(v.array(v.string())),
+};
+const recallItem = v.object({
+  slug: v.string(),
+  ...recallAnswer,
   teach: v.string(),
+  // A miss is graded against this answer, so a yes/no replay never expects a phrase.
+  replay: v.object(recallAnswer),
 });
 const recallFile = v.object({ items: v.array(recallItem) });
 
@@ -100,6 +107,38 @@ export function loadRecall(): RecallItem[] {
   return items;
 }
 
+function checkAnswer(
+  name: string,
+  side: string,
+  answer: {
+    prompt: string;
+    answer: string;
+    accept: string[];
+    form: "type" | "blank" | "choice";
+    choices?: string[];
+  },
+  errors: string[],
+) {
+  const label = `${name} ${side}`;
+  if (!answer.prompt.trim() || !answer.answer.trim()) errors.push(`${label}: needs a prompt and an answer`);
+  if (answer.form === "blank" && !answer.prompt.includes("___")) {
+    errors.push(`${label}: a blank form needs ___ in the prompt`);
+  }
+  if (answer.form === "choice") {
+    const choices = answer.choices ?? [];
+    if (choices.length < 2 || choices.length > 4) {
+      errors.push(`${label}: a choice form needs 2 to 4 choices`);
+    }
+    const normalized = new Set(choices.map((c) => c.trim().toLowerCase()));
+    if (normalized.size !== choices.length) errors.push(`${label}: choices must be unique`);
+    if (!choices.some((c) => c.trim().toLowerCase() === answer.answer.trim().toLowerCase())) {
+      errors.push(`${label}: the answer must be one of the choices`);
+    }
+  } else if (answer.choices !== undefined) {
+    errors.push(`${label}: only a choice form may list choices`);
+  }
+}
+
 export function checkRecall(lessons: Lesson[], items: RecallItem[]): string[] {
   const errors: string[] = [];
   const lessonSlugs = new Set(lessons.map((lesson) => lesson.slug));
@@ -110,10 +149,10 @@ export function checkRecall(lessons: Lesson[], items: RecallItem[]): string[] {
     if (seen.has(item.slug)) errors.push(`${name}: the slug is used twice`);
     seen.add(item.slug);
     if (!lessonSlugs.has(item.lessonSlug)) errors.push(`${name}: no lesson folder`);
-    if (!item.prompt.trim() || !item.answer.trim() || !item.replayPrompt.trim() || !item.teach.trim()) {
-      errors.push(`${name}: needs a prompt, an answer, a replay prompt and a teach line`);
-    }
-    if (item.replayPrompt.trim() === item.prompt.trim()) {
+    if (!item.teach.trim()) errors.push(`${name}: needs a teach line`);
+    checkAnswer(name, "prompt", item, errors);
+    checkAnswer(name, "replay", item.replay, errors);
+    if (item.replay.prompt.trim() === item.prompt.trim()) {
       errors.push(`${name}: the replay prompt must differ from the original`);
     }
   }

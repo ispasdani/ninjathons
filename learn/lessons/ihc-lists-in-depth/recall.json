@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "ihc-lists-screen-reader",
+      "prompt": "Marking navigation as a list tells screen readers it is a list of ___.",
+      "answer": "items",
+      "accept": [
+        "entries",
+        "links"
+      ],
+      "form": "blank",
+      "teach": "Menus, results and steps are often lists. Lists let people hear the count and skip or listen.",
+      "replay": {
+        "prompt": "Is a navigation menu usually marked up as a list?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ihc-lists-dl",
+      "prompt": "A description list pairs a term with a ___.",
+      "answer": "description",
+      "accept": [
+        "definition",
+        "dd"
+      ],
+      "form": "blank",
+      "teach": "<dl> holds <dt> terms and <dd> descriptions, for glossaries and key-value facts.",
+      "replay": {
+        "prompt": "Which list type is for term and description pairs?",
+        "answer": "description list",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "description list",
+          "ordered list",
+          "unordered list"
+        ]
+      }
+    }
+  ]
+}

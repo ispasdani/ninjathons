@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "js-constructors-new",
+      "prompt": "A constructor builds many similar objects when you call it with ___.",
+      "answer": "new",
+      "accept": [
+        "the new keyword"
+      ],
+      "form": "blank",
+      "teach": "new runs the constructor, creates an object, sets this to it, and returns it.",
+      "replay": {
+        "prompt": "How do you call Player to build one player object?",
+        "answer": "with new",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "with new",
+          "with Object.assign",
+          "with JSON.parse"
+        ]
+      }
+    },
+    {
+      "slug": "js-constructors-this",
+      "prompt": "Inside a constructor, you attach fields to ___.",
+      "answer": "this",
+      "accept": [
+        "the new object"
+      ],
+      "form": "blank",
+      "teach": "function Player(name) { this.name = name; } stores name on the new object.",
+      "replay": {
+        "prompt": "Where does this.name go when you write this.name = name in a constructor?",
+        "answer": "on the new object",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "on the new object",
+          "on the global object only",
+          "nowhere"
+        ]
+      }
+    }
+  ]
+}

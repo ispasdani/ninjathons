@@ -1,18 +1,30 @@
 import { defineTable } from "convex/server";
 import { v } from "convex/values";
 
-// Daily review items (the short habit loop). Each item belongs to a lesson:
-// a prompt the learner produces, the answer shown after the attempt, and a
-// changed form used when a recent miss is replayed.
+// How the learner answers: a short typed word, a blank in a sentence, or a
+// choice. Long free-text phrases are not the daily habit; they go in blank or
+// choice so a one-to-three-minute session stays fair.
+export const habitForm = v.union(v.literal("type"), v.literal("blank"), v.literal("choice"));
+
+const habitAnswer = {
+  prompt: v.string(),
+  answer: v.string(),
+  accept: v.array(v.string()),
+  form: habitForm,
+  // Present when form is "choice": two to four options, one of them the answer.
+  choices: v.optional(v.array(v.string())),
+};
+
+// Daily review items (the short habit loop). Each item belongs to a lesson.
+// Teach and check use the top-level fields; a miss is replayed with its own
+// prompt and answer so a yes/no replay is never graded against a phrase.
 export const habitItems = defineTable({
   slug: v.string(),
   lessonSlug: v.string(),
   order: v.number(),
-  prompt: v.string(),
-  answer: v.string(),
-  accept: v.array(v.string()),
-  replayPrompt: v.string(),
+  ...habitAnswer,
   teach: v.string(),
+  replay: v.object(habitAnswer),
   status: v.union(v.literal("published"), v.literal("archived")),
 })
   .index("by_slug", ["slug"])

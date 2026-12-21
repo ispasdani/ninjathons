@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slug": "node-info-http-module",
+      "prompt": "A tiny site can be served with Node's built-in ___ module.",
+      "answer": "http",
+      "accept": [
+        "http"
+      ],
+      "form": "blank",
+      "teach": "Before Express, route URLs to HTML files with http and fs so you see what frameworks hide.",
+      "replay": {
+        "prompt": "Do you need Express to serve four HTML pages?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "node-info-404",
+      "prompt": "An unknown path should answer with status ___.",
+      "answer": "404",
+      "accept": [
+        "404 Not Found"
+      ],
+      "form": "type",
+      "teach": "Unknown routes send the 404 page with a 404 status, not a silent 200.",
+      "replay": {
+        "prompt": "Should a missing page still return status 200?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

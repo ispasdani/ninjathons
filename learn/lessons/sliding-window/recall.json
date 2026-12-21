@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "sliding-window-update",
+      "prompt": "A sliding window updates by one item instead of ___ everything.",
+      "answer": "recomputing",
+      "accept": [
+        "recalculating",
+        "restarting"
+      ],
+      "form": "blank",
+      "teach": "Grow on the right and shrink on the left. Keep a running sum or count instead of O(n²) rescans.",
+      "replay": {
+        "prompt": "Should every new window start from scratch?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "sliding-window-contiguous",
+      "prompt": "A sliding window covers a ___ run of items.",
+      "answer": "contiguous",
+      "accept": [
+        "consecutive",
+        "continuous"
+      ],
+      "form": "blank",
+      "teach": "The window is a contiguous segment from left to right that moves across the array or string.",
+      "replay": {
+        "prompt": "Is a sliding window made of consecutive positions?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

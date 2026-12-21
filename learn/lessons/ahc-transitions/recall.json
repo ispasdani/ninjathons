@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "slug": "ahc-transition-what",
+      "prompt": "A transition animates a style change over ___ instead of snapping.",
+      "answer": "time",
+      "accept": [
+        "a duration"
+      ],
+      "form": "blank",
+      "teach": "When a style changes on hover or focus, a transition animates the change instead of snapping instantly.",
+      "replay": {
+        "prompt": "Without a transition, a hover colour change does what?",
+        "answer": "snaps instantly",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "snaps instantly",
+          "loops forever",
+          "needs keyframes"
+        ]
+      }
+    },
+    {
+      "slug": "ahc-transition-property",
+      "prompt": "You name which CSS ___ a transition should animate.",
+      "answer": "properties",
+      "accept": [
+        "property"
+      ],
+      "form": "blank",
+      "teach": "transition lists the properties, a duration, an easing and an optional delay.",
+      "replay": {
+        "prompt": "Should you transition every property by default?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

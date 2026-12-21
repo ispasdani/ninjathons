@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "ihc-svg-shapes",
+      "prompt": "SVG describes a picture as ___ instead of a grid of pixels.",
+      "answer": "shapes",
+      "accept": [
+        "vectors",
+        "vector shapes"
+      ],
+      "form": "blank",
+      "teach": "SVG stays sharp at any size because the browser redraws shapes, not a pixel grid.",
+      "replay": {
+        "prompt": "Does a PNG stay sharp when you scale it up a lot?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ihc-svg-viewbox",
+      "prompt": "The viewBox sets the SVG's own coordinate ___.",
+      "answer": "system",
+      "accept": [
+        "space",
+        "box"
+      ],
+      "form": "blank",
+      "teach": "viewBox defines the coordinate system. width and height only size how large it appears on the page.",
+      "replay": {
+        "prompt": "Which attribute defines the SVG coordinate system?",
+        "answer": "viewBox",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "viewBox",
+          "alt",
+          "class"
+        ]
+      }
+    }
+  ]
+}

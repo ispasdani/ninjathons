@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "db-intro-why",
+      "prompt": "A database keeps data on a server, shared between users and safe across ___.",
+      "answer": "crashes",
+      "accept": [
+        "reloads",
+        "restarts"
+      ],
+      "form": "blank",
+      "teach": "Browser storage dies with the page or the device. A database keeps shared data searchable and durable.",
+      "replay": {
+        "prompt": "Does localStorage survive for every user of the app?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "db-intro-relational",
+      "prompt": "In a relational database, data lives in ___.",
+      "answer": "tables",
+      "accept": [
+        "rows and columns"
+      ],
+      "form": "blank",
+      "teach": "Relational databases store data in tables of rows and columns, linked through ids.",
+      "replay": {
+        "prompt": "PostgreSQL and SQLite are which kind of database?",
+        "answer": "relational",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "relational",
+          "only key-value",
+          "only graph"
+        ]
+      }
+    }
+  ]
+}

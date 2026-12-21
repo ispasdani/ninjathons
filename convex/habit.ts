@@ -26,13 +26,6 @@ async function publishedItems(ctx: Ctx) {
   return items.filter((item) => item.status === "published");
 }
 
-async function lessonBySlug(ctx: Ctx, slug: string) {
-  return await ctx.db
-    .query("lessons")
-    .withIndex("by_slug", (q) => q.eq("slug", slug))
-    .unique();
-}
-
 async function statesOf(ctx: Ctx, userId: Id<"users">) {
   return await ctx.db
     .query("habitItemState")
@@ -110,11 +103,18 @@ async function sessionsOf(ctx: Ctx, userId: Id<"users">) {
     .collect();
 }
 
+function sideOf(item: Doc<"habitItems">, kind: HabitKind) {
+  return kind === "replay" ? item.replay : item;
+}
+
 function publicStep(item: Doc<"habitItems">, kind: HabitKind, remaining: number) {
+  const side = sideOf(item, kind);
   return {
     kind,
     remaining,
-    prompt: kind === "replay" ? item.replayPrompt : item.prompt,
+    prompt: side.prompt,
+    form: side.form,
+    choices: side.form === "choice" ? (side.choices ?? []) : null,
     teach: kind === "teach" ? item.teach : null,
     answer: kind === "teach" ? item.answer : null,
     lessonSlug: item.lessonSlug,
@@ -183,26 +183,32 @@ async function viewOf(ctx: Ctx, user: Doc<"users"> | null, now: number) {
   };
 }
 
+const habitAnswerArgs = {
+  prompt: v.string(),
+  answer: v.string(),
+  accept: v.array(v.string()),
+  form: v.union(v.literal("type"), v.literal("blank"), v.literal("choice")),
+  choices: v.optional(v.array(v.string())),
+};
+
 /** Inserts or updates a review item from a lesson's recall.json. */
 export const seedItem = internalMutation({
   args: {
     slug: v.string(),
     lessonSlug: v.string(),
     order: v.number(),
-    prompt: v.string(),
-    answer: v.string(),
-    accept: v.array(v.string()),
-    replayPrompt: v.string(),
+    ...habitAnswerArgs,
     teach: v.string(),
+    replay: v.object(habitAnswerArgs),
   },
   handler: async (ctx, item) => {
-    const lesson = await lessonBySlug(ctx, item.lessonSlug);
-    if (!lesson) throw new Error(`${item.slug}: lesson ${item.lessonSlug} isn't seeded`);
+    // Lessons may be seeded later; itemEligible hides items whose lesson is missing.
     const existing = await ctx.db
       .query("habitItems")
       .withIndex("by_slug", (q) => q.eq("slug", item.slug))
       .unique();
-    if (existing) await ctx.db.patch(existing._id, { ...item, status: "published" });
+    // Replace so old fields such as replayPrompt are dropped when the form changes.
+    if (existing) await ctx.db.replace(existing._id, { ...item, status: "published" });
     else await ctx.db.insert("habitItems", { ...item, status: "published" });
     return { created: !existing };
   },
@@ -343,7 +349,8 @@ export const answer = userMutation({
     const item = await ctx.db.get(step.itemId);
     if (!item) throw new ConvexError("NOT_A_QUESTION");
 
-    const correct = answersMatch(given, item.answer, item.accept);
+    const side = sideOf(item, step.kind);
+    const correct = answersMatch(given, side.answer, side.accept);
     const state = await ctx.db
       .query("habitItemState")
       .withIndex("by_user_item", (q) => q.eq("userId", ctx.user._id).eq("itemId", item._id))
@@ -395,7 +402,7 @@ export const answer = userMutation({
 
     return {
       correct,
-      expected: item.answer,
+      expected: side.answer,
       session: await viewOf(ctx, ctx.user, now),
     };
   },

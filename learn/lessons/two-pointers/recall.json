@@ -2,19 +2,47 @@
   "items": [
     {
       "slug": "two-pointers-palindrome",
-      "prompt": "How do two pointers check a palindrome?",
-      "answer": "compare the ends and step both inwards",
-      "accept": ["start and end, move toward the middle", "compare outermost characters"],
-      "replayPrompt": "A word reads the same both ways. Which two positions do you compare first?",
-      "teach": "Put one pointer at the start and one at the end. Compare, then step both inwards until they meet."
+      "prompt": "Two pointers check a palindrome by comparing the ends and stepping both ___.",
+      "answer": "inwards",
+      "accept": [
+        "inward",
+        "toward the middle"
+      ],
+      "form": "blank",
+      "teach": "Put one pointer at the start and one at the end. Compare, then step both inwards until they meet.",
+      "replay": {
+        "prompt": "A word reads the same both ways. Which two positions do you compare first?",
+        "answer": "the start and the end",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "the start and the end",
+          "the middle twice",
+          "every other letter"
+        ]
+      }
     },
     {
       "slug": "two-pointers-move-shorter",
-      "prompt": "In Container With Most Water, which pointer do you move?",
-      "answer": "the one at the shorter line",
-      "accept": ["the shorter line", "move the shorter pointer"],
-      "replayPrompt": "The shorter line limits the area. Why not move the taller pointer inwards?",
-      "teach": "Moving the taller line cannot raise the limit, and the width shrinks. Only moving the shorter line might help."
+      "prompt": "In Container With Most Water, you move the pointer at the ___ line.",
+      "answer": "shorter",
+      "accept": [
+        "shorter",
+        "smaller"
+      ],
+      "form": "blank",
+      "teach": "Moving the taller line cannot raise the limit, and the width shrinks. Only moving the shorter line might help.",
+      "replay": {
+        "prompt": "The shorter line limits the area. Why not move the taller pointer inwards?",
+        "answer": "it cannot raise the limit",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "it cannot raise the limit",
+          "it always finds more water",
+          "width does not matter"
+        ]
+      }
     }
   ]
 }

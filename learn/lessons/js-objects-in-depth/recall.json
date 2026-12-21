@@ -2,19 +2,44 @@
   "items": [
     {
       "slug": "js-objects-missing-property",
-      "prompt": "What do you get when you read a missing object property?",
+      "prompt": "Reading a missing object property gives ___.",
       "answer": "undefined",
-      "accept": ["undefined, not an error"],
-      "replayPrompt": "user.phone is missing. Does reading it throw?",
-      "teach": "A missing property is undefined. It is not an error. Optional chaining stops at a missing link."
+      "accept": [
+        "undefined, not an error"
+      ],
+      "form": "blank",
+      "teach": "A missing property is undefined. It is not an error. Optional chaining stops at a missing link.",
+      "replay": {
+        "prompt": "user.phone is missing. Does reading it throw?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     },
     {
       "slug": "js-objects-bracket-key",
-      "prompt": "When do you use brackets instead of a dot to read a property?",
-      "answer": "when the key is in a variable or is not a valid name",
-      "accept": ["variable key or invalid name", "when the name has a space"],
-      "replayPrompt": "The key is \"favourite colour\". Why can't you write user.favourite colour?",
-      "teach": "Use dots when you know the name while writing the code. Use brackets when the key is in a variable or isn't a valid identifier."
+      "prompt": "Use brackets when the key is in a variable or is not a valid ___.",
+      "answer": "name",
+      "accept": [
+        "identifier"
+      ],
+      "form": "blank",
+      "teach": "Use dots when you know the name while writing the code. Use brackets when the key is in a variable or isn't a valid identifier.",
+      "replay": {
+        "prompt": "The key is \"favourite colour\". Why can't you write user.favourite colour?",
+        "answer": "it is not a valid name",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "it is not a valid name",
+          "dots are deprecated",
+          "colours are reserved"
+        ]
+      }
     }
   ]
 }

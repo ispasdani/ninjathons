@@ -2,19 +2,47 @@
   "items": [
     {
       "slug": "pb-decisions-strict-equal",
-      "prompt": "In JavaScript, why use === instead of ==?",
-      "answer": "== converts types first",
-      "accept": ["== converts types", "=== does not convert types", "double equals converts types"],
-      "replayPrompt": "Does \"1\" == 1 hide a type mistake in JavaScript?",
-      "teach": "In JavaScript, === compares without converting types. == converts first, so \"1\" == 1 is true and can hide a mistake."
+      "prompt": "In JavaScript, == converts types first. === does ___.",
+      "answer": "not",
+      "accept": [
+        "nothing",
+        "no conversion"
+      ],
+      "form": "blank",
+      "teach": "In JavaScript, === compares without converting types. == converts first, so \"1\" == 1 is true and can hide a mistake.",
+      "replay": {
+        "prompt": "Does \"1\" == 1 hide a type mistake in JavaScript?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     },
     {
       "slug": "pb-decisions-first-true",
       "prompt": "In an if / else if chain, which check wins?",
-      "answer": "the first one that is true",
-      "accept": ["the first true check", "the first true one", "first true condition"],
-      "replayPrompt": "If a later else if is also true, does it still run?",
-      "teach": "The checks run from top to bottom. The first one that is true wins, and the rest are skipped."
+      "answer": "the first true one",
+      "accept": [],
+      "form": "choice",
+      "choices": [
+        "the first true one",
+        "the last true one",
+        "every true one"
+      ],
+      "teach": "The checks run from top to bottom. The first one that is true wins, and the rest are skipped.",
+      "replay": {
+        "prompt": "If a later else if is also true, does it still run?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     }
   ]
 }

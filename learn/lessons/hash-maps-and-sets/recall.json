@@ -2,19 +2,46 @@
   "items": [
     {
       "slug": "hash-set-seen-before",
-      "prompt": "What does a set answer in constant time on average?",
-      "answer": "whether a value is already in it",
-      "accept": ["is this value in here", "have I seen this", "membership"],
-      "replayPrompt": "Why is a set faster than scanning the list for a repeat?",
-      "teach": "A set remembers values with no duplicates. Asking whether a value is in it takes about the same time however many values it holds."
+      "prompt": "A set answers whether a value is already in it in about ___ time on average.",
+      "answer": "constant",
+      "accept": [
+        "O(1)",
+        "constant time"
+      ],
+      "form": "blank",
+      "teach": "A set remembers values with no duplicates. Asking whether a value is in it takes about the same time however many values it holds.",
+      "replay": {
+        "prompt": "Why is a set faster than scanning the list for a repeat?",
+        "answer": "membership is about constant time",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "membership is about constant time",
+          "sets sort the list",
+          "sets use less memory"
+        ]
+      }
     },
     {
       "slug": "hash-duplicate-one-pass",
-      "prompt": "How do you check a list for a repeated value in one pass?",
-      "answer": "walk the list and remember what you have seen in a set",
-      "accept": ["use a set", "remember seen values", "one pass with a set"],
-      "replayPrompt": "The slow duplicate check compares every pair. What replaces that inner search?",
-      "teach": "Walk once. If the value is already in the set, you found a repeat. Otherwise add it and keep going."
+      "prompt": "To check a list for a repeated value in one pass, remember what you have seen in a ___.",
+      "answer": "set",
+      "accept": [
+        "hash set"
+      ],
+      "form": "blank",
+      "teach": "Walk once. If the value is already in the set, you found a repeat. Otherwise add it and keep going.",
+      "replay": {
+        "prompt": "The slow duplicate check compares every pair. What replaces that inner search?",
+        "answer": "a set",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "a set",
+          "sorting twice",
+          "a nested loop"
+        ]
+      }
     }
   ]
 }

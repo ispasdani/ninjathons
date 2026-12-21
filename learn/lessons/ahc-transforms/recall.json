@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "slug": "ahc-transform-layout",
+      "prompt": "A transform changes how an element is drawn without changing its ___ in the layout.",
+      "answer": "space",
+      "accept": [
+        "size",
+        "box",
+        "place"
+      ],
+      "form": "blank",
+      "teach": "transform moves, turns or scales the drawing. Neighbours do not move, because the layout box stays put.",
+      "replay": {
+        "prompt": "Do neighbouring elements move when you rotate a badge with transform?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ahc-transform-percent",
+      "prompt": "Percentages in translate are relative to the element's own ___.",
+      "answer": "size",
+      "accept": [
+        "width",
+        "dimensions"
+      ],
+      "form": "blank",
+      "teach": "translateX(-100%) moves an element left by its own width, whatever that width is.",
+      "replay": {
+        "prompt": "What is translateX(-100%) measured against?",
+        "answer": "the element's own width",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "the element's own width",
+          "the viewport width",
+          "the parent font size"
+        ]
+      }
+    }
+  ]
+}

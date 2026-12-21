@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "slug": "ihc-tables-for-data",
+      "prompt": "HTML tables are for tabular ___, never for page layout.",
+      "answer": "data",
+      "accept": [
+        "information"
+      ],
+      "form": "blank",
+      "teach": "Tables are for grids of data. Layout belongs to flexbox and grid, because screen readers read tables cell by cell.",
+      "replay": {
+        "prompt": "Should you use a table to place a sidebar beside content?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ihc-tables-caption",
+      "prompt": "A caption names what the ___ is about.",
+      "answer": "table",
+      "accept": [
+        "data"
+      ],
+      "form": "blank",
+      "teach": "<caption> titles the table. Header cells and scope help screen readers announce columns and rows.",
+      "replay": {
+        "prompt": "Which element titles a data table?",
+        "answer": "caption",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "caption",
+          "alt",
+          "legend"
+        ]
+      }
+    }
+  ]
+}

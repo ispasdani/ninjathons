@@ -229,8 +229,10 @@ function seedLearn() {
         prompt: item.prompt,
         answer: item.answer,
         accept: item.accept,
-        replayPrompt: item.replayPrompt,
+        form: item.form,
+        choices: item.choices,
         teach: item.teach,
+        replay: item.replay,
       }) as { created: boolean };
       console.log(`  ✓ ${item.slug} ${result.created ? "created" : "updated"}`);
     } catch (error) {

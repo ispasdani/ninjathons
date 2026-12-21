@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slug": "node-runtime",
+      "prompt": "Node.js is a JavaScript ___ with V8 and libuv.",
+      "answer": "runtime",
+      "accept": [
+        "environment"
+      ],
+      "form": "blank",
+      "teach": "Node runs JavaScript outside the browser: files, networks and timers, with no DOM.",
+      "replay": {
+        "prompt": "Does Node give you document and window?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "node-nonblocking",
+      "prompt": "Node's I/O is mostly non-___, so one process can wait on many operations.",
+      "answer": "blocking",
+      "accept": [
+        "blocking"
+      ],
+      "form": "blank",
+      "teach": "libuv handles I/O. JavaScript keeps running while disk and network work finish later on the event loop.",
+      "replay": {
+        "prompt": "While a file read is in flight, can Node handle other events?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

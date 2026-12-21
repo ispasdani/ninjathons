@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "slug": "heaps-best",
+      "prompt": "A heap always hands you its ___ item in O(log n).",
+      "answer": "smallest",
+      "accept": [
+        "largest",
+        "best",
+        "minimum",
+        "maximum"
+      ],
+      "form": "blank",
+      "teach": "A priority queue is partly ordered so the smallest or largest is always ready, while inserts stay cheap.",
+      "replay": {
+        "prompt": "What structure is built for repeatedly taking the best item?",
+        "answer": "a heap",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "a heap",
+          "an unsorted array only",
+          "a hash set"
+        ]
+      }
+    },
+    {
+      "slug": "heaps-vs-sorted",
+      "prompt": "A fully sorted list makes looking up the min cheap, but ___ is expensive.",
+      "answer": "adding",
+      "accept": [
+        "insert",
+        "insertion"
+      ],
+      "form": "blank",
+      "teach": "Heaps keep only a partial order, which is enough to know the extreme and keep updates fast.",
+      "replay": {
+        "prompt": "Is a heap fully sorted from smallest to largest?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

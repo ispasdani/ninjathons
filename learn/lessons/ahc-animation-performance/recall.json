@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "ahc-anim-which-properties",
+      "prompt": "Smooth animation depends mostly on which ___ you animate.",
+      "answer": "properties",
+      "accept": [
+        "css properties"
+      ],
+      "form": "blank",
+      "teach": "Animating transform and opacity stays smooth. Animating layout properties forces the browser to recalculate boxes.",
+      "replay": {
+        "prompt": "Which pair is usually safest to animate?",
+        "answer": "transform and opacity",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "transform and opacity",
+          "width and top",
+          "margin and height"
+        ]
+      }
+    },
+    {
+      "slug": "ahc-anim-reduced-motion",
+      "prompt": "Good animation respects people who prefer ___ motion.",
+      "answer": "reduced",
+      "accept": [
+        "less",
+        "no"
+      ],
+      "form": "blank",
+      "teach": "Prefer transforms and opacity, and honour prefers-reduced-motion so people who want less motion get it.",
+      "replay": {
+        "prompt": "Should every visitor get the same motion, even if they asked for less?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

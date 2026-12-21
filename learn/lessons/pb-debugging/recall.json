@@ -2,19 +2,46 @@
   "items": [
     {
       "slug": "pb-debug-read-result",
-      "prompt": "When a test fails, what should you do before changing the code?",
-      "answer": "compare the input, the expected output and yours",
-      "accept": ["read the result carefully", "compare expected and actual output"],
-      "replayPrompt": "Should you start rewriting as soon as a test fails?",
-      "teach": "Read the result first. Compare the input, the expected output and yours before you change anything."
+      "prompt": "When a test fails, compare the input, the expected output and ___ before changing code.",
+      "answer": "yours",
+      "accept": [
+        "your output",
+        "the actual output",
+        "actual"
+      ],
+      "form": "blank",
+      "teach": "Read the result first. Compare the input, the expected output and yours before you change anything.",
+      "replay": {
+        "prompt": "Should you start rewriting as soon as a test fails?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
     },
     {
       "slug": "pb-debug-make-small",
-      "prompt": "If a large input fails, what should you try next?",
-      "answer": "the smallest input that goes wrong",
-      "accept": ["a smaller input", "make the input small"],
-      "replayPrompt": "Is a bug easier to see on two numbers or on 100,000?",
-      "teach": "Make it small. Find the smallest input that goes wrong and work through it by hand."
+      "prompt": "If a large input fails, try the ___ input that goes wrong.",
+      "answer": "smallest",
+      "accept": [
+        "smallest possible",
+        "minimal"
+      ],
+      "form": "blank",
+      "teach": "Make it small. Find the smallest input that goes wrong and work through it by hand.",
+      "replay": {
+        "prompt": "Is a bug easier to see on two numbers or on 100,000?",
+        "answer": "two numbers",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "two numbers",
+          "100,000"
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "slug": "react-component-function",
+      "prompt": "A component is a JavaScript function that returns ___.",
+      "answer": "UI",
+      "accept": [
+        "markup",
+        "JSX",
+        "elements"
+      ],
+      "form": "blank",
+      "teach": "function Greeting() { return <h1>Hello</h1>; } is a component.",
+      "replay": {
+        "prompt": "Is a React component usually a function that returns UI?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "react-component-compose",
+      "prompt": "You build screens by ___ components into a tree.",
+      "answer": "composing",
+      "accept": [
+        "nesting",
+        "combining"
+      ],
+      "form": "blank",
+      "teach": "Small components compose into larger ones. Each piece stays readable on its own.",
+      "replay": {
+        "prompt": "Should one giant function own the whole page?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

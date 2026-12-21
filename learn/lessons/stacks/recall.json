@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "stacks-lifo",
+      "prompt": "A stack is last in, first ___.",
+      "answer": "out",
+      "accept": [
+        "out"
+      ],
+      "form": "blank",
+      "teach": "You push and pop from the top. Nested pairs and next-greater problems fit that rule.",
+      "replay": {
+        "prompt": "Is a stack first in, first out?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "stacks-nested",
+      "prompt": "Stacks fit problems with nested ___ that must close in order.",
+      "answer": "pairs",
+      "accept": [
+        "brackets",
+        "structures"
+      ],
+      "form": "blank",
+      "teach": "Matching brackets, undo history and monotonic next-greater scans all use a stack.",
+      "replay": {
+        "prompt": "Which structure matches opening and closing brackets?",
+        "answer": "a stack",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "a stack",
+          "a queue",
+          "a heap"
+        ]
+      }
+    }
+  ]
+}

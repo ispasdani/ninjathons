@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "intervals-sort-start",
+      "prompt": "Interval problems get easy after you sort by ___.",
+      "answer": "start",
+      "accept": [
+        "starting time",
+        "left endpoint"
+      ],
+      "form": "blank",
+      "teach": "Sort by start so overlaps become neighbours. One pass then merges or counts.",
+      "replay": {
+        "prompt": "Should you leave intervals in random order?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "intervals-pass",
+      "prompt": "After sorting, a single ___ usually finishes the work.",
+      "answer": "pass",
+      "accept": [
+        "scan",
+        "loop"
+      ],
+      "form": "blank",
+      "teach": "Sorting costs O(n log n). Afterwards merging and overlap checks are linear.",
+      "replay": {
+        "prompt": "Is sorting usually the expensive step for interval problems?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

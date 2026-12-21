@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "react-setup-vite",
+      "prompt": "A common tool to start a React app is ___.",
+      "answer": "Vite",
+      "accept": [
+        "vite"
+      ],
+      "form": "type",
+      "teach": "Vite handles JSX, modules and fast reloads. create vite with the React template is the usual start.",
+      "replay": {
+        "prompt": "Which tool is a popular React starter today?",
+        "answer": "Vite",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "Vite",
+          "FTP",
+          "Paint"
+        ]
+      }
+    },
+    {
+      "slug": "react-setup-devtools",
+      "prompt": "React DevTools help you inspect ___ in the browser.",
+      "answer": "components",
+      "accept": [
+        "the component tree",
+        "props"
+      ],
+      "form": "blank",
+      "teach": "Install React DevTools to see the component tree, props and state while you develop.",
+      "replay": {
+        "prompt": "Are React DevTools meant for inspecting components?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

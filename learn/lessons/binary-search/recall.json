@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "slug": "binary-search-halve",
+      "prompt": "Binary search throws away ___ of the remaining range each step.",
+      "answer": "half",
+      "accept": [
+        "one half"
+      ],
+      "form": "blank",
+      "teach": "On sorted data, look at the middle and keep only the half that can still hold the answer. That is O(log n).",
+      "replay": {
+        "prompt": "Does binary search need the data to be sorted?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "binary-search-log",
+      "prompt": "Binary search runs in about O(___ n) time.",
+      "answer": "log",
+      "accept": [
+        "log",
+        "lg"
+      ],
+      "form": "blank",
+      "teach": "Each look halves the space, so a million items take about 20 looks.",
+      "replay": {
+        "prompt": "Is binary search usually faster than scanning every item on sorted data?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

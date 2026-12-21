@@ -2,19 +2,45 @@
   "items": [
     {
       "slug": "js-this-method-call",
-      "prompt": "When you call something.method(), what is this?",
+      "prompt": "When you call something.method(), this is ___.",
       "answer": "something",
-      "accept": ["the object before the dot", "the object the method was called on"],
-      "replayPrompt": "counter.increment() runs. Which object is this inside increment?",
-      "teach": "On a method call, this is the object before the last dot."
+      "accept": [
+        "the object before the dot"
+      ],
+      "form": "blank",
+      "teach": "On a method call, this is the object before the last dot.",
+      "replay": {
+        "prompt": "counter.increment() runs. Which object is this inside increment?",
+        "answer": "counter",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "counter",
+          "window",
+          "undefined"
+        ]
+      }
     },
     {
       "slug": "js-this-detached-method",
-      "prompt": "What happens if you pull a method off its object and call it as a plain function?",
-      "answer": "this is undefined in strict mode",
-      "accept": ["this is lost", "this is undefined", "it loses the object"],
-      "replayPrompt": "setTimeout(counter.increment, 100) often fails. What did the call lose?",
-      "teach": "A plain call has no object before a dot, so this is undefined in strict mode. Passing a method somewhere detaches it."
+      "prompt": "If you pull a method off its object and call it as a plain function, this is ___ in strict mode.",
+      "answer": "undefined",
+      "accept": [
+        "lost"
+      ],
+      "form": "blank",
+      "teach": "A plain call has no object before a dot, so this is undefined in strict mode. Passing a method somewhere detaches it.",
+      "replay": {
+        "prompt": "setTimeout(counter.increment, 100) often fails. What did the call lose?",
+        "answer": "this",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "this",
+          "the timer",
+          "strict mode"
+        ]
+      }
     }
   ]
 }

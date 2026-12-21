@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "ihc-landmarks-meaning",
+      "prompt": "Elements like main and nav are landmarks: they add ___, not styling.",
+      "answer": "meaning",
+      "accept": [
+        "semantics",
+        "structure"
+      ],
+      "form": "blank",
+      "teach": "Landmarks let screen readers and reading modes jump to main content or navigation.",
+      "replay": {
+        "prompt": "Do div and main look different to CSS by default?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "ihc-landmarks-main",
+      "prompt": "The main landmark holds the page's primary ___.",
+      "answer": "content",
+      "accept": [
+        "material"
+      ],
+      "form": "blank",
+      "teach": "A typical page uses header, nav, main, aside and footer so people can jump between regions.",
+      "replay": {
+        "prompt": "Which landmark is for the primary content?",
+        "answer": "main",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "main",
+          "aside",
+          "footer"
+        ]
+      }
+    }
+  ]
+}

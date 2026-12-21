@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "graphs-adjacency",
+      "prompt": "From an edge list, build an adjacency ___ before you explore.",
+      "answer": "list",
+      "accept": [
+        "lists"
+      ],
+      "form": "blank",
+      "teach": "Turn edges into, for each node, the list of neighbours. That is what BFS and DFS walk.",
+      "replay": {
+        "prompt": "What is the first step with n nodes and a list of edges?",
+        "answer": "build adjacency lists",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "build adjacency lists",
+          "sort the nodes by value",
+          "delete the edges"
+        ]
+      }
+    },
+    {
+      "slug": "graphs-topo",
+      "prompt": "A topological sort puts tasks in an order that respects ___.",
+      "answer": "prerequisites",
+      "accept": [
+        "dependencies",
+        "edges"
+      ],
+      "form": "blank",
+      "teach": "Courses and prerequisites are a directed graph. Topological order finishes dependencies first.",
+      "replay": {
+        "prompt": "Can every directed graph be ordered topologically?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

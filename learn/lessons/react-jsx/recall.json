@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "react-jsx-class",
+      "prompt": "In JSX, the HTML class attribute is written ___.",
+      "answer": "className",
+      "accept": [
+        "className"
+      ],
+      "form": "type",
+      "teach": "JSX is JavaScript. class is reserved, so the attribute is className. onClick takes a function.",
+      "replay": {
+        "prompt": "Which attribute sets a CSS class in JSX?",
+        "answer": "className",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "className",
+          "class",
+          "css"
+        ]
+      }
+    },
+    {
+      "slug": "react-jsx-compile",
+      "prompt": "JSX compiles into function ___ such as jsx(\"button\", …).",
+      "answer": "calls",
+      "accept": [
+        "call",
+        "invocations"
+      ],
+      "form": "blank",
+      "teach": "JSX looks like HTML but becomes JavaScript function calls that create elements.",
+      "replay": {
+        "prompt": "Is JSX sent to the browser as raw angle brackets?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

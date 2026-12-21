@@ -2,19 +2,48 @@
   "items": [
     {
       "slug": "bigo-what-it-asks",
-      "prompt": "What does Big O ask about a program?",
-      "answer": "how the work grows as the input grows",
-      "accept": ["how work grows with input", "growth as input grows", "how much more work when input grows"],
-      "replayPrompt": "Two correct programs finish in a millisecond and a minute. What is Big O measuring?",
-      "teach": "Big O ignores constant factors. It asks how much more work appears when the input gets bigger."
+      "prompt": "Big O asks how the work ___ as the input grows.",
+      "answer": "grows",
+      "accept": [
+        "scales",
+        "changes"
+      ],
+      "form": "blank",
+      "teach": "Big O ignores constant factors. It asks how much more work appears when the input gets bigger.",
+      "replay": {
+        "prompt": "Two correct programs finish in a millisecond and a minute. What is Big O measuring?",
+        "answer": "growth with input size",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "growth with input size",
+          "absolute wall time",
+          "lines of code"
+        ]
+      }
     },
     {
       "slug": "bigo-n-squared-100000",
       "prompt": "With n = 100,000, about how many steps is an O(n²) solution?",
       "answer": "10 billion",
-      "accept": ["100000 squared", "10,000,000,000", "ten billion"],
-      "replayPrompt": "n is 100,000. Why is a nested loop over the input too slow for a one-second limit?",
-      "teach": "100,000 squared is 10 billion steps. At about 100 million steps a second, that is about 100 seconds."
+      "accept": [
+        "100000 squared",
+        "10,000,000,000",
+        "ten billion"
+      ],
+      "form": "type",
+      "teach": "100,000 squared is 10 billion steps. At about 100 million steps a second, that is about 100 seconds.",
+      "replay": {
+        "prompt": "n is 100,000. Why is a nested loop over the input too slow for a one-second limit?",
+        "answer": "n squared is about 10 billion",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "n squared is about 10 billion",
+          "n is too small",
+          "loops are always slow"
+        ]
+      }
     }
   ]
 }

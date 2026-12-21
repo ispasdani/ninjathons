@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "slug": "number-prime-sqrt",
+      "prompt": "To test if n is prime, try divisors only up to ___.",
+      "answer": "sqrt(n)",
+      "accept": [
+        "√n",
+        "the square root",
+        "square root of n"
+      ],
+      "form": "type",
+      "teach": "If n = a × b, one factor is at most √n, so you need not try every number up to n.",
+      "replay": {
+        "prompt": "Do you need to try every divisor up to n to test primality?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "number-gcd",
+      "prompt": "Euclid's algorithm finds the greatest common ___.",
+      "answer": "divisor",
+      "accept": [
+        "divisor",
+        "factor"
+      ],
+      "form": "blank",
+      "teach": "gcd(a, b) = gcd(b, a % b) until the remainder is 0. Modular arithmetic uses the same idea.",
+      "replay": {
+        "prompt": "What does Euclid's algorithm compute?",
+        "answer": "gcd",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "gcd",
+          "prime factors only",
+          "square roots"
+        ]
+      }
+    }
+  ]
+}

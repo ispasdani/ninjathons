@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "dp-sequences-two-prefixes",
+      "prompt": "Comparing two strings usually uses a state over two ___.",
+      "answer": "prefixes",
+      "accept": [
+        "prefix lengths",
+        "indices"
+      ],
+      "form": "blank",
+      "teach": "A two-dimensional table over prefixes of a and b handles edits, LCS and similar problems.",
+      "replay": {
+        "prompt": "Is one row of items enough for classic string DP?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "dp-sequences-last-chars",
+      "prompt": "The transition often looks at the last ___ of each prefix.",
+      "answer": "characters",
+      "accept": [
+        "chars",
+        "letters"
+      ],
+      "form": "blank",
+      "teach": "Ask whether a[i-1] and b[j-1] match, then reuse earlier cells.",
+      "replay": {
+        "prompt": "Do matching last characters matter in string DP transitions?",
+        "answer": "yes",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}

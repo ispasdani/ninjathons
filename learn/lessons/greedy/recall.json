@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "slug": "greedy-now",
+      "prompt": "A greedy algorithm takes the choice that looks best ___ now.",
+      "answer": "right",
+      "accept": [
+        "right",
+        "just"
+      ],
+      "form": "blank",
+      "teach": "Greedy never rethinks earlier choices. When it works it is fast; when it fails it needs DP or search.",
+      "replay": {
+        "prompt": "Does greedy always give the best answer?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    {
+      "slug": "greedy-coin-fail",
+      "prompt": "With coins 1, 3 and 4, greedy for 6 can take more coins than the ___.",
+      "answer": "best",
+      "accept": [
+        "optimum",
+        "optimal"
+      ],
+      "form": "blank",
+      "teach": "Greedy takes 4 + 1 + 1. The best is 3 + 3. Looking best locally blocked a better combination.",
+      "replay": {
+        "prompt": "Is coin change always safe for greedy?",
+        "answer": "no",
+        "accept": [],
+        "form": "choice",
+        "choices": [
+          "yes",
+          "no"
+        ]
+      }
+    }
+  ]
+}
