@@ -30,7 +30,7 @@ Each entry: date, phase, what was done, and anything left open. One entry per pi
 - Review prompts now use three forms ([decisions §20](notes/decisions.md#20-daily-review)): typed short answers, a blank in a sentence, or a short choice list. Replays carry their own answer and form, so a yes/no miss is never graded against the original phrase.
 - Rewrote the earlier 46 items and added items for the remaining free first-module lessons and tutorials that had none. **116** items across **58** lessons, checked by `problems:check`.
 - Review XP, badges, leagues and a Review board stay out until next-day return and recall hold up. The optional Review streak stays separate from Daily.
-- Seeded all 116 items to Convex **dev**. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Open: watch next-day return.
+- Seeded all 116 items to Convex **dev**. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Baseline for next-day return is set (finished sessions on 20–21 Dec; two items due 22 Dec). Open: open `/review` on 22 Dec and check `nextDayReturn` plus due recall before any Review XP, badges or leagues.
 
 ### 21 Dec 2026 · Seed missing Review lessons on Convex dev
 - Seeded the 22 exercise problems and matching lessons that Review items needed but Convex **dev** did not have yet (Advanced HTML/CSS, Intermediate HTML/CSS, Database intro/select, JS constructors/prototypes/library, Node intro modules, React first module). All 58 recall lessons now exist on this deployment, so the 116 items are no longer hidden for that reason.
