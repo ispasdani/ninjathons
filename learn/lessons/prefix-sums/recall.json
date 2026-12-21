@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "prefix-what-it-stores",
+      "prompt": "What is prefix[i]?",
+      "answer": "the sum of the first i items",
+      "accept": ["sum of the first i values", "running sum of i items"],
+      "replayPrompt": "A prefix array starts with prefix[0] = 0. What does the next entry hold?",
+      "teach": "prefix[i] is the sum of the first i items. The leading 0 means a range that starts at 0 needs no special case."
+    },
+    {
+      "slug": "prefix-range-subtraction",
+      "prompt": "How do you get the sum from left to right from a prefix array?",
+      "answer": "prefix[right + 1] - prefix[left]",
+      "accept": ["prefix right plus one minus prefix left", "one subtraction of two prefixes"],
+      "replayPrompt": "After the prefix array is built, how many operations does one range sum take?",
+      "teach": "The sum from left to right is prefix[right + 1] minus prefix[left]. That is one subtraction, after one pass to build the array."
+    }
+  ]
+}

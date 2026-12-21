@@ -24,7 +24,7 @@ const RESERVED = new Set([
   "docs", "duel", "duels", "events", "explore", "faq", "groups", "help", "home", "learn", "leaderboard",
   "leaderboards", "legal", "lobby", "login", "logout", "me", "mod", "moderator", "new", "ninja",
   "ninjathon", "ninjathons", "null", "official", "onboarding", "play", "pricing", "privacy", "pro",
-  "problems", "profile", "roadmaps", "root", "security", "settings", "sign-in", "sign-up", "signin",
+  "problems", "profile", "review", "roadmaps", "root", "security", "settings", "sign-in", "sign-up", "signin",
   "signout", "signup", "solve", "staff", "status", "support", "system", "team", "terms",
   "territory", "u", "undefined", "user", "users", "weekly", "www",
 ]);

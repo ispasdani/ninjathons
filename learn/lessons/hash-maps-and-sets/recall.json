@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "hash-set-seen-before",
+      "prompt": "What does a set answer in constant time on average?",
+      "answer": "whether a value is already in it",
+      "accept": ["is this value in here", "have I seen this", "membership"],
+      "replayPrompt": "Why is a set faster than scanning the list for a repeat?",
+      "teach": "A set remembers values with no duplicates. Asking whether a value is in it takes about the same time however many values it holds."
+    },
+    {
+      "slug": "hash-duplicate-one-pass",
+      "prompt": "How do you check a list for a repeated value in one pass?",
+      "answer": "walk the list and remember what you have seen in a set",
+      "accept": ["use a set", "remember seen values", "one pass with a set"],
+      "replayPrompt": "The slow duplicate check compares every pair. What replaces that inner search?",
+      "teach": "Walk once. If the value is already in the set, you found a repeat. Otherwise add it and keep going."
+    }
+  ]
+}

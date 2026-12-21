@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "ip-first-step",
+      "prompt": "What is the first step of a coding interview?",
+      "answer": "understand the problem",
+      "accept": ["understand", "restate the problem", "ask questions"],
+      "replayPrompt": "Before you plan or code, what should the first few minutes cover?",
+      "teach": "Restate the problem, ask questions, and agree on examples. Jumping to code is the common way to fail."
+    },
+    {
+      "slug": "ip-common-fail",
+      "prompt": "What is the most common way to fail a coding interview?",
+      "answer": "jumping straight to code",
+      "accept": ["coding too soon", "solving a different problem", "starting to code immediately"],
+      "replayPrompt": "The problem is not always too hard. What process mistake runs out the clock?",
+      "teach": "The common fail is jumping straight to code, solving a slightly different problem, and running out of time."
+    }
+  ]
+}

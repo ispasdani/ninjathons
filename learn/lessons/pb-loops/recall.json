@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-loops-accumulator",
+      "prompt": "What is an accumulator?",
+      "answer": "a variable set up before the loop and updated inside it",
+      "accept": ["a running total updated in the loop", "a value you update each time through the loop"],
+      "replayPrompt": "Where do you set a running total: before the loop, or only inside it?",
+      "teach": "An accumulator is a variable set up before the loop and updated inside it, such as a running total or a counter."
+    },
+    {
+      "slug": "pb-loops-range-five",
+      "prompt": "What numbers does a loop over range(5) visit in Python?",
+      "answer": "0, 1, 2, 3, 4",
+      "accept": ["0 to 4", "0 1 2 3 4"],
+      "replayPrompt": "Does range(5) include 5?",
+      "teach": "range(5) counts 0, 1, 2, 3, 4. It stops before 5. The same is true of for (let i = 0; i < 5; i++) in JavaScript."
+    }
+  ]
+}

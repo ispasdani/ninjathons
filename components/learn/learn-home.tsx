@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 import { LessonState } from "@/components/learn/lesson-state";
+import { Button } from "@/components/ui/button";
 import { WindowCard } from "@/components/ui/window-card";
 import type { api } from "@/convex/_generated/api";
 
@@ -29,6 +30,19 @@ export function LearnHome({ preloaded }: { preloaded: Preloaded<typeof api.learn
           {!isAuthenticated && " Sign in to keep your progress."}
         </p>
       </header>
+
+      {isAuthenticated && (
+        <WindowCard file="review.exe" color="plain" className="mt-8" bodyClassName="flex flex-wrap items-center justify-between gap-4 p-6">
+          <div>
+            <p className={eyebrow}>Review</p>
+            <p className="mt-2 text-xl">A short daily review of what you have learned</p>
+            <p className="mt-1 text-[13px] text-muted-foreground">One to three minutes. The daily challenge stays on its own page.</p>
+          </div>
+          <Button variant="brand" asChild>
+            <Link href="/review">Start review</Link>
+          </Button>
+        </WindowCard>
+      )}
 
       <section className="mt-10" aria-labelledby="roadmaps">
         <h2 id="roadmaps" className={eyebrow}>

@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "des-null-means-unknown",
+      "prompt": "What does null mean?",
+      "answer": "the value is unknown",
+      "accept": ["unknown", "not known", "the value is missing"],
+      "replayPrompt": "Is null the same as zero or an empty string?",
+      "teach": "Null means the value is unknown. It is not zero and not an empty string."
+    },
+    {
+      "slug": "des-default-fills",
+      "prompt": "When does a column default apply?",
+      "answer": "when an insert does not mention the column",
+      "accept": ["if the insert leaves it out", "when the insert omits it"],
+      "replayPrompt": "saved has default false. What is stored if the insert never names saved?",
+      "teach": "A default fills the column when an insert doesn't mention it. false is a fine default for a flag that starts off."
+    }
+  ]
+}

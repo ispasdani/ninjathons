@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["", 1],
     ["/blog", 0.8],
     ["/learn", 0.8],
+    ["/review", 0.5],
     ["/problems", 0.7],
     ["/daily", 0.6],
     ["/weekly", 0.6],

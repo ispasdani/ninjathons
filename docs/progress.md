@@ -2,7 +2,7 @@
 
 Where the build stands against the phases in the roadmap (Build order) and [decisions §12](notes/decisions.md#12-build-plan-phases). Update this file in the same commit as the work: change the phase table when a phase starts or finishes, and add a log entry, newest first.
 
-**Now:** Launch focus is 1v1 races and Territory, with Daily and Weekly as bonus challenges. Ninjathon events are built (phase 9) but hidden behind `NEXT_PUBLIC_NINJATHON_EVENTS` until they open; the home page says they are coming soon. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** write blog posts for search, then phase 10, Closed beta and launch.
+**Now:** Launch focus is 1v1 races and Territory, with Daily and Weekly as bonus challenges. A short daily Review sits beside the daily challenge, with an optional streak and one reminder. Ninjathon events are built (phase 9) but hidden behind `NEXT_PUBLIC_NINJATHON_EVENTS` until they open; the home page says they are coming soon. Phase 6's check (3 to 6 real players finishing a game by hand) is left for the end. **Next step:** write blog posts for search, then phase 10, Closed beta and launch.
 
 ## Phases
 
@@ -25,6 +25,22 @@ Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of 
 ## Log
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
+
+### 20 Dec 2026 · Daily review streak, reminder and measures
+- Review now has an optional streak, separate from the daily-challenge streak ([decisions §20](notes/decisions.md#20-daily-review)). It stays off until the player turns it on. One finished session keeps it; one missed day uses one freeze, otherwise the streak goes to 0 and today's review starts it again. A cron at 00:06 UTC settles missed days.
+- One reminder, about 23.5 hours after the last session's first practice, shows on the dashboard while today is unfinished. Settings can turn it off, and a mute is recorded. A browser notice appears only if the player already allowed it. There is no email sender.
+- The signed-in review view records finish, next-day return, later answers of yesterday's and 3- and 7-day items, session length, accuracy, reminder mute and streak abandon.
+- More recall items on the remaining Programming basics lessons and the free first modules of DSA, Interview prep, Database design and JavaScript. 46 items in all, checked and seeded to Convex dev.
+- A reload of `/review` waits for auth instead of flashing the signed-out copy.
+- Typecheck and lint pass. Review, Pro and username tests pass. In the browser signed in as `dnis`: `/review` stayed on Loading through the reload, then done today; turning on the review streak showed 1; the dashboard Review card said Done today and Review streak 1, while Daily still showed its own 0-day streak; Settings turned the reminder off and back on; Learn still offered Start review.
+
+### 19 Dec 2026 · Daily review
+- A short daily Review at `/review`, beside the existing daily challenge ([decisions §20](notes/decisions.md#20-daily-review)). Opening it lands on the first prompt. Due-item recall is the minimum, recent misses replay in a changed form, and one new item is taught then checked. Done-today ends the session. The daily challenge, streak, freezes and XP are unchanged.
+- 18 review items on the Programming basics lessons, in optional `recall.json` files, checked and seeded with Learn. Free players only get items from lessons they can open.
+- Seeded the 18 items to Convex dev. Typecheck and lint pass. Review and Pro tests pass. The three local Python driver tests still fail the same way as on `main`.
+- In the browser signed out: `/review` asks you to sign in, `/daily` still shows today's problem and streak, `/learn` is unchanged, and Review is in the nav.
+- In the browser signed in as `dnis`: `/review` opened on the first starter item, teach then check, a correct answer finished the day, reload kept done-today, the dashboard Review card said Done today, Learn showed Start review, and `/daily` still offered today's problem and streak.
+- Open: the streak, reminder and return/recall measures from the habit plan. A reload can flash the signed-out Review copy before auth settles.
 
 ### 18 Dec 2026 · problems:check stays local
 - CI no longer runs `problems:check`. A full pass walks every problem in the runner image and cancelled `CI / check` on `main` at the 15 minute job limit after the roadmap merge, during the last `wp-*` problems, after typecheck, lint and tests had passed. Run `npm run problems:check` locally before opening a pull request. CI still typechecks, lints, tests and builds.

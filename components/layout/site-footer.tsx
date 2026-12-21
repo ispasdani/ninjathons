@@ -23,6 +23,7 @@ const COLUMNS = [
     links: [
       ["/learn", "Roadmaps"],
       ["/learn", "Tutorials"],
+      ["/review", "Review"],
       ["/blog", "Blog"],
     ],
   },

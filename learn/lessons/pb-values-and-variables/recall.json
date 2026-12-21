@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "pb-values-number-vs-text",
+      "prompt": "How is 42 different from \"42\"?",
+      "answer": "42 is a number and \"42\" is text",
+      "accept": ["one is a number and one is text", "number vs text", "42 is a number, \"42\" is a string"],
+      "replayPrompt": "Can you add 1 to \"42\" the way you add 1 to 42?",
+      "teach": "42 is a number you can do sums with. \"42\" is two characters of text. They are different types."
+    },
+    {
+      "slug": "pb-values-remainder",
+      "prompt": "What is 7 % 2?",
+      "answer": "1",
+      "accept": ["one"],
+      "replayPrompt": "7 divided by 2 leaves what remainder?",
+      "teach": "The remainder, or modulo, is what is left over. 7 is 3 twos and 1 left, so 7 % 2 is 1."
+    }
+  ]
+}

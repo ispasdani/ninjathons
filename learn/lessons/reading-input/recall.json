@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "reading-input-is-text",
+      "prompt": "What type is everything you read from standard input?",
+      "answer": "text",
+      "accept": ["a string", "strings", "text that you convert"],
+      "replayPrompt": "Why is \"2\" + \"3\" not 5 after you read two numbers?",
+      "teach": "Input arrives as text. Convert with Number or int before doing sums, or \"2\" + \"3\" stays \"23\"."
+    },
+    {
+      "slug": "reading-input-split-whitespace",
+      "prompt": "What is the simple way to read contest input?",
+      "answer": "read everything, then split on whitespace",
+      "accept": ["read all then split", "split the whole input", "read everything and split"],
+      "replayPrompt": "The first number and the next n numbers may sit on one line or many. What still works?",
+      "teach": "Read the whole input, then split on whitespace. Line breaks count as spaces, so the pieces stay in order."
+    }
+  ]
+}

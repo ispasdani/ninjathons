@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "slug": "two-pointers-palindrome",
+      "prompt": "How do two pointers check a palindrome?",
+      "answer": "compare the ends and step both inwards",
+      "accept": ["start and end, move toward the middle", "compare outermost characters"],
+      "replayPrompt": "A word reads the same both ways. Which two positions do you compare first?",
+      "teach": "Put one pointer at the start and one at the end. Compare, then step both inwards until they meet."
+    },
+    {
+      "slug": "two-pointers-move-shorter",
+      "prompt": "In Container With Most Water, which pointer do you move?",
+      "answer": "the one at the shorter line",
+      "accept": ["the shorter line", "move the shorter pointer"],
+      "replayPrompt": "The shorter line limits the area. Why not move the taller pointer inwards?",
+      "teach": "Moving the taller line cannot raise the limit, and the width shrinks. Only moving the shorter line might help."
+    }
+  ]
+}

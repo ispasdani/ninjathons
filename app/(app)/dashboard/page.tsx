@@ -19,6 +19,7 @@ export default function DashboardPage() {
   const board = useQuery(api.leaderboards.board, { board: "level", scope: "global", limit: 1 });
   const daily = useQuery(api.daily.today);
   const weekly = useQuery(api.weekly.current);
+  const review = useQuery(api.habit.today);
 
   if (user === undefined) {
     return <p className="text-[13px] text-muted-foreground">Loading…</p>;
@@ -105,6 +106,23 @@ export default function DashboardPage() {
           </p>
           <p className="mt-2 truncate text-[13px] text-muted-foreground">
             {weekly?.set ? `This week: ${weekly.set.title}` : "No set this week. The next starts on Monday."}
+          </p>
+        </WindowCard>
+        <WindowCard file="review.exe" color="plain" href="/review" bodyClassName="block p-6">
+          <p className={eyebrow}>Review</p>
+          <p className="mt-3 text-xl">
+            {review?.done
+              ? "Done today"
+              : review && review.signedIn && review.reminder
+                ? "A short review is ready"
+                : "A short daily review"}
+          </p>
+          <p className="mt-2 text-[13px] text-muted-foreground">
+            {review?.done
+              ? review.signedIn && review.streak
+                ? `Review streak ${review.streak.current}. The daily challenge is separate.`
+                : "Today's review is finished. The daily challenge is separate."
+              : "Produce a few answers from what you've learned. One to three minutes."}
           </p>
         </WindowCard>
         <WindowCard file="leaderboard.exe" color="blue" href="/leaderboards" bodyClassName="block p-6">
