@@ -26,11 +26,14 @@ Content track: 532 problems (53 of them HTML and CSS, 32 of them schema), 20 of 
 
 Each entry: date, phase, what was done, and anything left open. One entry per piece of work, not per commit.
 
+### 22 Dec 2026 · Review next-day return check
+- On Convex **dev**, yesterday’s review (21 Dec) finished and a 22 Dec session exists, so `nextDayReturn` is true. The session has not been finished: two due recalls are queued, 0 answered, both items still `dueDay` 22 Dec and last answered 21 Dec. Yesterday’s item has not been held yet (`recallStillHeld` needs a later-day answer). Review streak still covered through 21 Dec (current 2). Review XP, badges and leagues stay deferred until that session is finished and due recall is answered.
+
 ### 21 Dec 2026 · Review answer forms and more items
 - Review prompts now use three forms ([decisions §20](notes/decisions.md#20-daily-review)): typed short answers, a blank in a sentence, or a short choice list. Replays carry their own answer and form, so a yes/no miss is never graded against the original phrase.
 - Rewrote the earlier 46 items and added items for the remaining free first-module lessons and tutorials that had none. **116** items across **58** lessons, checked by `problems:check`.
 - Review XP, badges, leagues and a Review board stay out until next-day return and recall hold up. The optional Review streak stays separate from Daily.
-- Seeded all 116 items to Convex **dev**. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Baseline for next-day return is set (finished sessions on 20–21 Dec; two items due 22 Dec). Open: open `/review` on 22 Dec and check `nextDayReturn` plus due recall before any Review XP, badges or leagues.
+- Seeded all 116 items to Convex **dev**. Signed-in check on `/review`: blank (`string` accepted for the number-vs-text item), typed remainder, and a yes/no choice replay all graded correctly. Baseline for next-day return is set (finished sessions on 20–21 Dec; two items due 22 Dec). 22 Dec check: return started; session not finished and due recall not yet answered.
 
 ### 21 Dec 2026 · Seed missing Review lessons on Convex dev
 - Seeded the 22 exercise problems and matching lessons that Review items needed but Convex **dev** did not have yet (Advanced HTML/CSS, Intermediate HTML/CSS, Database intro/select, JS constructors/prototypes/library, Node intro modules, React first module). All 58 recall lessons now exist on this deployment, so the 116 items are no longer hidden for that reason.
